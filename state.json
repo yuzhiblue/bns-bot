@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_1m1nhmx",
     "news_rsz88i",
     "news_rphv0b",
     "news_1p4uuc5",
@@ -199,19 +198,14 @@
     "trending_2026-11-28_PENGU_BTC_PORTAL_ZYLO_SOL_PEARL",
     "news_1pobq7q",
     "trending_2026-11-28_PORTAL_TAO_HYPE_BTC_NEAR_VVV",
-    "breakout_2026-11-28_Ulow"
+    "breakout_2026-11-28_Ulow",
+    "news_11gwhy9"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1795860514480,
-  "todayPosted": 4,
-  "todayKey": "Sat Nov 28 2026",
+  "lastPostAt": 1795882129188,
+  "todayPosted": 1,
+  "todayKey": "Sun Nov 29 2026",
   "postHistory": [
-    {
-      "id": 390097021411198,
-      "kind": "news",
-      "at": 1795129730728,
-      "text": "币安拿到了法院命令，把10月份黑客攻击里被盗的资产给冻结了，这下65亿美元冻结令算是落地了。有意思的是，港方那边对HYPE直接持“可疑”态度，还向公民发出了有关超液体的警告。同期泰国警方也动作挺快，逮捕了四名跟加密货币诈骗有关的外国人。\n\n$HYPE #加密资讯"
-    },
     {
       "id": 390111983785290,
       "kind": "binanceMovers",
@@ -505,35 +499,38 @@
       "kind": "breakout",
       "at": 1795860514480,
       "text": "🔺 日线突破监控\n\nU 今天摸到 20 日新低，现价 1\n\n价格探到区间下沿，卖压是有的，不过破位之后能不能延续，还得看接下来几天的成交能不能跟上。\n\n这种位置，光看一根线判断不了什么\n\n#行情异动 #技术分析"
+    },
+    {
+      "id": 393178845410275,
+      "kind": "news",
+      "at": 1795882129188,
+      "text": "Galaxy 研究主管 Alex Thorn 发文称，美国现货比特币交易所交易产品（ETP）11 月有望录得自 2024 年 1 月推出以来最大的单月资金净流出。他指出，这一净流出额可能创下 2024 年 1 月以来的单月新高。这组数据反映的是资金端的动向，并非市场涨跌的直接判断。\n\n$ETP $BTC #加密资讯"
     }
   ],
   "timeline": [
-    1795795200000,
-    1795816800000,
-    1795838400000,
-    1795860000000
+    1795881600000,
+    1795903200000,
+    1795924800000,
+    1795946400000
   ],
-  "timelineKey": "2026-11-28",
+  "timelineKey": "2026-11-29",
   "timelineIdx": 0,
-  "timelineSentCount": 4,
-  "timelineDay": "2026-11-28",
-  "lastRunAt": 1795860504185,
-  "lastFetchAt": 1795860504185,
+  "timelineSentCount": 1,
+  "timelineDay": "2026-11-29",
+  "lastRunAt": 1795882116963,
+  "lastFetchAt": 1795882116963,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
-    "ZECUSDT",
+    "WLFIUSDT",
     "SOLUSDT",
+    "ZECUSDT",
+    "PORTALUSDT",
     "XRPUSDT",
-    "NEARUSDT",
-    "BNBUSDT",
-    "HYPEUSDT",
-    "UNIUSDT",
-    "NVDABUSDT",
     "UUSDT",
-    "PEPEUSDT"
+    "BNBUSDT"
   ],
-  "symbolsUpdatedAt": "2026-11-28",
+  "symbolsUpdatedAt": "2026-11-29",
   "symbolsMeta": {
     "topN": 16,
     "minUsd": 30000000,
@@ -542,7 +539,7 @@
   "lastPostAtByKind": {
     "movers": 1795169338256,
     "trending": 1795838945108,
-    "news": 1795817323746,
+    "news": 1795882129188,
     "market": 1795450139374,
     "trend": 1794964121240,
     "binanceMovers": 1795752535368,
