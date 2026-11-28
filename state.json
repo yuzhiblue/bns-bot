@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_rsz88i",
     "news_rphv0b",
     "news_1p4uuc5",
     "news_1w6pelg",
@@ -199,19 +198,14 @@
     "news_1pobq7q",
     "trending_2026-11-28_PORTAL_TAO_HYPE_BTC_NEAR_VVV",
     "breakout_2026-11-28_Ulow",
-    "news_11gwhy9"
+    "news_11gwhy9",
+    "trending_2026-11-29_WLFI_VAR_ZYLO_USD1_BTC_SOL"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1795882129188,
-  "todayPosted": 1,
+  "lastPostAt": 1795903711089,
+  "todayPosted": 2,
   "todayKey": "Sun Nov 29 2026",
   "postHistory": [
-    {
-      "id": 390111983785290,
-      "kind": "binanceMovers",
-      "at": 1795133383666,
-      "text": "📊 币安合约 24h 涨跌榜\n\n领涨：IRYS +32.5% / NAORIS +30.2% / EVAA +29.6% / ICNT +28.6% / BTW +22.3%\n领跌：PIEVERSE -13.1% / SKY -6.5% / ENA -6.3% / BREV -5.1% / UNI -4.5%\n\n领涨榜首位的IRYS上涨32.5%，比第二名NAORIS高出2.3个百分点，呈现出断"
-    },
     {
       "id": 390126476756923,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1795882129188,
       "text": "Galaxy 研究主管 Alex Thorn 发文称，美国现货比特币交易所交易产品（ETP）11 月有望录得自 2024 年 1 月推出以来最大的单月资金净流出。他指出，这一净流出额可能创下 2024 年 1 月以来的单月新高。这组数据反映的是资金端的动向，并非市场涨跌的直接判断。\n\n$ETP $BTC #加密资讯"
+    },
+    {
+      "id": 393267245049158,
+      "kind": "trending",
+      "at": 1795903711089,
+      "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. WLFI (-53.9%)\n2. VAR (+1864.9%)\n3. ZYLO (-0.8%)\n4. USD1 (-0.2%)\n5. BTC (-0.6%)\n6. SOL (-1.9%)\n\nVAR 24小时大涨1864.9%与WLFI的53.9%跌幅形成极端反差，显示热度高度集中在个别中小市值项目上，而BTC、SOL等主流币种波动均在2%以内。榜单结"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-11-29",
   "timelineIdx": 0,
-  "timelineSentCount": 1,
+  "timelineSentCount": 2,
   "timelineDay": "2026-11-29",
-  "lastRunAt": 1795882116963,
-  "lastFetchAt": 1795882116963,
+  "lastRunAt": 1795903701835,
+  "lastFetchAt": 1795903701835,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -538,7 +538,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1795169338256,
-    "trending": 1795838945108,
+    "trending": 1795903711089,
     "news": 1795882129188,
     "market": 1795450139374,
     "trend": 1794964121240,
