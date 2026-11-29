@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_12inp92",
     "news_1ada2lw",
     "news_1bsharu",
     "news_1838xwu",
@@ -199,19 +198,14 @@
     "trending_2026-11-29_WLFI_PENGU_EVAA_QNT_BTC_USD1",
     "foresight_118789",
     "trending_2026-11-29_ZYLO_WLFI_BTC_ZEC_PENGU_TAG",
-    "breakout_2026-11-30_WLFIlow"
+    "breakout_2026-11-30_WLFIlow",
+    "trending_2026-11-30_DRV_PUMPCHAN_PEI_ZYLO_WLFI_PENGU"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1795968522326,
-  "todayPosted": 1,
+  "lastPostAt": 1795979329378,
+  "todayPosted": 2,
   "todayKey": "Mon Nov 30 2026",
   "postHistory": [
-    {
-      "id": 390200323557284,
-      "kind": "binanceMovers",
-      "at": 1795154950988,
-      "text": "📊 币安合约 24h 涨跌榜\n\n领涨：EVAA +36.8% / NAORIS +30.4% / ICNT +29.5% / PIPPIN +20.0% / BARD +18.3%\n领跌：IRYS -12.8% / NEAR -10.5% / LIT -9.7% / ZEC -9.4% / 1000LUNC -8.3%\n\n领涨榜首EVAA涨幅+36.8%显著高于领跌榜首IRYS跌幅-12.8%，"
-    },
     {
       "id": 390214917760304,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "breakout",
       "at": 1795968522326,
       "text": "🔺 日线突破监控\n\nWLFI 今天摸到 20 日新低，现价 0.0162\n\nWLFI 今日摸到20日新低，现价0.0162。此前的低点为0.0156，现价相比该低点高出0.0006。在提供的数据中，WLFI是唯一触发日线突破监控的币种。\n\n$WLFI #行情异动 #技术分析"
+    },
+    {
+      "id": 393576977527858,
+      "kind": "trending",
+      "at": 1795979329378,
+      "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. DRV (+7.8%)\n2. PUMPCHAN (+67.2%)\n3. PEI (+413.7%)\n4. ZYLO (+0.8%)\n5. WLFI (-6.1%)\n6. PENGU (+3.4%)\n\n榜单中涨幅居首的 Pepe Intelligence (PEI) 24小时上涨 413.7%，而跌幅最大的 World Liberty Financia"
     }
   ],
   "timeline": [
@@ -519,10 +519,10 @@
   ],
   "timelineKey": "2026-11-30",
   "timelineIdx": 0,
-  "timelineSentCount": 1,
+  "timelineSentCount": 2,
   "timelineDay": "2026-11-30",
-  "lastRunAt": 1795968502827,
-  "lastFetchAt": 1795968502827,
+  "lastRunAt": 1795979317433,
+  "lastFetchAt": 1795979317433,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -540,7 +540,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1795169338256,
-    "trending": 1795957718034,
+    "trending": 1795979329378,
     "news": 1795946918758,
     "market": 1795450139374,
     "trend": 1794964121240,
