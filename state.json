@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_1ada2lw",
     "news_1bsharu",
     "news_1838xwu",
     "news_1mgpnp7",
@@ -199,19 +198,14 @@
     "foresight_118789",
     "trending_2026-11-29_ZYLO_WLFI_BTC_ZEC_PENGU_TAG",
     "breakout_2026-11-30_WLFIlow",
-    "trending_2026-11-30_DRV_PUMPCHAN_PEI_ZYLO_WLFI_PENGU"
+    "trending_2026-11-30_DRV_PUMPCHAN_PEI_ZYLO_WLFI_PENGU",
+    "bmovers_2026-11-30_FIGHT352_EVAA182_ICNT34_ROBO33_BTW17_O-18_AKE-14_PARTI-7_TRUMP-6_LISTA-6"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1795979329378,
-  "todayPosted": 2,
+  "lastPostAt": 1795990134538,
+  "todayPosted": 3,
   "todayKey": "Mon Nov 30 2026",
   "postHistory": [
-    {
-      "id": 390214917760304,
-      "kind": "news",
-      "at": 1795158514021,
-      "text": "Direxion半导体3倍做空ETF涨超13%，Gate gStocks支持7×24小时交易\n\nOdaily星球日报讯 11 月 20 日，据 Gate 行情数据，SOXSG、QCOMG 与 HDG 位列 gStocks 24 小时涨幅榜前三。Direxion 半导体 3 倍做空 ETF（SOXSG/USDT）上涨 13.19%，报 65.75 美元；高通（QCOMG/USDT）上涨 0.34%，"
-    },
     {
       "id": 390234137199692,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1795979329378,
       "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. DRV (+7.8%)\n2. PUMPCHAN (+67.2%)\n3. PEI (+413.7%)\n4. ZYLO (+0.8%)\n5. WLFI (-6.1%)\n6. PENGU (+3.4%)\n\n榜单中涨幅居首的 Pepe Intelligence (PEI) 24小时上涨 413.7%，而跌幅最大的 World Liberty Financia"
+    },
+    {
+      "id": 393621235408091,
+      "kind": "binanceMovers",
+      "at": 1795990134538,
+      "text": "📊 币安合约 24h 涨跌榜\n\n领涨：FIGHT +351.9% / EVAA +181.8% / ICNT +34.4% / ROBO +32.9% / BTW +16.8%\n领跌：O -18.1% / AKE -14.1% / PARTI -6.6% / TRUMP -6.3% / LISTA -6.2%\n\n领涨榜首FIGHT涨351.9%，领跌榜首O跌18.1%；涨幅前两名相差170.0个"
     }
   ],
   "timeline": [
@@ -519,10 +519,10 @@
   ],
   "timelineKey": "2026-11-30",
   "timelineIdx": 0,
-  "timelineSentCount": 2,
+  "timelineSentCount": 3,
   "timelineDay": "2026-11-30",
-  "lastRunAt": 1795979317433,
-  "lastFetchAt": 1795979317433,
+  "lastRunAt": 1795990123666,
+  "lastFetchAt": 1795990123666,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -544,7 +544,7 @@
     "news": 1795946918758,
     "market": 1795450139374,
     "trend": 1794964121240,
-    "binanceMovers": 1795752535368,
+    "binanceMovers": 1795990134538,
     "breakout": 1795968522326
   }
 }
