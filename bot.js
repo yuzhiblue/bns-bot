@@ -290,7 +290,7 @@ async function fetchTrending(cfg) {
           rank: c.market_cap_rank ?? item.market_cap_rank ?? "",
           data: item.data ?? {},
         };
-      }).filter((x) => x.sym),
+      }).filter((x) => x.sym && !isStableSymbol(x.sym)),
       (x) => x.data?.price_change_percentage_24h?.usd
     );
     if (!items.length) { log("  热搜: 榜单均为 0% 或异常波动, 跳过"); return []; }
@@ -322,7 +322,8 @@ async function fetchMovers(cfg) {
     const items = filtered.map((c) => ({
       sym: (c.symbol || "").toUpperCase(), name: c.name,
       pct: c.price_change_percentage_24h ?? 0, price: c.current_price,
-    }));
+    })).filter((x) => !isStableSymbol(x.sym));
+    if (!items.length) { log("  涨跌榜: 过滤后无非稳定币标的, 跳过"); return []; }
     log(`  涨跌榜: ${items.length} 个涨跌币(≥${minAbsPct}%)`);
     // 同热搜: id 按当天上榜币种签名, 榜单有变才算新内容。
     return [{ id: `movers_${today}_${items.map((x) => x.sym).join("_")}`, kind: "movers", items, ts: Date.now() }];
@@ -390,7 +391,7 @@ async function fetchBinanceMovers(cfg) {
       .filter((x) => String(x.symbol ?? "").endsWith("USDT") && !SHELL_BASES.has(String(x.base ?? "")))
       .filter((x) => Number(x.quote_volume) >= minUsd)
       .map((x) => ({ sym: String(x.base), pct: Number(x.change_pct), price: Number(x.price) }))
-      .filter((x) => x.sym && Number.isFinite(x.pct) && x.pct !== 0 && Math.abs(x.pct) <= MAX_LIST_ABS_PCT);
+      .filter((x) => x.sym && !isStableSymbol(x.sym) && Number.isFinite(x.pct) && x.pct !== 0 && Math.abs(x.pct) <= MAX_LIST_ABS_PCT);
     if (!rows.length) { log("  合约榜(币安): 无符合条件的交易对, 跳过"); return []; }
     const topN = cfg.binanceMovers?.topN ?? 5;
     const up = [...rows].sort((a, b) => b.pct - a.pct).slice(0, topN);
@@ -548,6 +549,23 @@ async function translateTitlesWithLlm(raw, cfg) {
   return results;
 }
 
+// 硬截字数会把"下跌0.4%"切成"下跌0.4"; 优先在完整句子处收尾。
+function clipAtSentence(text, max) {
+  const s = String(text ?? "");
+  if (s.length <= max) return s;
+  const head = s.slice(0, max);
+  // 优先在句号/分号/叹号处收尾；宁可少发一句，也不发半句。
+  let cut = -1;
+  for (const mark of ["。", "！", "？", "；"]) cut = Math.max(cut, head.lastIndexOf(mark));
+  if (cut >= 0) return head.slice(0, cut + 1).trimEnd();
+  // 整段只有逗号分隔时，退到最后一个逗号（丢掉未说完的半句）
+  for (const mark of ["，", ",", "、"]) {
+    cut = head.lastIndexOf(mark);
+    if (cut >= 0) return head.slice(0, cut).trimEnd();
+  }
+  return head.trimEnd();
+}
+
 // 榜单/突破解读: 由 LLM 点评结构, 要求落在具体数字和对比上。
 // 硬约束: 只用给定数据, 不编造事实、不猜具体原因、不给买卖建议; 失败返回 null,
 // 回退 takes.js 规则推导。资讯的解读走 genNewsRewrite(整帖改写), 不经过本函数。
@@ -555,29 +573,53 @@ async function genTake(m, cfg) {
   const system = [
     "你是币安广场一个加密资讯号的运营, 写有观点但不煽动的中文短评。",
     "只用给定的数据, 不编造新事实、不猜具体原因、不预测具体价格、不给买卖建议。",
-    "不要用'暴跌/崩盘/狂潮'等煽动词; 控制在 3-4 句; 每句都要落在具体数字或价位上, 不写空泛感想; 不要以问号结尾; 不要用'解读:'这类前缀, 直接给正文。",
+    "提示里【已算好的对比】是程序算好的, 直接照用; 不要自己心算差值或重新推导, 也不要写'误述''纠正''更正''这里明确'这类自我纠错的过程文字。",
+    "不要用'暴跌/崩盘/狂潮'等煽动词; 控制在 3 句以内; 每句都要落在具体数字或价位上, 不写空泛感想; 不要以问号结尾; 不要用'解读:'这类前缀, 直接给正文。",
   ].join("");
   let user;
   if (m.kind === "trending") {
+    const rows = (m.items ?? []).map((x) => ({ sym: x.sym, pct: x.data?.price_change_percentage_24h?.usd }))
+      .filter((x) => typeof x.pct === "number" && Number.isFinite(x.pct));
     const list = m.items.map((x, i) => {
       const chg = x.data?.price_change_percentage_24h?.usd;
       const pct = (typeof chg === "number") ? ` 24h${chg >= 0 ? "+" : ""}${chg.toFixed(1)}%` : "";
       return `${i + 1}. ${x.name}(${x.sym})${pct}`;
     }).join("\n");
-    user = `CoinGecko 当前热搜榜:\n${list}\n\n点评这个榜单: 点名两个具体币种及其 24h 涨跌幅, 并明确做一次对比(谁涨得更多/谁跌得更深, 相差多少个百分点); 再说榜单结构(涨跌分布、主流币还是中小市值占多数、热度是否集中在个别币)。只陈述榜单里有的数据, 不猜原因、不给买卖建议; 3-4 句, 不要用"热搜排名反映的是注意力"这类空泛套话, 不要以问号结尾。`;
+    const up = [...rows].sort((a, b) => b.pct - a.pct)[0];
+    const down = [...rows].sort((a, b) => a.pct - b.pct)[0];
+    const pre = up && down
+      ? `\n【已算好的对比】涨幅第一 ${up.sym} ${pct1(up.pct)}, 跌幅第一 ${down.sym} ${pct1(down.pct)}, 两端相差 ${Math.abs(up.pct - down.pct).toFixed(1)} 个百分点。直接用这个数, 不要自己算。`
+      : "";
+    user = `CoinGecko 当前热搜榜:\n${list}\n\n点评这个榜单: 点名两个具体币种及其 24h 涨跌幅, 做一次对比; 再说榜单结构(涨跌分布、主流币还是中小市值占多数)。只陈述榜单里有的数据, 不猜原因、不给买卖建议; 3 句以内, 不要用"热搜排名反映的是注意力"这类空泛套话, 不要以问号结尾。${pre}`;
   } else if (m.kind === "movers") {
-    const list = m.items.map((x) => `${x.name}(${x.sym}) 24h ${x.pct >= 0 ? "+" : ""}${(x.pct ?? 0).toFixed(1)}%`).join("\n");
-    user = `24h 领涨/领跌榜(波动≥4%):\n${list}\n\n点评榜单结构: 点名领涨和领跌各 1 个具体币种及涨跌幅, 算出两端相差多少个百分点并做一次对比; 再说双方数量对比和集中度。只基于榜单数据, 不猜原因、不给买卖建议; 3-4 句, 不用空泛套话, 不要以问号结尾。`;
+    const rows = (m.items ?? []).map((x) => ({ sym: x.sym, pct: Number(x.pct) })).filter((x) => Number.isFinite(x.pct));
+    const list = m.items.map((x) => `${x.name}(${x.sym}) 24h ${pct1(x.pct)}`).join("\n");
+    const up = [...rows].sort((a, b) => b.pct - a.pct)[0];
+    const down = [...rows].sort((a, b) => a.pct - b.pct)[0];
+    const pre = up && down
+      ? `\n【已算好的对比】领涨 ${up.sym} ${pct1(up.pct)}, 领跌 ${down.sym} ${pct1(down.pct)}, 两端相差 ${Math.abs(up.pct - down.pct).toFixed(1)} 个百分点。直接用这个数, 不要自己算。`
+      : "";
+    user = `24h 领涨/领跌榜(波动≥4%):\n${list}\n\n点评榜单结构: 点名领涨和领跌各 1 个币种及涨跌幅, 做一次对比; 再说双方数量对比和集中度。只基于榜单数据, 不猜原因、不给买卖建议; 3 句以内, 不用空泛套话, 不要以问号结尾。${pre}`;
   } else if (m.kind === "binanceMovers") {
-    const fmt = (x) => `${x.sym} ${(x.pct ?? 0) >= 0 ? "+" : ""}${(x.pct ?? 0).toFixed(1)}%`;
+    const fmt = (x) => `${x.sym} ${pct1(x.pct)}`;
     const ups = (m.up ?? []).map(fmt).join(" / ");
     const downs = (m.down ?? []).map(fmt).join(" / ");
-    user = `币安永续合约 24h 涨跌榜(仅币安, 已排除其他交易所):\n领涨: ${ups || "无"}\n领跌: ${downs || "无"}\n\n点评这份榜单, 必须给出能从数字核对的具体关系, 不要写感想:\n1. 点名涨幅第一和跌幅第一的币种及具体涨跌幅;\n2. 比较领涨第一和第二的差距——是断层领先还是咬得很近;\n3. 比较领涨端和领跌端谁的波动更极端;\n4. 指出是否单边(某一端没有币达到波动门槛)。\n只陈述榜单里有的数据, 不猜原因、不给买卖建议、不预测价格; 3-4 句; 不要以问号结尾。\n严禁写"合约带杠杆""涨得急回撤也快""榜单只是快照""看个热闹""背后的资金动向才是重点""市场情绪起落快"这类能套到任何一天的通用句。`;
+    const sortedUp = [...(m.up ?? [])].sort((a, b) => b.pct - a.pct);
+    const sortedDown = [...(m.down ?? [])].sort((a, b) => a.pct - b.pct);
+    const topUp = sortedUp[0], secondUp = sortedUp[1], topDown = sortedDown[0];
+    const bits = [];
+    if (topUp && topDown) bits.push(`领涨第一 ${topUp.sym} ${pct1(topUp.pct)}, 领跌第一 ${topDown.sym} ${pct1(topDown.pct)}`);
+    if (topUp && secondUp) bits.push(`领涨前二相差 ${Math.abs(topUp.pct - secondUp.pct).toFixed(1)} 个百分点`);
+    const pre = bits.length ? `\n【已算好的对比】${bits.join("; ")}。直接用这些数, 不要自己算。` : "";
+    user = `币安永续合约 24h 涨跌榜(仅币安, 已排除其他交易所):\n领涨: ${ups || "无"}\n领跌: ${downs || "无"}\n\n点评这份榜单, 必须给出能从数字核对的具体关系, 不要写感想:\n1. 点名涨幅第一和跌幅第一的币种及具体涨跌幅;\n2. 比较领涨第一和第二的差距——是断层领先还是咬得很近;\n3. 比较领涨端和领跌端谁的波动更极端;\n4. 指出是否单边(某一端没有币达到波动门槛)。\n只陈述榜单里有的数据, 不猜原因、不给买卖建议、不预测价格; 3 句以内; 不要以问号结尾。\n严禁写"合约带杠杆""涨得急回撤也快""榜单只是快照""看个热闹""背后的资金动向才是重点""市场情绪起落快"这类能套到任何一天的通用句。${pre}`;
   } else if (m.kind === "breakout") {
     const list = (m.items ?? []).map((x) =>
       `${x.sym} 今日摸到 ${x.lookback ?? 20} 日${x.dir === "high" ? "新高" : "新低"}, 现价 ${fmtPrice(x.price)}, 此前的${x.dir === "high" ? "高点" : "低点"} ${fmtPrice(x.level)}`
     ).join("\n");
-    user = `日线突破监控(现价 vs 此前 20 日极值):\n${list}\n\n点评: 点名具体币种和现价, 说明它越过了哪个价位, 再比较几个币里谁离原区间最远。只陈述上面的数字, 不猜原因、不预测后续涨跌、不给买卖建议; 3-4 句; 不要以问号结尾。严禁"这种位置光看一根线判断不了什么""能不能站稳还得确认"这类放之四海皆准的收尾。`;
+    const pre = (m.items ?? []).length
+      ? `\n【已算好的对比】${m.items.slice(0, 3).map((x) => `${x.sym} 现价 ${fmtPrice(x.price)} 相比此前${x.dir === "high" ? "高点" : "低点"} ${fmtPrice(x.level)} 相差 ${fmtPrice(Math.abs(x.price - x.level))}`).join("; ")}。直接用这些数, 不要自己算。`
+      : "";
+    user = `日线突破监控(现价 vs 此前 20 日极值):\n${list}\n\n点评: 点名具体币种和现价, 说明它越过了哪个价位, 再比较几个币里谁离原区间最远。只陈述上面的数字, 不猜原因、不预测后续涨跌、不给买卖建议; 3 句以内; 不要以问号结尾。严禁"这种位置光看一根线判断不了什么""能不能站稳还得确认"这类放之四海皆准的收尾。${pre}`;
   } else {
     return null;
   }
@@ -592,7 +634,7 @@ async function genTake(m, cfg) {
   if (!text) return null;
   const clean = text.replace(/\s+/g, " ");
   log(`  LLM 解读 OK(${clean.length}字)`);
-  return clean.slice(0, deep ? 250 : (cfg.llm?.maxChars ?? 200));
+  return clipAtSentence(clean, deep ? 280 : (cfg.llm?.maxChars ?? 240));
 }
 
 // LLM 整帖改写: 把新闻标题+摘要改写成口语化的个人分享帖, 降低"搬运"判定风险。
@@ -815,6 +857,16 @@ const CASHTAG = (sym) => `$${sym}`;
 // 但不丢掉整个素材、不减少发帖 slot, 避免为了单帖质量把发帖频率也砍掉。
 // 0% 占位项(榜单数据缺失)同样剔除。
 const MAX_LIST_ABS_PCT = config.post?.maxListingAbsPct ?? 500;
+// 稳定币(含 USD1 这类脱锚币)不是榜单里的交易信号, 混进涨跌对比只会让读者困惑。
+const STABLE_SYMBOLS = new Set([
+  "USDT", "USDC", "USD1", "DAI", "FDUSD", "TUSD", "BUSD", "USDE",
+  "PYUSD", "USDP", "USDD", "FRAX", "LUSD", "GUSD", "SUSD", "EURC", "CRVUSD",
+]);
+function isStableSymbol(sym) {
+  const s = String(sym ?? "").toUpperCase();
+  if (STABLE_SYMBOLS.has(s)) return true;
+  return STABLE_SYMBOLS.has(s.replace(/USDT$/, ""));
+}
 function cleanListing(items, getPct) {
   return (items ?? []).filter((it) => {
     const pct = Number(getPct(it));
@@ -969,7 +1021,8 @@ function genBinanceMoversPost(m, cfg) {
 const KNOWN_COINS = {
   bitcoin: "BTC", ethereum: "ETH", solana: "SOL", ripple: "XRP", binance: "BNB",
   dogecoin: "DOGE", cardano: "ADA", avalanche: "AVAX", chainlink: "LINK",
-  polkadot: "DOT", litecoin: "LTC", toncoin: "TON",
+  polkadot: "DOT", litecoin: "LTC", toncoin: "TON", tron: "TRX",
+  hyperliquid: "HYPE", uniswap: "UNI", near: "NEAR", sui: "SUI",
 };
 const MAJOR_SYMBOLS = [
   "BTC", "ETH", "SOL", "XRP", "BNB", "DOGE", "ADA", "AVAX", "LINK",
@@ -992,7 +1045,7 @@ function extractCashtags(text, cfg) {
   for (const [name, sym] of Object.entries(KNOWN_COINS)) {
     if (new RegExp(`\\b${name}\\b`, "i").test(s) && !out.includes(sym)) out.push(sym);
   }
-  for (const [name, sym] of [["比特币", "BTC"], ["以太坊", "ETH"]]) {
+  for (const [name, sym] of [["比特币", "BTC"], ["以太坊", "ETH"], ["波场", "TRX"]]) {
     if (s.includes(name) && !out.includes(sym)) out.push(sym);
   }
   return out.slice(0, 2).map(CASHTAG);

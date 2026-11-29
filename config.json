@@ -235,7 +235,7 @@
     "model": "agnes-3.0-flash",
     "apiKeyEnv": "AGNES_API_KEY",
     "timeoutMs": 15000,
-    "maxChars": 200
+    "maxChars": 240
   },
   "breakout": {
     "enabled": true,

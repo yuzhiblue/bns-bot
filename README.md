@@ -71,7 +71,7 @@ GitHub 自带 `schedule` 已移除, 仅 CNB 触发）:
 | `news.skipPlatformNotices` | 默认 `true`：**过滤平台自身公告 / 公司动作**（上线交易对、下架、平台币、财报、牌照等），标题同时命中 `platformNames`（平台名）和 `platformActions`（动作词）才拦；行情、链上数据、机构产品、他方事件不受影响。设 `false` 可恢复。词表在两个同名数组里增删 |
 | `news.skipLowValueTopics` | 默认 `true`：**过滤低价值题材**（协议技术细节、机构持仓披露、娱乐八卦、Anthropic 相关）。标题同时命中 `skipTopicRules` 某条规则的**全部词**才拦（规则间 OR，如 `["eip","草案"]`）；默认只查标题，写成 `{ "words": [...], "scope": "all" }` 可连摘要一起查（Anthropic 用这条，因为它常在摘要里出现）。设 `false` 可恢复 |
 | `news.anchorRelevance` | 默认 `enabled:true`：**锚点加分要求交易相关**——资讯提到锚点币种时，标题 / 摘要命中 `tradeWords`（涨跌、突破、成交额、净流入、现货 / 合约…任一）才给满分，否则按 `noSignalFactor`（默认 `0.4`，即 10 分折成 4 分）打折；设 `enabled:false` 恢复旧行为，因子和词表都可改 |
-| `llm` | 资讯 / 热搜榜 / 涨跌榜的解读由 LLM 生成（`enabled` / `baseURL` / `model` / `apiKeyEnv` / `apiKey`）；默认走 Agnes（`apiKeyEnv` 指向仓库 Secret `AGNES_API_KEY`，本地调试可在 `config.local.json` 的 `llm.apiKey` 填明文）；`maxChars` 是榜单解读字数上限（默认 200，合约榜固定 250）；资讯失败时走 A 兜底，热搜 / 涨跌榜 / 形态突破失败时回退 takes.js 规则推导 |
+| `llm` | 资讯 / 热搜榜 / 涨跌榜的解读由 LLM 生成（`enabled` / `baseURL` / `model` / `apiKeyEnv` / `apiKey`）；默认走 Agnes（`apiKeyEnv` 指向仓库 Secret `AGNES_API_KEY`，本地调试可在 `config.local.json` 的 `llm.apiKey` 填明文）；`maxChars` 是榜单解读字数上限（默认 240，合约榜固定 280，截断优先落在完整句子处）；资讯失败时走 A 兜底，热搜 / 涨跌榜 / 形态突破失败时回退 takes.js 规则推导 |
 
 ### 文案结构与字数
 
@@ -94,8 +94,9 @@ GitHub 自带 `schedule` 已移除, 仅 CNB 触发）:
 （可选层：结尾开放式提问 CTA，默认关闭，`post.cta=true` 才追加）
 ```
 
-- 实际约 **200–450 字符**（榜单解读放宽到 3-4 句、上限 200 字，合约榜 250 字），远低于 2,100 上限；`buildPost` 里 950 的截断只是兜底。
-- **榜单 / 突破解读要点名数字并做对比**：LLM prompt 要求点名两个币种及涨跌幅、算出相差多少个百分点，不写"分歧不小"这类通用感想；形态突破也走 LLM 点评（失败才回退 `takes.js` 按突破方向和数量推导），不再逐字重复固定收尾。`llm.maxChars` 控制解读长度（默认 200，合约榜 250）。
+- 实际约 **220–480 字符**（榜单解读 3 句以内、上限 240 字，合约榜 280 字；超长时在完整句子处截断，不切半句），远低于 2,100 上限；`buildPost` 里 950 的截断只是兜底。
+- **榜单 / 突破解读要点名数字并做对比**：差值由代码先算好写进 prompt 的【已算好的对比】，LLM 只照用、不许自己心算，也不许写"误述/纠正/这里明确"这类自我纠错过程；形态突破也走 LLM 点评（失败才回退 `takes.js` 按突破方向和数量推导），不再逐字重复固定收尾。`llm.maxChars` 控制解读长度（默认 240，合约榜 280）。
+- **榜单过滤稳定币**：热搜 / 涨跌榜 / 合约榜在抓取阶段剔除 USD1、USDT、USDC、DAI 等稳定币（含脱锚币），避免"USD1 +6.3%"这种没有交易意义的对比混进榜单。
 - **资讯帖追加盘面锚点句**：新闻提到的币如果正好在本轮榜单里，在 LLM 改写**之后**确定性地附一句真实涨跌幅（如"提到 BTC 的话，它今天在热搜榜上是 -2.1%"）。不进 LLM prompt、不参与数字校验，所以不会增加 A 兜底概率；设 `news.anchorQuote=false` 可关。
 - **资讯不设静默时段**（`news.quietHours=[]`，2026-11-18 起）：原先 `[0-7]` 让凌晨 8 个 slot 无资讯可发、
   而榜单类有 240min 冷却 + 确定性兜底源（trend）已移除，导致凌晨大量空轮、日发帖数掉到 14-18。
