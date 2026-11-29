@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_erhdj9",
     "news_12inp92",
     "news_1ada2lw",
     "news_1bsharu",
@@ -199,19 +198,14 @@
     "breakout_2026-11-29_WLFIlow",
     "trending_2026-11-29_WLFI_PENGU_EVAA_QNT_BTC_USD1",
     "foresight_118789",
-    "trending_2026-11-29_ZYLO_WLFI_BTC_ZEC_PENGU_TAG"
+    "trending_2026-11-29_ZYLO_WLFI_BTC_ZEC_PENGU_TAG",
+    "breakout_2026-11-30_WLFIlow"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1795957718034,
-  "todayPosted": 6,
-  "todayKey": "Sun Nov 29 2026",
+  "lastPostAt": 1795968522326,
+  "todayPosted": 1,
+  "todayKey": "Mon Nov 30 2026",
   "postHistory": [
-    {
-      "id": 390185434764643,
-      "kind": "news",
-      "at": 1795151316008,
-      "text": "日前看到消息说加拿大皇家银行披露了对比特币储备公司 Strive 的持仓情况，增持比例达到了 58%，持股总数达到 74,035 股，价值 120 万美元。Bitcoin Treasuries 在 X 平台发文确认了这些细节，看来传统大行对这类公司的关注确实很具体。\n\n$BTC #加密资讯"
-    },
     {
       "id": 390200323557284,
       "kind": "binanceMovers",
@@ -505,36 +499,40 @@
       "kind": "trending",
       "at": 1795957718034,
       "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. ZYLO (+0.9%)\n2. WLFI (-16.0%)\n3. BTC (-0.4%)\n4. ZEC (+0.1%)\n5. PENGU (-2.2%)\n6. TAG (+30.5%)\n\n榜单中 TAG 上涨 30.5% 与 WLFI 下跌 16.0% 形成鲜明反差，两者价差达 46.5 个百分点。除 WLFI 外，其余上榜币种多为中小市值项目，仅比"
+    },
+    {
+      "id": 393532711727985,
+      "kind": "breakout",
+      "at": 1795968522326,
+      "text": "🔺 日线突破监控\n\nWLFI 今天摸到 20 日新低，现价 0.0162\n\nWLFI 今日摸到20日新低，现价0.0162。此前的低点为0.0156，现价相比该低点高出0.0006。在提供的数据中，WLFI是唯一触发日线突破监控的币种。\n\n$WLFI #行情异动 #技术分析"
     }
   ],
   "timeline": [
-    1795881600000,
-    1795892400000,
-    1795903200000,
-    1795914000000,
-    1795924800000,
-    1795935600000,
-    1795946400000,
-    1795957200000
+    1795968000000,
+    1795978800000,
+    1795989600000,
+    1796000400000,
+    1796011200000,
+    1796022000000,
+    1796032800000,
+    1796043600000
   ],
-  "timelineKey": "2026-11-29",
+  "timelineKey": "2026-11-30",
   "timelineIdx": 0,
-  "timelineSentCount": 6,
-  "timelineDay": "2026-11-29",
-  "lastRunAt": 1795957703481,
-  "lastFetchAt": 1795957703481,
+  "timelineSentCount": 1,
+  "timelineDay": "2026-11-30",
+  "lastRunAt": 1795968502827,
+  "lastFetchAt": 1795968502827,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
-    "WLFIUSDT",
     "SOLUSDT",
     "ZECUSDT",
-    "PORTALUSDT",
     "XRPUSDT",
-    "UUSDT",
-    "BNBUSDT"
+    "BNBUSDT",
+    "WLFIUSDT"
   ],
-  "symbolsUpdatedAt": "2026-11-29",
+  "symbolsUpdatedAt": "2026-11-30",
   "symbolsMeta": {
     "topN": 16,
     "minUsd": 30000000,
@@ -547,6 +545,6 @@
     "market": 1795450139374,
     "trend": 1794964121240,
     "binanceMovers": 1795752535368,
-    "breakout": 1795925313223
+    "breakout": 1795968522326
   }
 }
