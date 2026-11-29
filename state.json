@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_rphv0b",
     "news_1p4uuc5",
     "news_1w6pelg",
     "news_r758zv",
@@ -199,19 +198,14 @@
     "trending_2026-11-28_PORTAL_TAO_HYPE_BTC_NEAR_VVV",
     "breakout_2026-11-28_Ulow",
     "news_11gwhy9",
-    "trending_2026-11-29_WLFI_VAR_ZYLO_USD1_BTC_SOL"
+    "trending_2026-11-29_WLFI_VAR_ZYLO_USD1_BTC_SOL",
+    "breakout_2026-11-29_WLFIlow"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1795903711089,
-  "todayPosted": 2,
+  "lastPostAt": 1795925313223,
+  "todayPosted": 3,
   "todayKey": "Sun Nov 29 2026",
   "postHistory": [
-    {
-      "id": 390126476756923,
-      "kind": "news",
-      "at": 1795136921998,
-      "text": "CZ 直接转发了《福布斯》对 Netflix 新剧《The Altruists》的影评，指出剧里把他写成了“邦德电影式反派”，还编造剧情让他通过社交活动给 FTX 创始人 Sam Bankman-Fried（SBF）施压。有意思的是，《福布斯》在文中明确提到，目前没有公开证据表明 CZ 曾有过此类行为。该剧定于 11 月 19 日上线，主要围绕 SBF 与 Alameda Research 前联席"
-    },
     {
       "id": 390141254989933,
       "kind": "breakout",
@@ -505,20 +499,30 @@
       "kind": "trending",
       "at": 1795903711089,
       "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. WLFI (-53.9%)\n2. VAR (+1864.9%)\n3. ZYLO (-0.8%)\n4. USD1 (-0.2%)\n5. BTC (-0.6%)\n6. SOL (-1.9%)\n\nVAR 24小时大涨1864.9%与WLFI的53.9%跌幅形成极端反差，显示热度高度集中在个别中小市值项目上，而BTC、SOL等主流币种波动均在2%以内。榜单结"
+    },
+    {
+      "id": 393355727221106,
+      "kind": "breakout",
+      "at": 1795925313223,
+      "text": "🔺 日线突破监控\n\nWLFI 今天摸到 20 日新低，现价 0.017\n\nWLFI 现价 0.017，今日已跌破 20 日低点 0.0156，创出 20 日新低。该币种收盘价相对此前 20 日低点 0.0156 的下跌幅度为 9.0%，是所有监控币种中偏离原区间最远的。\n\n$WLFI #行情异动 #技术分析"
     }
   ],
   "timeline": [
     1795881600000,
+    1795892400000,
     1795903200000,
+    1795914000000,
     1795924800000,
-    1795946400000
+    1795935600000,
+    1795946400000,
+    1795957200000
   ],
   "timelineKey": "2026-11-29",
   "timelineIdx": 0,
-  "timelineSentCount": 2,
+  "timelineSentCount": 3,
   "timelineDay": "2026-11-29",
-  "lastRunAt": 1795903701835,
-  "lastFetchAt": 1795903701835,
+  "lastRunAt": 1795925303441,
+  "lastFetchAt": 1795925303441,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -543,6 +547,6 @@
     "market": 1795450139374,
     "trend": 1794964121240,
     "binanceMovers": 1795752535368,
-    "breakout": 1795860514480
+    "breakout": 1795925313223
   }
 }
