@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_1w6pelg",
     "news_r758zv",
     "news_erhdj9",
     "news_12inp92",
@@ -199,19 +198,14 @@
     "news_11gwhy9",
     "trending_2026-11-29_WLFI_VAR_ZYLO_USD1_BTC_SOL",
     "breakout_2026-11-29_WLFIlow",
-    "trending_2026-11-29_WLFI_PENGU_EVAA_QNT_BTC_USD1"
+    "trending_2026-11-29_WLFI_PENGU_EVAA_QNT_BTC_USD1",
+    "foresight_118789"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1795936119705,
-  "todayPosted": 4,
+  "lastPostAt": 1795946918758,
+  "todayPosted": 5,
   "todayKey": "Sun Nov 29 2026",
   "postHistory": [
-    {
-      "id": 390155983951530,
-      "kind": "news",
-      "at": 1795144125863,
-      "text": "日前 SoSoValue 数据显示，美东时间 11 月 19 日 美国 NEAR、ZEC 现货 ETF 单日合计净流出 138.82 万美元，其中 NEAR 净流出 68.03 万美元，ZEC 净流出 70.79 万美元。讲真，虽然 Bitwise NEAR ETF（NRR） 当日录得 68.03 万美元 的净流出，但它的历史累计净流入仍达 7774.83 万美元，且截至发稿前 NEAR 现货 E"
-    },
     {
       "id": 390170852427780,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1795936119705,
       "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. WLFI (-6.2%)\n2. PENGU (-2.6%)\n3. EVAA (+7.4%)\n4. QNT (-3.7%)\n5. BTC (-0.4%)\n6. USD1 (+6.3%)\n\nWLFI 24h下跌6.2%，跌幅深于QNT的3.7%，两者相差2.5个百分点。USD1 24h上涨6.3%，涨幅超过EVAA的7.4%的误述，实际是EVAA涨幅6."
+    },
+    {
+      "id": 393444223680942,
+      "kind": "news",
+      "at": 1795946918758,
+      "text": "孙宇晨在 2026 币安区块链周活动上提到，代币化股票是 TRON 今年的优先事项，计划于 12 月底上线。除了已上线的 B.AI，他还在同月发布了全新 AI 应用。他还回顾了当年在 FTX 宣布破产后 10 分钟提出收购要约但未能达成的经历，认为若当时成功，用户可即时拿回资金，无需等待数年的清算周期。\n\n#加密资讯"
     }
   ],
   "timeline": [
@@ -519,10 +519,10 @@
   ],
   "timelineKey": "2026-11-29",
   "timelineIdx": 0,
-  "timelineSentCount": 4,
+  "timelineSentCount": 5,
   "timelineDay": "2026-11-29",
-  "lastRunAt": 1795936108329,
-  "lastFetchAt": 1795936108329,
+  "lastRunAt": 1795946904969,
+  "lastFetchAt": 1795946904969,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -543,7 +543,7 @@
   "lastPostAtByKind": {
     "movers": 1795169338256,
     "trending": 1795936119705,
-    "news": 1795882129188,
+    "news": 1795946918758,
     "market": 1795450139374,
     "trend": 1794964121240,
     "binanceMovers": 1795752535368,
