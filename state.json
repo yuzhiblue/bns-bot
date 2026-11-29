@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_r758zv",
     "news_erhdj9",
     "news_12inp92",
     "news_1ada2lw",
@@ -199,19 +198,14 @@
     "trending_2026-11-29_WLFI_VAR_ZYLO_USD1_BTC_SOL",
     "breakout_2026-11-29_WLFIlow",
     "trending_2026-11-29_WLFI_PENGU_EVAA_QNT_BTC_USD1",
-    "foresight_118789"
+    "foresight_118789",
+    "trending_2026-11-29_ZYLO_WLFI_BTC_ZEC_PENGU_TAG"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1795946918758,
-  "todayPosted": 5,
+  "lastPostAt": 1795957718034,
+  "todayPosted": 6,
   "todayKey": "Sun Nov 29 2026",
   "postHistory": [
-    {
-      "id": 390170852427780,
-      "kind": "trending",
-      "at": 1795147755867,
-      "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. BTC (-1.6%)\n2. PEARL (-8.8%)\n3. NEAR (-9.9%)\n4. ANTHROPIC (-25.2%)\n5. XRP (-0.5%)\n6. HYPE (-1.9%)\n\nNEAR Protocol 24小时下跌9.9%，Pearl 下跌8.8%，两者跌幅显著大于榜单平均。六只代币全部为负收益，其中主流币如 Bitcoin "
-    },
     {
       "id": 390185434764643,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1795946918758,
       "text": "孙宇晨在 2026 币安区块链周活动上提到，代币化股票是 TRON 今年的优先事项，计划于 12 月底上线。除了已上线的 B.AI，他还在同月发布了全新 AI 应用。他还回顾了当年在 FTX 宣布破产后 10 分钟提出收购要约但未能达成的经历，认为若当时成功，用户可即时拿回资金，无需等待数年的清算周期。\n\n#加密资讯"
+    },
+    {
+      "id": 393488457458126,
+      "kind": "trending",
+      "at": 1795957718034,
+      "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. ZYLO (+0.9%)\n2. WLFI (-16.0%)\n3. BTC (-0.4%)\n4. ZEC (+0.1%)\n5. PENGU (-2.2%)\n6. TAG (+30.5%)\n\n榜单中 TAG 上涨 30.5% 与 WLFI 下跌 16.0% 形成鲜明反差，两者价差达 46.5 个百分点。除 WLFI 外，其余上榜币种多为中小市值项目，仅比"
     }
   ],
   "timeline": [
@@ -519,10 +519,10 @@
   ],
   "timelineKey": "2026-11-29",
   "timelineIdx": 0,
-  "timelineSentCount": 5,
+  "timelineSentCount": 6,
   "timelineDay": "2026-11-29",
-  "lastRunAt": 1795946904969,
-  "lastFetchAt": 1795946904969,
+  "lastRunAt": 1795957703481,
+  "lastFetchAt": 1795957703481,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -542,7 +542,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1795169338256,
-    "trending": 1795936119705,
+    "trending": 1795957718034,
     "news": 1795946918758,
     "market": 1795450139374,
     "trend": 1794964121240,
