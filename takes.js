@@ -149,12 +149,33 @@ function binanceMoversTake(m) {
   return `${parts.join("；")}。${compare}；${up.length} 涨对 ${down.length} 跌。`;
 }
 
+// 价格格式化: 低价币保留有效位, 高价币最多两位小数
+function priceStr(n) {
+  const v = Number(n);
+  if (!Number.isFinite(v)) return "—";
+  return Math.abs(v) >= 1 ? v.toLocaleString("en-US", { maximumFractionDigits: 2 }) : v.toPrecision(4);
+}
+
+// 形态突破的规则回退: LLM 失败时用, 按实际突破方向和数量说话, 不再固定一句收尾。
+function breakoutTake(m) {
+  const rows = (m.items ?? []).slice(0, 3);
+  if (!rows.length) return "";
+  const parts = rows.map((r) => `${r.sym} ${r.dir === "high" ? "新高" : "新低"} ${priceStr(r.price)}`);
+  const hi = rows.filter((r) => r.dir === "high").length;
+  const lo = rows.length - hi;
+  const shape = hi && lo
+    ? `${hi} 个新高、${lo} 个新低同时出现，方向并不一致`
+    : hi ? "清一色是新高，买盘推得比较集中" : "清一色是新低，卖方占了上风";
+  return `${parts.join("、")}。${shape}；单日破位能不能延续，还要看后续成交是否跟上。`;
+}
+
 function buildTake(m) {
   switch (m.kind) {
     case "market": return marketTake(m);
     case "trending": return trendingTake(m);
     case "movers": return moversTake(m);
     case "binanceMovers": return binanceMoversTake(m);
+    case "breakout": return breakoutTake(m);
     default: return "";
   }
 }

@@ -3,7 +3,7 @@
  * bns-bot — 币安广场自动发帖机器人（GitHub Actions 纯云端单次模式）
  * 抓取行情异动 / 热搜榜 / 涨跌榜 / 资讯 RSS / Foresight / 形态突破 / 币安合约涨跌榜 → 生成带 $币种 的帖子 → 调官方 OpenAPI 发布
  *
- * 每次运行只跑一轮就退出, 由外部定时器(CNB, 每 15 分钟 POST workflow_dispatch)唤起;
+ * 每次运行只跑一轮就退出, 由外部定时器(CNB, 每 3 小时 POST workflow_dispatch)唤起;
  * 状态靠 state.json 持久化,
  * 配置: 仓库 config.json 为基准(不含 Key), 云端由 workflow 把 Secret 里的 openApiKey 注入;
  * 本地可放 config.local.json(含 Key, gitignore, 优先)。没有常驻进程、没有长连接。
@@ -281,15 +281,19 @@ async function fetchTrending(cfg) {
     const j = await fetchJson("https://api.coingecko.com/api/v3/search/trending", {}, 15000);
     const coins = j?.coins ?? [];
     if (!coins.length) return [];
-    const items = coins.slice(0, cfg.trending?.topN ?? 6).map((c) => {
-      const item = c.item ?? {};
-      return {
-        sym: (item.symbol ?? "").toUpperCase(),
-        name: item.name ?? (item.symbol ?? "").toUpperCase(),
-        rank: c.market_cap_rank ?? item.market_cap_rank ?? "",
-        data: item.data ?? {},
-      };
-    }).filter((x) => x.sym);
+    const items = cleanListing(
+      coins.slice(0, cfg.trending?.topN ?? 6).map((c) => {
+        const item = c.item ?? {};
+        return {
+          sym: (item.symbol ?? "").toUpperCase(),
+          name: item.name ?? (item.symbol ?? "").toUpperCase(),
+          rank: c.market_cap_rank ?? item.market_cap_rank ?? "",
+          data: item.data ?? {},
+        };
+      }).filter((x) => x.sym),
+      (x) => x.data?.price_change_percentage_24h?.usd
+    );
+    if (!items.length) { log("  热搜: 榜单均为 0% 或异常波动, 跳过"); return []; }
     log(`  热搜: ${items.length} 个热搜币`);
     // id 按当天币种列表签名: 列表没变 → 同 id 被去重不再发; 列表有变 → 新内容可再发(一天可多条)。
     return [{ id: `trending_${today}_${items.map((x) => x.sym).join("_")}`, kind: "trending", items, ts: Date.now() }];
@@ -310,7 +314,10 @@ async function fetchMovers(cfg) {
     if (!Array.isArray(arr) || !arr.length) return [];
     const gainers = [...arr].sort((a, b) => b.price_change_percentage_24h - a.price_change_percentage_24h).slice(0, topN);
     const losers = [...arr].sort((a, b) => a.price_change_percentage_24h - b.price_change_percentage_24h).slice(0, topN);
-    const filtered = [...gainers, ...losers].filter((c) => Math.abs(c.price_change_percentage_24h ?? 0) >= minAbsPct);
+    const filtered = [...gainers, ...losers].filter((c) => {
+      const pct = Math.abs(c.price_change_percentage_24h ?? 0);
+      return pct >= minAbsPct && pct <= MAX_LIST_ABS_PCT;
+    });
     if (!filtered.length) { log(`  涨跌榜: 24h 波动均 < ${minAbsPct}%, 跳过`); return []; }
     const items = filtered.map((c) => ({
       sym: (c.symbol || "").toUpperCase(), name: c.name,
@@ -383,7 +390,7 @@ async function fetchBinanceMovers(cfg) {
       .filter((x) => String(x.symbol ?? "").endsWith("USDT") && !SHELL_BASES.has(String(x.base ?? "")))
       .filter((x) => Number(x.quote_volume) >= minUsd)
       .map((x) => ({ sym: String(x.base), pct: Number(x.change_pct), price: Number(x.price) }))
-      .filter((x) => x.sym && Number.isFinite(x.pct));
+      .filter((x) => x.sym && Number.isFinite(x.pct) && x.pct !== 0 && Math.abs(x.pct) <= MAX_LIST_ABS_PCT);
     if (!rows.length) { log("  合约榜(币安): 无符合条件的交易对, 跳过"); return []; }
     const topN = cfg.binanceMovers?.topN ?? 5;
     const up = [...rows].sort((a, b) => b.pct - a.pct).slice(0, topN);
@@ -541,14 +548,14 @@ async function translateTitlesWithLlm(raw, cfg) {
   return results;
 }
 
-// 榜单解读: 热搜/涨跌榜由 LLM 点评榜单结构。
+// 榜单/突破解读: 由 LLM 点评结构, 要求落在具体数字和对比上。
 // 硬约束: 只用给定数据, 不编造事实、不猜具体原因、不给买卖建议; 失败返回 null,
 // 回退 takes.js 规则推导。资讯的解读走 genNewsRewrite(整帖改写), 不经过本函数。
 async function genTake(m, cfg) {
   const system = [
     "你是币安广场一个加密资讯号的运营, 写有观点但不煽动的中文短评。",
     "只用给定的数据, 不编造新事实、不猜具体原因、不预测具体价格、不给买卖建议。",
-    "不要用'暴跌/崩盘/狂潮'等煽动词; 控制在 3 句以内; 不要以问号结尾; 不要用'解读:'这类前缀, 直接给正文。",
+    "不要用'暴跌/崩盘/狂潮'等煽动词; 控制在 3-4 句; 每句都要落在具体数字或价位上, 不写空泛感想; 不要以问号结尾; 不要用'解读:'这类前缀, 直接给正文。",
   ].join("");
   let user;
   if (m.kind === "trending") {
@@ -557,21 +564,26 @@ async function genTake(m, cfg) {
       const pct = (typeof chg === "number") ? ` 24h${chg >= 0 ? "+" : ""}${chg.toFixed(1)}%` : "";
       return `${i + 1}. ${x.name}(${x.sym})${pct}`;
     }).join("\n");
-    user = `CoinGecko 当前热搜榜:\n${list}\n\n点评这个榜单: 点名 1-2 个具体币种及其 24h 涨跌幅, 再说榜单结构(涨跌分布、主流币还是中小市值占多数、热度是否集中在个别币)。只陈述榜单里有的数据, 不猜原因、不给买卖建议; 2-3 句, 不要用"热搜排名反映的是注意力"这类空泛套话, 不要以问号结尾。`;
+    user = `CoinGecko 当前热搜榜:\n${list}\n\n点评这个榜单: 点名两个具体币种及其 24h 涨跌幅, 并明确做一次对比(谁涨得更多/谁跌得更深, 相差多少个百分点); 再说榜单结构(涨跌分布、主流币还是中小市值占多数、热度是否集中在个别币)。只陈述榜单里有的数据, 不猜原因、不给买卖建议; 3-4 句, 不要用"热搜排名反映的是注意力"这类空泛套话, 不要以问号结尾。`;
   } else if (m.kind === "movers") {
     const list = m.items.map((x) => `${x.name}(${x.sym}) 24h ${x.pct >= 0 ? "+" : ""}${(x.pct ?? 0).toFixed(1)}%`).join("\n");
-    user = `24h 领涨/领跌榜(波动≥4%):\n${list}\n\n点评榜单结构: 点名领涨和领跌各 1 个具体币种及涨跌幅, 再说双方数量对比和集中度。只基于榜单数据, 不猜原因、不给买卖建议; 2-3 句, 不用空泛套话, 不要以问号结尾。`;
+    user = `24h 领涨/领跌榜(波动≥4%):\n${list}\n\n点评榜单结构: 点名领涨和领跌各 1 个具体币种及涨跌幅, 算出两端相差多少个百分点并做一次对比; 再说双方数量对比和集中度。只基于榜单数据, 不猜原因、不给买卖建议; 3-4 句, 不用空泛套话, 不要以问号结尾。`;
   } else if (m.kind === "binanceMovers") {
     const fmt = (x) => `${x.sym} ${(x.pct ?? 0) >= 0 ? "+" : ""}${(x.pct ?? 0).toFixed(1)}%`;
     const ups = (m.up ?? []).map(fmt).join(" / ");
     const downs = (m.down ?? []).map(fmt).join(" / ");
-    user = `币安永续合约 24h 涨跌榜(仅币安, 已排除其他交易所):\n领涨: ${ups || "无"}\n领跌: ${downs || "无"}\n\n点评这份榜单, 必须给出能从数字核对的具体关系, 不要写感想:\n1. 点名涨幅第一和跌幅第一的币种及具体涨跌幅;\n2. 比较领涨第一和第二的差距——是断层领先还是咬得很近;\n3. 比较领涨端和领跌端谁的波动更极端;\n4. 指出是否单边(某一端没有币达到波动门槛)。\n只陈述榜单里有的数据, 不猜原因、不给买卖建议、不预测价格; 2-3 句; 不要以问号结尾。\n严禁写"合约带杠杆""涨得急回撤也快""榜单只是快照""看个热闹""背后的资金动向才是重点""市场情绪起落快"这类能套到任何一天的通用句。`;
+    user = `币安永续合约 24h 涨跌榜(仅币安, 已排除其他交易所):\n领涨: ${ups || "无"}\n领跌: ${downs || "无"}\n\n点评这份榜单, 必须给出能从数字核对的具体关系, 不要写感想:\n1. 点名涨幅第一和跌幅第一的币种及具体涨跌幅;\n2. 比较领涨第一和第二的差距——是断层领先还是咬得很近;\n3. 比较领涨端和领跌端谁的波动更极端;\n4. 指出是否单边(某一端没有币达到波动门槛)。\n只陈述榜单里有的数据, 不猜原因、不给买卖建议、不预测价格; 3-4 句; 不要以问号结尾。\n严禁写"合约带杠杆""涨得急回撤也快""榜单只是快照""看个热闹""背后的资金动向才是重点""市场情绪起落快"这类能套到任何一天的通用句。`;
+  } else if (m.kind === "breakout") {
+    const list = (m.items ?? []).map((x) =>
+      `${x.sym} 今日摸到 ${x.lookback ?? 20} 日${x.dir === "high" ? "新高" : "新低"}, 现价 ${fmtPrice(x.price)}, 此前的${x.dir === "high" ? "高点" : "低点"} ${fmtPrice(x.level)}`
+    ).join("\n");
+    user = `日线突破监控(现价 vs 此前 20 日极值):\n${list}\n\n点评: 点名具体币种和现价, 说明它越过了哪个价位, 再比较几个币里谁离原区间最远。只陈述上面的数字, 不猜原因、不预测后续涨跌、不给买卖建议; 3-4 句; 不要以问号结尾。严禁"这种位置光看一根线判断不了什么""能不能站稳还得确认"这类放之四海皆准的收尾。`;
   } else {
     return null;
   }
-  // 合约榜要点名多个数字、做两侧比较, 130 字容易截断, 单独放宽字数与 token 预算
+  // 合约榜要点名多个数字、做两侧比较, 预算再放宽一档
   const deep = m.kind === "binanceMovers";
-  const opts = { temperature: 0.6, maxTokens: deep ? 280 : 200 };
+  const opts = { temperature: 0.6, maxTokens: deep ? 340 : 280 };
   let text = await llmChat(cfg, system, user, { ...opts, label: "LLM 解读" });
   if (!text) {
     log("  LLM 解读首次失败, 重试一次");
@@ -580,7 +592,7 @@ async function genTake(m, cfg) {
   if (!text) return null;
   const clean = text.replace(/\s+/g, " ");
   log(`  LLM 解读 OK(${clean.length}字)`);
-  return clean.slice(0, deep ? 190 : (cfg.llm?.maxChars ?? 130));
+  return clean.slice(0, deep ? 250 : (cfg.llm?.maxChars ?? 200));
 }
 
 // LLM 整帖改写: 把新闻标题+摘要改写成口语化的个人分享帖, 降低"搬运"判定风险。
@@ -797,6 +809,32 @@ async function fetchForesight(cfg) {
 // ---------- 帖子生成(从 templates.js 读词库) ----------
 
 const CASHTAG = (sym) => `$${sym}`;
+
+// 榜单里的极端涨跌幅几乎都是小微币或数据异常(实测 +3404% / +1864%), 既没有交易参考价值,
+// 也会把 cashtag 引到没有流量的小币讨论区。抓取阶段就剔除这些条目(去重 id 按过滤后的列表算),
+// 但不丢掉整个素材、不减少发帖 slot, 避免为了单帖质量把发帖频率也砍掉。
+// 0% 占位项(榜单数据缺失)同样剔除。
+const MAX_LIST_ABS_PCT = config.post?.maxListingAbsPct ?? 500;
+function cleanListing(items, getPct) {
+  return (items ?? []).filter((it) => {
+    const pct = Number(getPct(it));
+    return Number.isFinite(pct) && pct !== 0 && Math.abs(pct) <= MAX_LIST_ABS_PCT;
+  });
+}
+
+// 榜单/突破类帖子的 cashtag 直接取素材里的币种符号, 不复用 extractCashtags:
+// 那个启发式会把 CEO / ETP / 人名缩写当币, 实测发出过 $CJ / $ETP。
+function materialCashtags(symbols, limit = 2) {
+  const out = [];
+  for (const raw of symbols ?? []) {
+    const sym = String(raw ?? "").toUpperCase().replace(/USDT$/, "");
+    if (!/^[A-Z0-9]{2,10}$/.test(sym) || out.includes(sym)) continue;
+    out.push(sym);
+    if (out.length >= limit) break;
+  }
+  return out.map(CASHTAG);
+}
+
 // 价格格式化: 低价币保留有效数字(如 0.00000452), 不能四舍五入成 0
 function fmtPrice(p) {
   const n = Number(p);
@@ -873,7 +911,8 @@ function genTrendingPost(m, cfg) {
   });
   lines.push(...takeLines(m, cfg));
   lines.push(...ctaLines(m, cfg, ""));
-  lines.push("", "#热搜币种 #加密资讯");
+  const tags = [...materialCashtags(m.items.slice(0, 6).map((x) => x.sym)), "#热搜币种", "#加密资讯"];
+  lines.push("", tags.join(" "));
   return lines.join("\n");
 }
 
@@ -889,7 +928,9 @@ function genMoversPost(m, cfg) {
   lines.push(...takeLines(m, cfg));
   lines.push("", closer);
   lines.push(...ctaLines(m, cfg, closer));
-  lines.push("", "#涨跌榜单 #行情异动");
+  // cashtag 取涨跌两端各自的领头币, 进对应讨论区; 不再只挂泛标签。
+  const tags = [...materialCashtags([up[0]?.sym, down[0]?.sym, up[1]?.sym, down[1]?.sym]), "#涨跌榜单", "#行情异动"];
+  lines.push("", tags.join(" "));
   return lines.join("\n");
 }
 
@@ -902,14 +943,11 @@ function genBreakoutPost(m, cfg) {
   for (const x of m.items) {
     lines.push(`${x.sym} 今天摸到 ${x.dir === "high" ? `${x.lookback ?? 20} 日新高` : `${x.lookback ?? 20} 日新低`}，现价 ${fmtPrice(x.price)}`);
   }
-  const hi = m.items.some((x) => x.dir === "high");
-  lines.push("", hi
-    ? "价格摸到区间上沿，说明买盘确实推了一把，但能不能在这里站稳，单看今天这根线还不够，得后面几天确认。"
-    : "价格探到区间下沿，卖压是有的，不过破位之后能不能延续，还得看接下来几天的成交能不能跟上。");
-  const closer = "这种位置，光看一根线判断不了什么";
-  lines.push("", closer);
-  lines.push(...ctaLines(m, cfg, closer));
-  lines.push("", "#行情异动 #技术分析");
+  // LLM 点评优先；失败时回退 takes.js 按突破方向和数量推导，不再逐字重复固定收尾。
+  lines.push(...takeLines(m, cfg));
+  lines.push(...ctaLines(m, cfg, ""));
+  const tags = [...materialCashtags(m.items.map((x) => x.sym)), "#行情异动", "#技术分析"];
+  lines.push("", tags.join(" "));
   return lines.join("\n");
 }
 
@@ -920,34 +958,44 @@ function genBinanceMoversPost(m, cfg) {
   if (m.down.length) lines.push("领跌：" + m.down.map((i) => `${i.sym} ${pct1(i.pct)}`).join(" / "));
   lines.push(...takeLines(m, cfg));
   lines.push(...ctaLines(m, cfg, ""));
-  lines.push("", "#涨跌榜单 #合约情绪");
+  const tags = [...materialCashtags([m.up?.[0]?.sym, m.down?.[0]?.sym, m.up?.[1]?.sym, m.down?.[1]?.sym]), "#涨跌榜单", "#合约情绪"];
+  lines.push("", tags.join(" "));
   return lines.join("\n");
 }
 
 // 从文本里提取币种符号 → $cashtag(进币安广场对应币种的讨论区, 是比泛标签更大的流量入口)。
-// 只认明确的大写符号和几个高置信全称, 避免把普通英文词当币; 最多 2 个防止堆砌。
+// 旧版把任意 2-10 位大写词都当币, 实测把人名缩写 CJ、ETF/ETP、EIP 提案挂成 $CJ/$ETP/$EIP,
+// 进错讨论区反而掉流量。现改为白名单: 当日成交额池 + 主流币 + 高置信全称, 最多 2 个。
 const KNOWN_COINS = {
   bitcoin: "BTC", ethereum: "ETH", solana: "SOL", ripple: "XRP", binance: "BNB",
   dogecoin: "DOGE", cardano: "ADA", avalanche: "AVAX", chainlink: "LINK",
   polkadot: "DOT", litecoin: "LTC", toncoin: "TON",
 };
-function extractCashtags(text) {
+const MAJOR_SYMBOLS = [
+  "BTC", "ETH", "SOL", "XRP", "BNB", "DOGE", "ADA", "AVAX", "LINK",
+  "DOT", "LTC", "TON", "TRX", "SUI", "ZEC", "NEAR", "UNI", "HYPE",
+];
+function extractCashtags(text, cfg) {
   const s = String(text ?? "");
+  const allowed = new Set(MAJOR_SYMBOLS);
+  for (const sym of Object.values(KNOWN_COINS)) allowed.add(sym);
+  for (const raw of cfg?.market?.symbols ?? []) {
+    const sym = String(raw).toUpperCase().replace(/USDT$/, "");
+    if (/^[A-Z0-9]{2,10}$/.test(sym)) allowed.add(sym);
+  }
   const out = [];
-  // 大写币种符号(3-10 位), 排除常见大写噪音词
-  const NOISE = new Set(["AI", "CEO", "ETF", "US", "UK", "SEC", "FED", "GDP", "CPI", "NFT", "USD", "DXY", "IPO"]);
-  for (const m of s.matchAll(/\b([A-Z]{2,10})\b/g)) {
+  for (const m of s.matchAll(/\b([A-Z0-9]{2,10})\b/g)) {
     const sym = m[1];
-    if (!NOISE.has(sym) && !out.includes(sym)) out.push(sym);
+    if (allowed.has(sym) && !out.includes(sym)) out.push(sym);
   }
   // 英文全称(bitcoin/ethereum...)与中文全称
   for (const [name, sym] of Object.entries(KNOWN_COINS)) {
     if (new RegExp(`\\b${name}\\b`, "i").test(s) && !out.includes(sym)) out.push(sym);
   }
-  for (const [name, sym] of [["比特币", "BTC"], ["以太坊", "ETH"], [" solana ", "SOL"]]) {
-    if (s.includes(name.trim()) && !out.includes(sym)) out.push(sym);
+  for (const [name, sym] of [["比特币", "BTC"], ["以太坊", "ETH"]]) {
+    if (s.includes(name) && !out.includes(sym)) out.push(sym);
   }
-  return out.slice(0, 2).map((sym) => `$${sym}`);
+  return out.slice(0, 2).map(CASHTAG);
 }
 
 // 资讯帖的互动提问: 默认关闭(见 post.cta), 恢复时才生效。
@@ -957,19 +1005,20 @@ function newsQuestion(m, cfg) {
   return pickFrom(TPL.newsQuestions, "cta");
 }
 
-function genNewsPost(m, cfg) {
+function genNewsPost(m, cfg, quotes) {
   // 不显示文章来源平台名(如 CoinDesk / Cointelegraph): 币安广场对"把用户引向第三方平台"敏感,
   // 帖首挂别家媒体名容易被当成引流。m.source 仅保留在素材里供日志排查, 不渲染。
   // 中文资讯优先用 LLM 整帖改写(m.rewrite, 口语化分享帖, 降低搬运判定)。
   // 流量优化: 末行带 $cashtag 进币种讨论区(币安广场主要自然流量入口), 受 autoCashtag 控制。
   // 结尾提问已随 post.cta 默认关闭; 改写失败走 A 兜底(标题+摘要+cashtag)。
-  const tags = cfg.news?.autoCashtag === false ? [] : extractCashtags(`${m.title ?? ""} ${m.summary ?? ""}`);
+  const tags = cfg.news?.autoCashtag === false ? [] : extractCashtags(`${m.title ?? ""} ${m.summary ?? ""}`, cfg);
   const tagLine = [...tags, "#加密资讯"].join(" ");
+  const anchor = newsAnchorLine(tags, cfg, quotes);
   const question = newsQuestion(m, cfg);
   if (m.rewrite) {
     // LLM 改写里若已自带问号, 不再叠加(避免连续两个问句)
     const end = question && !/[？?]/.test(m.rewrite) ? `\n\n${question}` : "";
-    return `${m.rewrite}${end}\n\n${tagLine}`;
+    return `${m.rewrite}${end}${anchor ? `\n\n${anchor}` : ""}\n\n${tagLine}`;
   }
   const isOff = cfg.post?.take === false;
   const lines = [];
@@ -983,6 +1032,7 @@ function genNewsPost(m, cfg) {
   } else if (question) {
     lines.push("", question);
   }
+  if (anchor) lines.push("", anchor);
   lines.push("", tagLine);
   return lines.join("\n");
 }
@@ -1009,8 +1059,8 @@ function anchorHasTradeSignal(m, cfg) {
   const s = `${m.titleEn ?? ""} ${m.title ?? ""} ${m.summary ?? ""}`.toLowerCase();
   return words.some((w) => s.includes(String(w).toLowerCase()));
 }
-function marketAnchorBonus(m, anchors, cfg) {
-  if (!anchors?.size) return 0;
+// 资讯里提到的币种符号: 打分和锚点句共用, 避免两处口径不一致。
+function mentionedSymbols(m) {
   const s = `${m.titleEn ?? ""} ${m.title ?? ""} ${m.summary ?? ""}`;
   const mentioned = new Set();
   for (const x of s.matchAll(/\b([A-Z]{2,12})\b/g)) mentioned.add(x[1].toUpperCase());
@@ -1020,6 +1070,50 @@ function marketAnchorBonus(m, anchors, cfg) {
   for (const [name, sym] of [["比特币", "BTC"], ["以太坊", "ETH"], ["索拉纳", "SOL"]]) {
     if (s.includes(name)) mentioned.add(sym);
   }
+  return mentioned;
+}
+
+// 本轮榜单里各币的真实涨跌幅, 供资讯帖追加"盘面锚点"句用(数据来自同轮抓取, 不编造)。
+function anchorQuotes(candidates) {
+  const map = new Map();
+  const add = (sym, pct, src) => {
+    const s = String(sym ?? "").toUpperCase().replace(/USDT$/, "");
+    const p = Number(pct);
+    if (s && !map.has(s) && Number.isFinite(p)) map.set(s, { sym: s, pct: p, src });
+  };
+  for (const m of candidates ?? []) {
+    if (m.kind === "trending") {
+      for (const it of (m.items ?? [])) {
+        const chg = it.data?.price_change_percentage_24h?.usd;
+        if (typeof chg === "number") add(it.sym, chg, "热搜榜");
+      }
+    }
+    if (m.kind === "movers") for (const it of (m.items ?? [])) add(it.sym, it.pct, "涨跌榜");
+    if (m.kind === "binanceMovers") {
+      for (const it of (m.up ?? [])) add(it.sym, it.pct, "币安合约榜");
+      for (const it of (m.down ?? [])) add(it.sym, it.pct, "币安合约榜");
+    }
+  }
+  return map;
+}
+
+// 资讯帖的盘面锚点句: 只认已通过白名单的 cashtag, 在本轮榜单里查真实涨跌幅。
+// 确定性生成, 不进 LLM prompt, 因此不影响数字校验和 A 兜底路径。
+function newsAnchorLine(tags, cfg, quotes) {
+  if (cfg?.news?.anchorQuote === false || !quotes?.size || !tags?.length) return "";
+  let best = null;
+  for (const tag of tags) {
+    const q = quotes.get(String(tag).replace(/^\$/, ""));
+    if (q && (!best || Math.abs(q.pct) > Math.abs(best.pct))) best = q;
+  }
+  if (!best) return "";
+  const pct = `${best.pct >= 0 ? "+" : ""}${best.pct.toFixed(1)}%`;
+  return `提到 ${best.sym} 的话，它今天在${best.src}上是 ${pct}，可以对照着看。`;
+}
+
+function marketAnchorBonus(m, anchors, cfg) {
+  if (!anchors?.size) return 0;
+  const mentioned = mentionedSymbols(m);
   let hits = 0;
   for (const sym of mentioned) if (anchors.has(sym)) hits++;
   if (!hits) return 0;
@@ -1068,13 +1162,13 @@ function heatScore(m, anchors, cfg) {
   return base + freshBonus;
 }
 
-function buildPost(material, cfg) {
+function buildPost(material, cfg, quotes) {
   let text;
   switch (material.kind) {
     case "market": text = genMarketPost(material, cfg); break;
     case "trending": text = genTrendingPost(material, cfg); break;
     case "movers": text = genMoversPost(material, cfg); break;
-    case "news": text = genNewsPost(material, cfg); break;
+    case "news": text = genNewsPost(material, cfg, quotes); break;
     case "breakout": text = genBreakoutPost(material, cfg); break;
     case "binanceMovers": text = genBinanceMoversPost(material, cfg); break;
     default: return null;
@@ -1470,7 +1564,7 @@ async function runOnce() {
 
   // 1. 先判节奏再抓接口: 没到发帖时点就零请求退出, 且完全不改动 state,
   //    GitHub Actions 也不会为这种空转轮次提交 state.json。
-  //    抓取频率从 CNB 的每 15 分钟一次降到每个 slot(均分模式 = 1440/maxPerDay 分钟)一次。
+  //    抓取频率按时间线 slot 控制: 均分模式 = 1440/maxPerDay 分钟一次(当前 180min)。
   if (config.schedule?.enabled && !forceMode) {
     const gate = timelineGate(state);
     if (!gate.ok) {
@@ -1615,7 +1709,7 @@ async function runOnce() {
   // 资讯: 整帖改写成口语化分享帖(m.rewrite, 降低搬运判定), 失败走 A 兜底;
   // 榜单类: 结构点评(m.take), 失败回退 takes.js 规则推导。合约榜原来只有固定文案,
   // 连续多条一字不差, 现同样走点评, prompt 要求做数字比较(断层/两侧力量), 不用通用感想。
-  const TAKE_KINDS = ["news", "trending", "movers", "binanceMovers"];
+  const TAKE_KINDS = ["news", "trending", "movers", "binanceMovers", "breakout"];
   if (TAKE_KINDS.includes(material.kind)
       && (material.kind !== "news" || material.lang === "zh")
       && config.post?.take !== false && !config.dryRun) {
@@ -1629,7 +1723,8 @@ async function runOnce() {
       log(`← LLM 解读结果: ${material.take ? `OK(${material.take.length}字)` : "null(规则推导)"}`);
     }
   }
-  const text = buildPost(material, config);
+  // 资讯帖的盘面锚点句要用本轮真实榜单数据, 在生成文案时一并传入。
+  const text = buildPost(material, config, anchorQuotes(fresh));
   log(`本轮待发 [${material.kind}]:\n${text}`);
 
   if (config.dryRun && !forceMode) {

@@ -30,13 +30,14 @@
   "schedule": {
     "enabled": true,
     "evenSpread": true,
-    "maxPerDay": 4,
+    "maxPerDay": 8,
     "timezone": "Asia/Shanghai"
   },
   "post": {
     "hashtags": [],
     "disclaimer": "",
     "imageCard": true,
+    "maxListingAbsPct": 500,
     "cta": false,
     "take": true,
     "kindCooldownMinutes": {
@@ -164,6 +165,7 @@
     ],
     "quietHours": [],
     "autoCashtag": true,
+    "anchorQuote": true,
     "topicBoostWords": [
       "上线",
       "现货",
@@ -233,7 +235,7 @@
     "model": "agnes-3.0-flash",
     "apiKeyEnv": "AGNES_API_KEY",
     "timeoutMs": 15000,
-    "maxChars": 130
+    "maxChars": 200
   },
   "breakout": {
     "enabled": true,
