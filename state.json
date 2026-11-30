@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_o1725t",
     "news_1rvrjt5",
     "trending_2026-11-14_AKE_BTC_PEARL_PENGU_NEAR_ETH",
     "movers_2026-11-14_FIGR_HELOC_SOL_ADA_ZEC",
@@ -199,19 +198,14 @@
     "news_1itu6lp",
     "foresight_118823",
     "news_1ela6ta",
-    "news_thhcrz"
+    "news_thhcrz",
+    "trending_2026-11-30_PENGU_WLFI_BTC_FIGHT_SOL"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796018918944,
-  "todayPosted": 13,
+  "lastPostAt": 1796020721200,
+  "todayPosted": 14,
   "todayKey": "Mon Nov 30 2026",
   "postHistory": [
-    {
-      "id": 390391961349451,
-      "kind": "news",
-      "at": 1795201737551,
-      "text": "1.49 亿美元被盗资产里，至少有 2310 枚 BTC 跑进了 CoinJoin 混币交易。Elliptic 监测到，约 90% 的这类混币活动集中在 11 月 17 日之后，源头是 48.8 万枚 ETH 通过 THORChain 兑换而来，其中约 7000 万美元在数小时内完成了混币。\n\n$BTC $ETH #加密资讯"
-    },
     {
       "id": 390406645473562,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1796018918944,
       "text": "俄罗斯12月1日开放加密货币交易，T-Bank Investments、VTB和Rikom-Trust几家券商直接表态先不提供USDT服务。Finam那边还在琢磨要不要入局。国家清算中心把USDT划成了“外国数字工具”，导致它吃不到数字货币的增值税豁免，年底前按22%税率交。\n\n提到 BTC 的话，它今天在热搜榜上是 +0.7%，可以对照着看。\n\n$BTC $ETH #加密资讯"
+    },
+    {
+      "id": 393746518450481,
+      "kind": "trending",
+      "at": 1796020721200,
+      "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. PENGU (+2.1%)\n2. WLFI (-20.3%)\n3. BTC (+1.0%)\n4. FIGHT (+227.0%)\n5. SOL (+1.6%)\n\n榜单中涨幅第一的FIGHT上涨227.0%，跌幅第一的WLFI下跌20.3%，两端相差247.3个百分点。 在5个上榜币种中，3个上涨、2个下跌，其中主流币（BTC、SOL）仅占2席，中小市"
     }
   ],
   "timeline": [
@@ -559,10 +559,10 @@
   ],
   "timelineKey": "2026-11-30",
   "timelineIdx": 0,
-  "timelineSentCount": 13,
+  "timelineSentCount": 14,
   "timelineDay": "2026-11-30",
-  "lastRunAt": 1796018903008,
-  "lastFetchAt": 1796018903008,
+  "lastRunAt": 1796020704616,
+  "lastFetchAt": 1796020704616,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -580,7 +580,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796008159651,
-    "trending": 1796004536286,
+    "trending": 1796020721200,
     "news": 1796018918944,
     "market": 1795450139374,
     "trend": 1794964121240,
