@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_1rvrjt5",
     "trending_2026-11-14_AKE_BTC_PEARL_PENGU_NEAR_ETH",
     "movers_2026-11-14_FIGR_HELOC_SOL_ADA_ZEC",
     "trending_2026-11-14_BTC_AKE_SOL_HYPE_PENGU_ADA",
@@ -199,19 +198,14 @@
     "foresight_118823",
     "news_1ela6ta",
     "news_thhcrz",
-    "trending_2026-11-30_PENGU_WLFI_BTC_FIGHT_SOL"
+    "trending_2026-11-30_PENGU_WLFI_BTC_FIGHT_SOL",
+    "bmovers_2026-11-30_FIGHT318_EUL72_BTW35_BULLA19_IDOL14_O-40_BLUR-26_AKE-21_WLFI-20_PORTAL-11"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796020721200,
-  "todayPosted": 14,
+  "lastPostAt": 1796022527124,
+  "todayPosted": 15,
   "todayKey": "Mon Nov 30 2026",
   "postHistory": [
-    {
-      "id": 390406645473562,
-      "kind": "trending",
-      "at": 1795205322534,
-      "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. WASTED (-11.8%)\n2. CHUNKEE (+85.4%)\n3. TRUMP (-10.8%)\n4. BTC (-6.0%)\n5. LUCIA (-10.9%)\n6. HYPE (-10.2%)\n\nCHUNKEE 24小时大涨85.4%与TRUMP 24小时下跌10.8%形成剧烈反差，两者占据榜单前列显示情绪极端分化。榜单中六只代币里四只"
-    },
     {
       "id": 390421462651152,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1796020721200,
       "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. PENGU (+2.1%)\n2. WLFI (-20.3%)\n3. BTC (+1.0%)\n4. FIGHT (+227.0%)\n5. SOL (+1.6%)\n\n榜单中涨幅第一的FIGHT上涨227.0%，跌幅第一的WLFI下跌20.3%，两端相差247.3个百分点。 在5个上榜币种中，3个上涨、2个下跌，其中主流币（BTC、SOL）仅占2席，中小市"
+    },
+    {
+      "id": 393753915472115,
+      "kind": "binanceMovers",
+      "at": 1796022527124,
+      "text": "📊 币安合约 24h 涨跌榜\n\n领涨：FIGHT +317.9% / EUL +72.1% / BTW +35.2% / BULLA +19.4% / IDOL +14.5%\n领跌：O -40.1% / BLUR -26.3% / AKE -21.0% / WLFI -19.5% / PORTAL -10.8%\n\n领涨第一的FIGHT上涨317.9%，领跌第一的O下跌40.1%。 领涨前两名相差"
     }
   ],
   "timeline": [
@@ -559,10 +559,10 @@
   ],
   "timelineKey": "2026-11-30",
   "timelineIdx": 0,
-  "timelineSentCount": 14,
+  "timelineSentCount": 15,
   "timelineDay": "2026-11-30",
-  "lastRunAt": 1796020704616,
-  "lastFetchAt": 1796020704616,
+  "lastRunAt": 1796022511931,
+  "lastFetchAt": 1796022511931,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -584,7 +584,7 @@
     "news": 1796018918944,
     "market": 1795450139374,
     "trend": 1794964121240,
-    "binanceMovers": 1796006328341,
+    "binanceMovers": 1796022527124,
     "breakout": 1795968522326
   }
 }
