@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_hq6cw6",
     "news_id29rx",
     "news_fna8k1",
     "movers_2026-11-14_FIGR_HELOC_ADA_HYPE_SOL_ZEC_LINK_DOGE",
@@ -199,19 +198,14 @@
     "foresight_118835",
     "movers_2026-11-30_HYPE_ZEC_XMR",
     "foresight_118836",
-    "news_1m019wt"
+    "news_1m019wt",
+    "market_WLFIUSDT_2026-11-30T09"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796031530537,
-  "todayPosted": 20,
+  "lastPostAt": 1796033323167,
+  "todayPosted": 21,
   "todayKey": "Mon Nov 30 2026",
   "postHistory": [
-    {
-      "id": 390790035641920,
-      "kind": "trending",
-      "at": 1795298923651,
-      "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. WASTED (-5.0%)\n2. PIPI (+791.2%)\n3. ZEC (+6.5%)\n4. CHUNKEE (+4.4%)\n5. WSTAR (+2828.7%)\n6. BTC (+2.5%)\n\n榜单被 PIPI（+791.2%）和 Wanted Star（+2828.7%）等中小市值币占据主导，其巨大涨幅远高于比特币（+2.5%）等主流资"
-    },
     {
       "id": 390834245515857,
       "kind": "breakout",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1796031530537,
       "text": "WisdomTree再次增持514万美元BTC和ETH\n\nPANews 11月30日消息，据Onchain Lens称，资产管理公司WisdomTree再次增持约514万美元的比特币和以太坊。链上数据显示，WisdomTree从做市商Flow Traders收到47.746枚BTC（约284万美元）和1,387枚ETH（约230万美元）。目前WisdomTree已被追踪到的加密资产持仓约为13.8"
+    },
+    {
+      "id": 393798136006120,
+      "kind": "market",
+      "at": 1796033323168,
+      "text": "📊 $WLFI 30 分钟涨 8.3%\n有点加速的意思，现在 0.0143，成交量放大到 3.7 倍。\n\n一下子冲了 8.3%，成交明显比平时活跃，买方这会儿挺集中。不过就这几十分钟的事，先别急着下结论。\n\n成交量跟上了，不是空涨\n\n$WLFI #行情异动"
     }
   ],
   "timeline": [
@@ -559,10 +559,10 @@
   ],
   "timelineKey": "2026-11-30",
   "timelineIdx": 0,
-  "timelineSentCount": 20,
+  "timelineSentCount": 21,
   "timelineDay": "2026-11-30",
-  "lastRunAt": 1796031507686,
-  "lastFetchAt": 1796031507686,
+  "lastRunAt": 1796033305904,
+  "lastFetchAt": 1796033305904,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -582,7 +582,7 @@
     "movers": 1796027926043,
     "trending": 1796020721200,
     "news": 1796031530537,
-    "market": 1795450139374,
+    "market": 1796033323168,
     "trend": 1794964121240,
     "binanceMovers": 1796022527124,
     "breakout": 1795968522326
