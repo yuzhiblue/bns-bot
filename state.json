@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_18b1vxb",
     "news_a521j6",
     "news_10yhmeh",
     "news_1xhsq3t",
@@ -199,19 +198,14 @@
     "bmovers_2026-11-30_FIGHT352_EVAA182_ICNT34_ROBO33_BTW17_O-18_AKE-14_PARTI-7_TRUMP-6_LISTA-6",
     "news_nsswus",
     "trending_2026-11-30_EVAA_FIGHT_WLFI_LIT_PENGU_TRUMP",
-    "bmovers_2026-11-30_FIGHT383_EVAA346_BTW34_ICNT32_ROBO22_O-27_WLFI-20_AKE-9_LAB-9_PORTAL-8"
+    "bmovers_2026-11-30_FIGHT383_EVAA346_BTW34_ICNT32_ROBO22_O-27_WLFI-20_AKE-9_LAB-9_PORTAL-8",
+    "movers_2026-11-30_HYPE_ZEC"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796006328341,
-  "todayPosted": 6,
+  "lastPostAt": 1796008159650,
+  "todayPosted": 7,
   "todayKey": "Mon Nov 30 2026",
   "postHistory": [
-    {
-      "id": 390288660774861,
-      "kind": "news",
-      "at": 1795176517670,
-      "text": "贝莱德的现货比特币 ETF 录得自两年多前推出以来最大的单日资金流出。这波流出主要受亚洲科技股下跌影响，比特币已经连跌三日，投资者正在持续逃离这个行业。\n\n$BTC #加密资讯"
-    },
     {
       "id": 390303583478855,
       "kind": "market",
@@ -505,6 +499,12 @@
       "kind": "binanceMovers",
       "at": 1796006328341,
       "text": "📊 币安合约 24h 涨跌榜\n\n领涨：FIGHT +382.7% / EVAA +345.7% / BTW +33.7% / ICNT +31.7% / ROBO +21.8%\n领跌：O -26.9% / WLFI -20.3% / AKE -9.2% / LAB -9.1% / PORTAL -7.8%\n\n领涨榜首FIGHT涨幅+382.7%与领跌榜首O跌幅-26.9%显示，多端极端值显著大于"
+    },
+    {
+      "id": 393695066232511,
+      "kind": "movers",
+      "at": 1796008159651,
+      "text": "📊 24h 涨跌榜（全市场）\n\n领涨：HYPE +5.7% / ZEC +5.2%\n\n本轮领涨由HYPE贡献，涨幅为5.7%，领跌名单中ZEC实际上涨5.2%，两端相差0.5个百分点。目前榜单仅呈现这两只上涨资产，无明确下跌标的，整体呈现单一向上的集中度特征。\n\n涨跌两头都拉得挺开，说明今天分歧不小；这种分化能维持多久，单看一天的榜单说不准。\n\n$HYPE $ZEC #涨跌榜单 #行情异动"
     }
   ],
   "timeline": [
@@ -559,10 +559,10 @@
   ],
   "timelineKey": "2026-11-30",
   "timelineIdx": 0,
-  "timelineSentCount": 6,
+  "timelineSentCount": 7,
   "timelineDay": "2026-11-30",
-  "lastRunAt": 1796006303024,
-  "lastFetchAt": 1796006303024,
+  "lastRunAt": 1796008104779,
+  "lastFetchAt": 1796008104779,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -579,7 +579,7 @@
     "updatedAt": 1794586106417
   },
   "lastPostAtByKind": {
-    "movers": 1795169338256,
+    "movers": 1796008159651,
     "trending": 1796004536286,
     "news": 1796000949354,
     "market": 1795450139374,
