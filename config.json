@@ -77,6 +77,7 @@
       "listing", "delist", "trading pair", "platform token", "maintenance", "earnings", "quarterly", "revenue", "license", "approval", "funding", "acquisition"
     ],
     "skipLowValueTopics": true,
+    "skipRawDigests": true,
     "skipTopicRules": [
       ["eip", "草案"],
       ["eip", "draft"],
@@ -165,7 +166,6 @@
     ],
     "quietHours": [],
     "autoCashtag": true,
-    "anchorQuote": true,
     "topicBoostWords": [
       "上线",
       "现货",

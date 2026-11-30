@@ -474,6 +474,20 @@ function isLowValueTopic(title, summary, cfg) {
     return words.every((w) => text.includes(w));
   });
 }
+// 星球午讯这类日更汇总栏目的正文是编号清单, 事实密度高但没有单一事件;
+// LLM 改写一旦被数字校验拦下就会原样发出, 既像搬运又容易重复刷屏。抓取阶段先跳过。
+// 开关在 config.news.skipRawDigests。
+const DIGEST_TITLE_RE = /(?:午讯|早讯|晚讯|日报|晚报|快讯汇总|新闻汇总|要闻速览|每日要闻|daily\s+(?:news|brief|digest)|crypto\s+(?:daily|roundup|recap))/i;
+const DIGEST_ITEM_RE = /(?:^|[\s;；。！？])(?:\d{1,2}[.、)）]|[①②③④⑤⑥⑦⑧⑨⑩])\s*/g;
+function isRawDigest(title, summary, cfg) {
+  if (cfg?.news?.skipRawDigests === false) return false;
+  const t = String(title ?? "").trim();
+  const s = String(summary ?? "").trim();
+  if (!s) return false;
+  const items = s.match(DIGEST_ITEM_RE)?.length ?? 0;
+  if (items >= 3) return true;
+  return DIGEST_TITLE_RE.test(t) && items >= 2;
+}
 // 免费 Google 翻译端点(无需 key); 失败回退原文
 async function translateText(text, to = "zh-CN") {
   const q = (text || "").trim();
@@ -721,6 +735,7 @@ async function fetchRssNews(cfg, state) {
       for (const it of parseRss(xml, limit)) {
         const link = it.link || "";
         const text = `${it.title || ""} ${it.summary || ""}`;
+        if (isRawDigest(it.title, it.summary, cfg)) { log(`  过滤汇总搬运帖: ${(it.title || "").slice(0, 30)}`); continue; }
         // 币安广场禁止链接/推广其他交易平台, 保守过滤含竞品交易所名的条目
         if (mentionsCompetitor(text, link)) { log(`  过滤竞品帖: ${(it.title || "").slice(0, 30)}`); continue; }
         if (!it.summary) continue; // 无正文摘要的空壳帖不发
@@ -819,6 +834,7 @@ async function fetchForesight(cfg) {
       const link = d.id ? `https://foresightnews.pro/news/detail/${d.id}` : "";
       if (!title || !content) continue;
       if (skipRe && skipRe.test(title)) { log(`  Foresight 过滤煽动/传言: ${title.slice(0, 30)}`); continue; }
+      if (isRawDigest(title, content, cfg)) { log(`  Foresight 过滤汇总搬运帖: ${title.slice(0, 30)}`); continue; }
       if (isPlatformNotice(title, cfg)) { log(`  Foresight 过滤平台公告: ${title.slice(0, 34)}`); continue; }
       if (isLowValueTopic(title, content, cfg)) { log(`  Foresight 过滤低价值题材: ${title.slice(0, 34)}`); continue; }
       if (mentionsCompetitor(`${title} ${content}`, link)) { log(`  Foresight 过滤竞品: ${title.slice(0, 30)}`); continue; }
@@ -1058,7 +1074,7 @@ function newsQuestion(m, cfg) {
   return pickFrom(TPL.newsQuestions, "cta");
 }
 
-function genNewsPost(m, cfg, quotes) {
+function genNewsPost(m, cfg) {
   // 不显示文章来源平台名(如 CoinDesk / Cointelegraph): 币安广场对"把用户引向第三方平台"敏感,
   // 帖首挂别家媒体名容易被当成引流。m.source 仅保留在素材里供日志排查, 不渲染。
   // 中文资讯优先用 LLM 整帖改写(m.rewrite, 口语化分享帖, 降低搬运判定)。
@@ -1066,12 +1082,11 @@ function genNewsPost(m, cfg, quotes) {
   // 结尾提问已随 post.cta 默认关闭; 改写失败走 A 兜底(标题+摘要+cashtag)。
   const tags = cfg.news?.autoCashtag === false ? [] : extractCashtags(`${m.title ?? ""} ${m.summary ?? ""}`, cfg);
   const tagLine = [...tags, "#加密资讯"].join(" ");
-  const anchor = newsAnchorLine(tags, cfg, quotes);
   const question = newsQuestion(m, cfg);
   if (m.rewrite) {
     // LLM 改写里若已自带问号, 不再叠加(避免连续两个问句)
     const end = question && !/[？?]/.test(m.rewrite) ? `\n\n${question}` : "";
-    return `${m.rewrite}${end}${anchor ? `\n\n${anchor}` : ""}\n\n${tagLine}`;
+    return `${m.rewrite}${end}\n\n${tagLine}`;
   }
   const isOff = cfg.post?.take === false;
   const lines = [];
@@ -1085,7 +1100,6 @@ function genNewsPost(m, cfg, quotes) {
   } else if (question) {
     lines.push("", question);
   }
-  if (anchor) lines.push("", anchor);
   lines.push("", tagLine);
   return lines.join("\n");
 }
@@ -1112,7 +1126,7 @@ function anchorHasTradeSignal(m, cfg) {
   const s = `${m.titleEn ?? ""} ${m.title ?? ""} ${m.summary ?? ""}`.toLowerCase();
   return words.some((w) => s.includes(String(w).toLowerCase()));
 }
-// 资讯里提到的币种符号: 打分和锚点句共用, 避免两处口径不一致。
+// 资讯里提到的币种符号: 盘面相关性打分用, 口径与 extractCashtags 的发帖标签不同。
 function mentionedSymbols(m) {
   const s = `${m.titleEn ?? ""} ${m.title ?? ""} ${m.summary ?? ""}`;
   const mentioned = new Set();
@@ -1124,44 +1138,6 @@ function mentionedSymbols(m) {
     if (s.includes(name)) mentioned.add(sym);
   }
   return mentioned;
-}
-
-// 本轮榜单里各币的真实涨跌幅, 供资讯帖追加"盘面锚点"句用(数据来自同轮抓取, 不编造)。
-function anchorQuotes(candidates) {
-  const map = new Map();
-  const add = (sym, pct, src) => {
-    const s = String(sym ?? "").toUpperCase().replace(/USDT$/, "");
-    const p = Number(pct);
-    if (s && !map.has(s) && Number.isFinite(p)) map.set(s, { sym: s, pct: p, src });
-  };
-  for (const m of candidates ?? []) {
-    if (m.kind === "trending") {
-      for (const it of (m.items ?? [])) {
-        const chg = it.data?.price_change_percentage_24h?.usd;
-        if (typeof chg === "number") add(it.sym, chg, "热搜榜");
-      }
-    }
-    if (m.kind === "movers") for (const it of (m.items ?? [])) add(it.sym, it.pct, "涨跌榜");
-    if (m.kind === "binanceMovers") {
-      for (const it of (m.up ?? [])) add(it.sym, it.pct, "币安合约榜");
-      for (const it of (m.down ?? [])) add(it.sym, it.pct, "币安合约榜");
-    }
-  }
-  return map;
-}
-
-// 资讯帖的盘面锚点句: 只认已通过白名单的 cashtag, 在本轮榜单里查真实涨跌幅。
-// 确定性生成, 不进 LLM prompt, 因此不影响数字校验和 A 兜底路径。
-function newsAnchorLine(tags, cfg, quotes) {
-  if (cfg?.news?.anchorQuote === false || !quotes?.size || !tags?.length) return "";
-  let best = null;
-  for (const tag of tags) {
-    const q = quotes.get(String(tag).replace(/^\$/, ""));
-    if (q && (!best || Math.abs(q.pct) > Math.abs(best.pct))) best = q;
-  }
-  if (!best) return "";
-  const pct = `${best.pct >= 0 ? "+" : ""}${best.pct.toFixed(1)}%`;
-  return `提到 ${best.sym} 的话，它今天在${best.src}上是 ${pct}，可以对照着看。`;
 }
 
 function marketAnchorBonus(m, anchors, cfg) {
@@ -1215,13 +1191,13 @@ function heatScore(m, anchors, cfg) {
   return base + freshBonus;
 }
 
-function buildPost(material, cfg, quotes) {
+function buildPost(material, cfg) {
   let text;
   switch (material.kind) {
     case "market": text = genMarketPost(material, cfg); break;
     case "trending": text = genTrendingPost(material, cfg); break;
     case "movers": text = genMoversPost(material, cfg); break;
-    case "news": text = genNewsPost(material, cfg, quotes); break;
+    case "news": text = genNewsPost(material, cfg); break;
     case "breakout": text = genBreakoutPost(material, cfg); break;
     case "binanceMovers": text = genBinanceMoversPost(material, cfg); break;
     default: return null;
@@ -1777,8 +1753,7 @@ async function runOnce() {
       log(`← LLM 解读结果: ${material.take ? `OK(${material.take.length}字)` : "null(规则推导)"}`);
     }
   }
-  // 资讯帖的盘面锚点句要用本轮真实榜单数据, 在生成文案时一并传入。
-  const text = buildPost(material, config, anchorQuotes(fresh));
+  const text = buildPost(material, config);
   log(`本轮待发 [${material.kind}]:\n${text}`);
 
   if (config.dryRun && !forceMode) {
