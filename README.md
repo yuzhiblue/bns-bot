@@ -162,7 +162,7 @@ GitHub 自带 `schedule` 已移除, 仅 CNB 触发）:
 ```
 
 从 8:00 起每 720min 一个 slot，即 **08:00 / 20:00 两条/天**；CNB 在 `:08` 触发，给 bot 留 8 分钟缓冲。
-改 `maxPerDay` 时需同步调整 `intervalMinutes` 和外部 `crontab`。把 `evenSpread` 设成 `true` 则回到 24h 均分模式（从 0:00 起，间隔 `1440 / maxPerDay`）。
+改 `maxPerDay` 时需同步调整 `intervalMinutes` 和外部 `crontab`。把 `evenSpread` 设成 `true` 则回到 24h 均分模式（从 0:00 起，间隔 `1440 / maxPerDay`）。频率配置变更时 bot 会自动重置旧时间线进度和抓取冷却，避免切换当天被旧状态挡住。
 
 > 配置分两份: 仓库里的 **`config.json`** 是入库的基准配置（不含 Key, 所有可调参数如 market 阈值、
 > imageCard、发帖节奏都在这里, 改了提交即生效）; **`BNS_CONFIG`** 这个 Secret **只存 OpenAPI Key**

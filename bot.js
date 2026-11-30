@@ -1447,6 +1447,17 @@ function buildTimeline(state) {
   if (!s?.enabled) return null;
   const tz = s.timezone ?? "Asia/Shanghai";
   const dayKey = todayStrTZ(tz);
+  // 频率配置变更时重置旧节奏的状态。否则从 48 条/天切到 2 条/天后,
+  // 旧 timelineSentCount(可能 >2) 和 30min 粒度的 lastFetchAt 会把新 slot 全挡住,
+  // 部署当天可能一条都发不出。
+  const cfgKey = [s.enabled, s.evenSpread, s.startHour, s.intervalMinutes, s.maxPerDay, tz].join("|");
+  if (state.scheduleConfigKey !== cfgKey) {
+    state.scheduleConfigKey = cfgKey;
+    state.timelineSentCount = 0;
+    state.timelineDay = dayKey;
+    state.lastFetchAt = 0;
+    log("节奏配置已变更, 重置时间线进度与抓取冷却");
+  }
   // 按需生成(每次调用都算), 但用 state 记录已发进度
   const slots = [];
   const maxPerDay = s.maxPerDay ?? 15;
