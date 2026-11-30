@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trending_2026-11-15_BTC_KAVA_ETH_HYPE_XRP_PENGU",
     "news_5e2wpa",
     "news_1ygo9mx",
     "news_1mtoaf8",
@@ -199,19 +198,14 @@
     "market_WLFIUSDT_2026-11-30T09",
     "news_q99a0",
     "market_WLFIUSDT_2026-11-30T10",
-    "news_k8m0w8"
+    "news_k8m0w8",
+    "trending_2026-11-30_EVAA_WLFI_PENGU_FIGHT_PONS_EUL"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796038752747,
-  "todayPosted": 24,
+  "lastPostAt": 1796040522822,
+  "todayPosted": 25,
   "todayKey": "Mon Nov 30 2026",
   "postHistory": [
-    {
-      "id": 391232375617086,
-      "kind": "trending",
-      "at": 1795406916814,
-      "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. HYPE (+4.3%)\n2. PENGU (+2.1%)\n3. BTC (+3.3%)\n4. PI (+6.0%)\n5. TRUMP (+0.1%)\n6. VVV (+7.6%)\n\nVenice Token（VVV）以24小时7.6%的涨幅领跑，Pi Network（PI）紧随其后上涨6.0%。榜单前列清一色呈现上涨态势，其中中小市值项目占据多数席"
-    },
     {
       "id": 391320830058465,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1796038752747,
       "text": "11月整月，比特币市值蒸发逾3500亿美元，跌幅超过23%，彭博说这可能是2022年6月以来最差月度表现。美国现货比特币ETF当月资金净流出达58亿美元，创下新高，期权市场里大家都在加下行保护。市场把压力归因于美联储可能下月再次加息、币安遭遇63亿美元黑客攻击，还有MSCI拟将Strategy从其指数中剔除。\n\n$BTC #加密资讯"
+    },
+    {
+      "id": 393827625812702,
+      "kind": "trending",
+      "at": 1796040522822,
+      "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. EVAA (+329.1%)\n2. WLFI (-20.3%)\n3. PENGU (+3.3%)\n4. FIGHT (+417.8%)\n5. PONS (+20.2%)\n6. EUL (+110.1%)\n\n榜单中涨幅居首的FIGHT单日上涨417.8%，而跌幅最大的WLFI则下跌20.3%，两者价格表现相差438.2个百分点。整体来看，六个热搜币种里"
     }
   ],
   "timeline": [
@@ -559,10 +559,10 @@
   ],
   "timelineKey": "2026-11-30",
   "timelineIdx": 0,
-  "timelineSentCount": 24,
+  "timelineSentCount": 25,
   "timelineDay": "2026-11-30",
-  "lastRunAt": 1796038728331,
-  "lastFetchAt": 1796038728331,
+  "lastRunAt": 1796040501717,
+  "lastFetchAt": 1796040501717,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -580,7 +580,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1796020721200,
+    "trending": 1796040522822,
     "news": 1796038752747,
     "market": 1796036919056,
     "trend": 1794964121240,
