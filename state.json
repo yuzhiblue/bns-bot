@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trending_2026-11-14_AKE_BTC_HYPE_ETH_PENGU_SOL",
     "news_hq6cw6",
     "news_id29rx",
     "news_fna8k1",
@@ -199,19 +198,14 @@
     "news_j60imu",
     "foresight_118835",
     "movers_2026-11-30_HYPE_ZEC_XMR",
-    "foresight_118836"
+    "foresight_118836",
+    "news_1m019wt"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796029730079,
-  "todayPosted": 19,
+  "lastPostAt": 1796031530537,
+  "todayPosted": 20,
   "todayKey": "Mon Nov 30 2026",
   "postHistory": [
-    {
-      "id": 390745781514533,
-      "kind": "breakout",
-      "at": 1795288119400,
-      "text": "🔺 日线突破监控\n\nBTC 今天摸到 20 日新低，现价 60,373.74\nETH 今天摸到 20 日新低，现价 1,686.41\nSOL 今天摸到 20 日新低，现价 70.76\n\n价格探到区间下沿，卖压是有的，不过破位之后能不能延续，还得看接下来几天的成交能不能跟上。\n\n这种位置，光看一根线判断不了什么\n\n#行情异动 #技术分析"
-    },
     {
       "id": 390790035641920,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1796029730079,
       "text": "EVAA 这波行情走得挺猛，Lookonchain 监测到一个地址在 16 天前从 Galaxy Digital 拿到了 329,917 枚 EVAA，当时市值只有 35.6 万美元。随着价格拉升，这批持仓目前价值已达 385 万美元，回报率超过 10 倍。\n\n#加密资讯"
+    },
+    {
+      "id": 393790793442139,
+      "kind": "news",
+      "at": 1796031530537,
+      "text": "WisdomTree再次增持514万美元BTC和ETH\n\nPANews 11月30日消息，据Onchain Lens称，资产管理公司WisdomTree再次增持约514万美元的比特币和以太坊。链上数据显示，WisdomTree从做市商Flow Traders收到47.746枚BTC（约284万美元）和1,387枚ETH（约230万美元）。目前WisdomTree已被追踪到的加密资产持仓约为13.8"
     }
   ],
   "timeline": [
@@ -559,10 +559,10 @@
   ],
   "timelineKey": "2026-11-30",
   "timelineIdx": 0,
-  "timelineSentCount": 19,
+  "timelineSentCount": 20,
   "timelineDay": "2026-11-30",
-  "lastRunAt": 1796029705066,
-  "lastFetchAt": 1796029705066,
+  "lastRunAt": 1796031507686,
+  "lastFetchAt": 1796031507686,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -581,7 +581,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1796020721200,
-    "news": 1796029730079,
+    "news": 1796031530537,
     "market": 1795450139374,
     "trend": 1794964121240,
     "binanceMovers": 1796022527124,
