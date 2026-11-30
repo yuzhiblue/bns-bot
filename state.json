@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_1xhsq3t",
     "news_ss8mf3",
     "news_1f9pe3q",
     "news_2nslvc",
@@ -199,19 +198,14 @@
     "bmovers_2026-11-30_FIGHT383_EVAA346_BTW34_ICNT32_ROBO22_O-27_WLFI-20_AKE-9_LAB-9_PORTAL-8",
     "movers_2026-11-30_HYPE_ZEC",
     "news_261l82",
-    "foresight_118819"
+    "foresight_118819",
+    "news_1itu6lp"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796011747841,
-  "todayPosted": 9,
+  "lastPostAt": 1796013516480,
+  "todayPosted": 10,
   "todayKey": "Mon Nov 30 2026",
   "postHistory": [
-    {
-      "id": 390333073387485,
-      "kind": "news",
-      "at": 1795187360606,
-      "text": "Wagyu 核心成员 PerpetualCow.hl 发推确认，XMR1 增发是因为托管商 1984.hosting 遭黑客攻击，导致数据泄露。他解释说，XMR1 的部署密钥存放在一台已删除的旧服务器上，但日志和文件意外保留了下来。PerpetualCow.hl 承诺会赔偿用户所有损失，并表示 Wagyu 稍后重新上线。\n\n#加密资讯"
-    },
     {
       "id": 390347812838727,
       "kind": "breakout",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1796011747841,
       "text": "Cathie Wood 这次没提具体数字，倒是把定性下了：她发推说比特币是反脆弱资产，现在正对着 AI 赋能的黑客做防御。在她看来，这种开源系统比那些靠收购拼凑、生态封闭的银行表现更好。ARK Invest 的创始人对银行架构的抱怨，还是有点意思的。\n\n提到 BTC 的话，它今天在热搜榜上是 +2.0%，可以对照着看。\n\n$BTC #加密资讯"
+    },
+    {
+      "id": 393717007957272,
+      "kind": "news",
+      "at": 1796013516480,
+      "text": "ZEC 和 HYPE 领涨，把比特币带回了 6 万美元上方。韩国那边因为官员同意扩大市场稳定基金，股市也跟着涨了将近 4%，这波 AI 板块的反弹直接把亚洲股市的情绪带起来了。\n\n$ZEC $HYPE #加密资讯"
     }
   ],
   "timeline": [
@@ -559,10 +559,10 @@
   ],
   "timelineKey": "2026-11-30",
   "timelineIdx": 0,
-  "timelineSentCount": 9,
+  "timelineSentCount": 10,
   "timelineDay": "2026-11-30",
-  "lastRunAt": 1796011722466,
-  "lastFetchAt": 1796011722466,
+  "lastRunAt": 1796013502633,
+  "lastFetchAt": 1796013502633,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -581,7 +581,7 @@
   "lastPostAtByKind": {
     "movers": 1796008159651,
     "trending": 1796004536286,
-    "news": 1796011747841,
+    "news": 1796013516480,
     "market": 1795450139374,
     "trend": 1794964121240,
     "binanceMovers": 1796006328341,
