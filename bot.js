@@ -3,7 +3,7 @@
  * bns-bot — 币安广场自动发帖机器人（GitHub Actions 纯云端单次模式）
  * 抓取行情异动 / 热搜榜 / 涨跌榜 / 资讯 RSS / Foresight / 形态突破 / 币安合约涨跌榜 → 生成带 $币种 的帖子 → 调官方 OpenAPI 发布
  *
- * 每次运行只跑一轮就退出, 由外部定时器(CNB, 每 3 小时 POST workflow_dispatch)唤起;
+ * 每次运行只跑一轮就退出, 由外部定时器(CNB, 每 30 分钟 POST workflow_dispatch)唤起;
  * 状态靠 state.json 持久化,
  * 配置: 仓库 config.json 为基准(不含 Key), 云端由 workflow 把 Secret 里的 openApiKey 注入;
  * 本地可放 config.local.json(含 Key, gitignore, 优先)。没有常驻进程、没有长连接。
@@ -1617,7 +1617,7 @@ async function runOnce() {
 
   // 1. 先判节奏再抓接口: 没到发帖时点就零请求退出, 且完全不改动 state,
   //    GitHub Actions 也不会为这种空转轮次提交 state.json。
-  //    抓取频率按时间线 slot 控制: 均分模式 = 1440/maxPerDay 分钟一次(当前 180min)。
+  //    抓取频率按时间线 slot 控制: 均分模式 = 1440/maxPerDay 分钟一次(当前 30min)。
   if (config.schedule?.enabled && !forceMode) {
     const gate = timelineGate(state);
     if (!gate.ok) {
@@ -1638,8 +1638,9 @@ async function runOnce() {
     const intervalMs = (s.evenSpread
       ? (24 * 60) / (s.maxPerDay ?? 15)
       : (s.intervalMinutes ?? 90)) * 60000;
-    // 留 20 分钟余量, 让"提前 30 分钟补发"窗口里的下一个 slot 仍能按点抓到
-    const cooldownMs = Math.max(30 * 60000, intervalMs - 20 * 60000);
+    // 留余量让提前补发窗口里的下一个 slot 仍能按点抓到; 余量不能超过间隔本身,
+    // 否则 30min 节奏下 cooldown 会顶到 30min、把隔一次的 slot 全跳过。
+    const cooldownMs = Math.max(5 * 60000, intervalMs - Math.min(20 * 60000, intervalMs / 3));
     const gapMin = state.lastFetchAt
       ? Math.round((Date.now() - state.lastFetchAt) / 60000)
       : Infinity;
