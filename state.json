@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_10yhmeh",
     "news_1xhsq3t",
     "news_ss8mf3",
     "news_1f9pe3q",
@@ -199,19 +198,14 @@
     "trending_2026-11-30_EVAA_FIGHT_WLFI_LIT_PENGU_TRUMP",
     "bmovers_2026-11-30_FIGHT383_EVAA346_BTW34_ICNT32_ROBO22_O-27_WLFI-20_AKE-9_LAB-9_PORTAL-8",
     "movers_2026-11-30_HYPE_ZEC",
-    "news_261l82"
+    "news_261l82",
+    "foresight_118819"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796009931324,
-  "todayPosted": 8,
+  "lastPostAt": 1796011747841,
+  "todayPosted": 9,
   "todayKey": "Mon Nov 30 2026",
   "postHistory": [
-    {
-      "id": 390318194125136,
-      "kind": "trending",
-      "at": 1795183727999,
-      "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. WASTED (+9.5%)\n2. TRUMP (-10.2%)\n3. CHUNKEE (+137.4%)\n4. BTC (-3.4%)\n5. LUCIA (-10.2%)\n6. PEARL (-12.1%)\n\nCHUNKEE单日大涨137.4%与TRUMP下跌10.2%形成鲜明对比，显示热度高度集中在个别中小市值代币上。榜单整体跌多涨少，主流币BT"
-    },
     {
       "id": 390333073387485,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1796009931324,
       "text": "11月美国现货比特币ETF净流出约55亿美元，直接刷掉了6月份45.1亿美元的纪录。周五又连续第八天出现流出，资金撤退的压力比之前预想的还要大。\n\n提到 BTC 的话，它今天在热搜榜上是 +1.8%，可以对照着看。\n\n$BTC #加密资讯"
+    },
+    {
+      "id": 393709763465538,
+      "kind": "news",
+      "at": 1796011747841,
+      "text": "Cathie Wood 这次没提具体数字，倒是把定性下了：她发推说比特币是反脆弱资产，现在正对着 AI 赋能的黑客做防御。在她看来，这种开源系统比那些靠收购拼凑、生态封闭的银行表现更好。ARK Invest 的创始人对银行架构的抱怨，还是有点意思的。\n\n提到 BTC 的话，它今天在热搜榜上是 +2.0%，可以对照着看。\n\n$BTC #加密资讯"
     }
   ],
   "timeline": [
@@ -559,10 +559,10 @@
   ],
   "timelineKey": "2026-11-30",
   "timelineIdx": 0,
-  "timelineSentCount": 8,
+  "timelineSentCount": 9,
   "timelineDay": "2026-11-30",
-  "lastRunAt": 1796009915038,
-  "lastFetchAt": 1796009915038,
+  "lastRunAt": 1796011722466,
+  "lastFetchAt": 1796011722466,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -581,7 +581,7 @@
   "lastPostAtByKind": {
     "movers": 1796008159651,
     "trending": 1796004536286,
-    "news": 1796009931324,
+    "news": 1796011747841,
     "market": 1795450139374,
     "trend": 1794964121240,
     "binanceMovers": 1796006328341,
