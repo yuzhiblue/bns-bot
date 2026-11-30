@@ -3,7 +3,7 @@
  * bns-bot — 币安广场自动发帖机器人（GitHub Actions 纯云端单次模式）
  * 抓取行情异动 / 热搜榜 / 涨跌榜 / 资讯 RSS / Foresight / 形态突破 / 币安合约涨跌榜 → 生成带 $币种 的帖子 → 调官方 OpenAPI 发布
  *
- * 每次运行只跑一轮就退出, 由外部定时器(CNB, 每 30 分钟 POST workflow_dispatch)唤起;
+ * 每次运行只跑一轮就退出, 由外部定时器(CNB, 每天 08:08 / 20:08 POST workflow_dispatch)唤起;
  * 状态靠 state.json 持久化,
  * 配置: 仓库 config.json 为基准(不含 Key), 云端由 workflow 把 Secret 里的 openApiKey 注入;
  * 本地可放 config.local.json(含 Key, gitignore, 优先)。没有常驻进程、没有长连接。
@@ -1451,8 +1451,8 @@ function buildTimeline(state) {
   const slots = [];
   const maxPerDay = s.maxPerDay ?? 15;
   // evenSpread: 把 maxPerDay 个 slot 平均铺满 24 小时(从本地 0:00 起), 不设静默期。
-  // 15 帖 -> 1440/15 = 96min 一个 slot: 0:00 / 1:36 / 3:12 / ... / 22:24。
-  // 关掉这个开关则回到原来的 "startHour 起 + intervalMinutes + quiet" 写法。
+  // 例: 15 帖 -> 1440/15 = 96min 一个 slot: 0:00 / 1:36 / ... / 22:24。
+  // 当前用 false: 8:00 起每 720min 一个 slot, 即 08:00 / 20:00 两条。
   const evenSpread = s.evenSpread === true;
   const intervalMinutes = evenSpread ? (24 * 60) / maxPerDay : (s.intervalMinutes ?? 90);
   const intervalMs = intervalMinutes * 60000;
@@ -1510,7 +1510,7 @@ function timelineGate(state) {
     // 均分模式下按时间推进: 已经过去(超过 30min 容错)的 slot 不再补发,
     // 否则一帖没发出去时会永远卡在 0:00 那一格, 每轮都显示"追发 0:00"。
     const passed = timeline.filter((t) => now >= t + 30 * 60000).length;
-    // 错过的 slot 最多只领先实际已发数 1 个: 允许后续素材以 cooldown 节奏(约 76min)
+    // 错过的 slot 最多只领先实际已发数 1 个: 允许后续素材在冷却后追回
     // 把浪费的 slot 逐条追回(不连刷), 同时实现"追发最近 1 个"的初衷, 又不会失控。
     sent = Math.min(Math.max(sent, passed), (state.timelineSentCount ?? 0) + 1);
   }
@@ -1593,7 +1593,7 @@ async function runOnce() {
 
   // 1. 先判节奏再抓接口: 没到发帖时点就零请求退出, 且完全不改动 state,
   //    GitHub Actions 也不会为这种空转轮次提交 state.json。
-  //    抓取频率按时间线 slot 控制: 均分模式 = 1440/maxPerDay 分钟一次(当前 30min)。
+  //    抓取频率按时间线 slot 控制: 当前固定 8:00 / 20:00 两个 slot, 间隔 720min。
   if (config.schedule?.enabled && !forceMode) {
     const gate = timelineGate(state);
     if (!gate.ok) {
@@ -1615,7 +1615,7 @@ async function runOnce() {
       ? (24 * 60) / (s.maxPerDay ?? 15)
       : (s.intervalMinutes ?? 90)) * 60000;
     // 留余量让提前补发窗口里的下一个 slot 仍能按点抓到; 余量不能超过间隔本身,
-    // 否则 30min 节奏下 cooldown 会顶到 30min、把隔一次的 slot 全跳过。
+    // 否则短间隔节奏下 cooldown 会顶到整个间隔、把隔一次的 slot 全跳过。
     const cooldownMs = Math.max(5 * 60000, intervalMs - Math.min(20 * 60000, intervalMs / 3));
     const gapMin = state.lastFetchAt
       ? Math.round((Date.now() - state.lastFetchAt) / 60000)

@@ -29,8 +29,10 @@
   },
   "schedule": {
     "enabled": true,
-    "evenSpread": true,
-    "maxPerDay": 48,
+    "evenSpread": false,
+    "startHour": 8,
+    "intervalMinutes": 720,
+    "maxPerDay": 2,
     "timezone": "Asia/Shanghai"
   },
   "post": {
