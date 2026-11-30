@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "movers_2026-11-14_FIGR_HELOC_SOL_ADA_ZEC",
     "trending_2026-11-14_BTC_AKE_SOL_HYPE_PENGU_ADA",
     "movers_2026-11-14_SOL_ADA_ZEC",
     "trending_2026-11-14_AKE_BTC_HYPE_ETH_PENGU_SOL",
@@ -199,19 +198,14 @@
     "news_thhcrz",
     "trending_2026-11-30_PENGU_WLFI_BTC_FIGHT_SOL",
     "bmovers_2026-11-30_FIGHT318_EUL72_BTW35_BULLA19_IDOL14_O-40_BLUR-26_AKE-21_WLFI-20_PORTAL-11",
-    "news_j60imu"
+    "news_j60imu",
+    "foresight_118835"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796024324524,
-  "todayPosted": 16,
+  "lastPostAt": 1796026138993,
+  "todayPosted": 17,
   "todayKey": "Mon Nov 30 2026",
   "postHistory": [
-    {
-      "id": 390436240169467,
-      "kind": "binanceMovers",
-      "at": 1795212547823,
-      "text": "📊 币安合约 24h 涨跌榜\n\n领涨：KERNEL +17.2% / CYBER +16.3% / EVAA +13.1% / BLESS +11.9% / BARD +5.4%\n领跌：AKE -39.9% / LIT -15.5% / ZEC -15.4% / NEAR -10.1% / APT -9.7%\n\n领涨的KERNEL（+17.2%）与领跌的AKE（-39.9%）分列两端，领跌端的绝"
-    },
     {
       "id": 390450855305572,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1796024324525,
       "text": "Krystal 内部服务被入侵，攻击者改了部分自动化订单并通过恶意合约划走资金，导致以太坊上相关仓位损失约 31 万美元。官方回应说漏洞已修复，Vault 金库及其他功能没事，平台会全额承担损失，并且已经直接联系了所有受影响的用户。\n\n$ETH #加密资讯"
+    },
+    {
+      "id": 393768709677695,
+      "kind": "news",
+      "at": 1796026138993,
+      "text": "Pump.fun 刚官宣永续合约加了实时订单簿。这功能能直接看到标记价格、中间价和价差，价格还是按 step 分组显示的，单边最多给 20 档深度。现在做永续合约能看清挂单结构了。\n\n#加密资讯"
     }
   ],
   "timeline": [
@@ -559,10 +559,10 @@
   ],
   "timelineKey": "2026-11-30",
   "timelineIdx": 0,
-  "timelineSentCount": 16,
+  "timelineSentCount": 17,
   "timelineDay": "2026-11-30",
-  "lastRunAt": 1796024306806,
-  "lastFetchAt": 1796024306806,
+  "lastRunAt": 1796026106450,
+  "lastFetchAt": 1796026106450,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -581,7 +581,7 @@
   "lastPostAtByKind": {
     "movers": 1796008159651,
     "trending": 1796020721200,
-    "news": 1796024324525,
+    "news": 1796026138993,
     "market": 1795450139374,
     "trend": 1794964121240,
     "binanceMovers": 1796022527124,
