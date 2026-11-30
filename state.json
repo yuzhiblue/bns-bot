@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_a521j6",
     "news_10yhmeh",
     "news_1xhsq3t",
     "news_ss8mf3",
@@ -199,19 +198,14 @@
     "news_nsswus",
     "trending_2026-11-30_EVAA_FIGHT_WLFI_LIT_PENGU_TRUMP",
     "bmovers_2026-11-30_FIGHT383_EVAA346_BTW34_ICNT32_ROBO22_O-27_WLFI-20_AKE-9_LAB-9_PORTAL-8",
-    "movers_2026-11-30_HYPE_ZEC"
+    "movers_2026-11-30_HYPE_ZEC",
+    "news_261l82"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796008159650,
-  "todayPosted": 7,
+  "lastPostAt": 1796009931324,
+  "todayPosted": 8,
   "todayKey": "Mon Nov 30 2026",
   "postHistory": [
-    {
-      "id": 390303583478855,
-      "kind": "market",
-      "at": 1795180160915,
-      "text": "📊 $MMT 30 分钟涨 2.0%\n刚还在横着，突然就拉了，现在 0.2512，成交量放大到 2.5 倍。\n\n涨 2.0% 不算大，但量能明显比平时活跃，有点资金在试探的意思。当然，短时间说明不了太多，继续看着就是。\n\n买盘一股脑涌上来了\n\n$MMT #行情异动"
-    },
     {
       "id": 390318194125136,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "movers",
       "at": 1796008159651,
       "text": "📊 24h 涨跌榜（全市场）\n\n领涨：HYPE +5.7% / ZEC +5.2%\n\n本轮领涨由HYPE贡献，涨幅为5.7%，领跌名单中ZEC实际上涨5.2%，两端相差0.5个百分点。目前榜单仅呈现这两只上涨资产，无明确下跌标的，整体呈现单一向上的集中度特征。\n\n涨跌两头都拉得挺开，说明今天分歧不小；这种分化能维持多久，单看一天的榜单说不准。\n\n$HYPE $ZEC #涨跌榜单 #行情异动"
+    },
+    {
+      "id": 393702323012981,
+      "kind": "news",
+      "at": 1796009931324,
+      "text": "11月美国现货比特币ETF净流出约55亿美元，直接刷掉了6月份45.1亿美元的纪录。周五又连续第八天出现流出，资金撤退的压力比之前预想的还要大。\n\n提到 BTC 的话，它今天在热搜榜上是 +1.8%，可以对照着看。\n\n$BTC #加密资讯"
     }
   ],
   "timeline": [
@@ -559,10 +559,10 @@
   ],
   "timelineKey": "2026-11-30",
   "timelineIdx": 0,
-  "timelineSentCount": 7,
+  "timelineSentCount": 8,
   "timelineDay": "2026-11-30",
-  "lastRunAt": 1796008104779,
-  "lastFetchAt": 1796008104779,
+  "lastRunAt": 1796009915038,
+  "lastFetchAt": 1796009915038,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -581,7 +581,7 @@
   "lastPostAtByKind": {
     "movers": 1796008159651,
     "trending": 1796004536286,
-    "news": 1796000949354,
+    "news": 1796009931324,
     "market": 1795450139374,
     "trend": 1794964121240,
     "binanceMovers": 1796006328341,
