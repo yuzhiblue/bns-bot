@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trending_2026-11-14_AKE_BTC_PEARL_PENGU_NEAR_ETH",
     "movers_2026-11-14_FIGR_HELOC_SOL_ADA_ZEC",
     "trending_2026-11-14_BTC_AKE_SOL_HYPE_PENGU_ADA",
     "movers_2026-11-14_SOL_ADA_ZEC",
@@ -199,19 +198,14 @@
     "news_1ela6ta",
     "news_thhcrz",
     "trending_2026-11-30_PENGU_WLFI_BTC_FIGHT_SOL",
-    "bmovers_2026-11-30_FIGHT318_EUL72_BTW35_BULLA19_IDOL14_O-40_BLUR-26_AKE-21_WLFI-20_PORTAL-11"
+    "bmovers_2026-11-30_FIGHT318_EUL72_BTW35_BULLA19_IDOL14_O-40_BLUR-26_AKE-21_WLFI-20_PORTAL-11",
+    "news_j60imu"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796022527124,
-  "todayPosted": 15,
+  "lastPostAt": 1796024324524,
+  "todayPosted": 16,
   "todayKey": "Mon Nov 30 2026",
   "postHistory": [
-    {
-      "id": 390421462651152,
-      "kind": "news",
-      "at": 1795208940030,
-      "text": "周五下午，纳斯达克指数因芯片主导的抛售下跌约 5%，直接拖累加密股票和矿商走低。受此影响，比特币价格跌至 58,300 美元附近，短暂跌破了夏季低点。这波回调让币价回到了 2024 年以来的最低水平。盘面看着确实有点冷清。\n\n$BTC #加密资讯"
-    },
     {
       "id": 390436240169467,
       "kind": "binanceMovers",
@@ -505,6 +499,12 @@
       "kind": "binanceMovers",
       "at": 1796022527124,
       "text": "📊 币安合约 24h 涨跌榜\n\n领涨：FIGHT +317.9% / EUL +72.1% / BTW +35.2% / BULLA +19.4% / IDOL +14.5%\n领跌：O -40.1% / BLUR -26.3% / AKE -21.0% / WLFI -19.5% / PORTAL -10.8%\n\n领涨第一的FIGHT上涨317.9%，领跌第一的O下跌40.1%。 领涨前两名相差"
+    },
+    {
+      "id": 393761277544623,
+      "kind": "news",
+      "at": 1796024324525,
+      "text": "Krystal 内部服务被入侵，攻击者改了部分自动化订单并通过恶意合约划走资金，导致以太坊上相关仓位损失约 31 万美元。官方回应说漏洞已修复，Vault 金库及其他功能没事，平台会全额承担损失，并且已经直接联系了所有受影响的用户。\n\n$ETH #加密资讯"
     }
   ],
   "timeline": [
@@ -559,10 +559,10 @@
   ],
   "timelineKey": "2026-11-30",
   "timelineIdx": 0,
-  "timelineSentCount": 15,
+  "timelineSentCount": 16,
   "timelineDay": "2026-11-30",
-  "lastRunAt": 1796022511931,
-  "lastFetchAt": 1796022511931,
+  "lastRunAt": 1796024306806,
+  "lastFetchAt": 1796024306806,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -581,7 +581,7 @@
   "lastPostAtByKind": {
     "movers": 1796008159651,
     "trending": 1796020721200,
-    "news": 1796018918944,
+    "news": 1796024324525,
     "market": 1795450139374,
     "trend": 1794964121240,
     "binanceMovers": 1796022527124,
