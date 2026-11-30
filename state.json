@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_1bsharu",
     "news_1838xwu",
     "news_1mgpnp7",
     "news_18b1vxb",
@@ -199,19 +198,14 @@
     "trending_2026-11-29_ZYLO_WLFI_BTC_ZEC_PENGU_TAG",
     "breakout_2026-11-30_WLFIlow",
     "trending_2026-11-30_DRV_PUMPCHAN_PEI_ZYLO_WLFI_PENGU",
-    "bmovers_2026-11-30_FIGHT352_EVAA182_ICNT34_ROBO33_BTW17_O-18_AKE-14_PARTI-7_TRUMP-6_LISTA-6"
+    "bmovers_2026-11-30_FIGHT352_EVAA182_ICNT34_ROBO33_BTW17_O-18_AKE-14_PARTI-7_TRUMP-6_LISTA-6",
+    "news_nsswus"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1795990134538,
-  "todayPosted": 3,
+  "lastPostAt": 1796000949354,
+  "todayPosted": 4,
   "todayKey": "Mon Nov 30 2026",
   "postHistory": [
-    {
-      "id": 390234137199692,
-      "kind": "trending",
-      "at": 1795163206282,
-      "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. BTC (-3.0%)\n2. PEARL (-15.8%)\n3. CARDS (+0.6%)\n4. XMR (-3.9%)\n5. QTC (-7.9%)\n6. MON (-3.8%)\n\nPearl 24小时下跌15.8%是榜单中波动最大的品种，而Bitcoin仅回撤3.0%，显示出主流币的相对稳定性。整体结构上，除Collector Crypt外其余"
-    },
     {
       "id": 390244478823398,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "binanceMovers",
       "at": 1795990134538,
       "text": "📊 币安合约 24h 涨跌榜\n\n领涨：FIGHT +351.9% / EVAA +181.8% / ICNT +34.4% / ROBO +32.9% / BTW +16.8%\n领跌：O -18.1% / AKE -14.1% / PARTI -6.6% / TRUMP -6.3% / LISTA -6.2%\n\n领涨榜首FIGHT涨351.9%，领跌榜首O跌18.1%；涨幅前两名相差170.0个"
+    },
+    {
+      "id": 393665532884036,
+      "kind": "news",
+      "at": 1796000949354,
+      "text": "Lookonchain 监测到有个交易员刚刚开了一笔 965.57 枚 BTC 的 20 倍杠杆多单，仓位价值 5812 万美元，清算价格定在 55201.5 美元。这人其实刚经历过一次大亏，10 个月前他那笔价值 1880 万美元的 1 万枚 ETH 仓位被强平，直接亏了 405 万美元。现在又带着 20 倍杠杆回到市场，这波操作确实让人捏把汗。\n\n$BTC $ETH #加密资讯"
     }
   ],
   "timeline": [
@@ -519,10 +519,10 @@
   ],
   "timelineKey": "2026-11-30",
   "timelineIdx": 0,
-  "timelineSentCount": 3,
+  "timelineSentCount": 4,
   "timelineDay": "2026-11-30",
-  "lastRunAt": 1795990123666,
-  "lastFetchAt": 1795990123666,
+  "lastRunAt": 1796000903620,
+  "lastFetchAt": 1796000903620,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -541,7 +541,7 @@
   "lastPostAtByKind": {
     "movers": 1795169338256,
     "trending": 1795979329378,
-    "news": 1795946918758,
+    "news": 1796000949354,
     "market": 1795450139374,
     "trend": 1794964121240,
     "binanceMovers": 1795990134538,
