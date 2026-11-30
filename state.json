@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_ss8mf3",
     "news_1f9pe3q",
     "news_2nslvc",
     "news_o1725t",
@@ -199,19 +198,14 @@
     "movers_2026-11-30_HYPE_ZEC",
     "news_261l82",
     "foresight_118819",
-    "news_1itu6lp"
+    "news_1itu6lp",
+    "foresight_118823"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796013516480,
-  "todayPosted": 10,
+  "lastPostAt": 1796015319409,
+  "todayPosted": 11,
   "todayKey": "Mon Nov 30 2026",
   "postHistory": [
-    {
-      "id": 390347812838727,
-      "kind": "breakout",
-      "at": 1795190959150,
-      "text": "🔺 日线突破监控\n\nBTC 今天摸到 20 日新低，现价 59,401.37\nETH 今天摸到 20 日新低，现价 1,648.15\nZEC 今天摸到 20 日新低，现价 785.19\n\n价格探到区间下沿，卖压是有的，不过破位之后能不能延续，还得看接下来几天的成交能不能跟上。\n\n这种位置，光看一根线判断不了什么\n\n#行情异动 #技术分析"
-    },
     {
       "id": 390362515003408,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1796013516480,
       "text": "ZEC 和 HYPE 领涨，把比特币带回了 6 万美元上方。韩国那边因为官员同意扩大市场稳定基金，股市也跟着涨了将近 4%，这波 AI 板块的反弹直接把亚洲股市的情绪带起来了。\n\n$ZEC $HYPE #加密资讯"
+    },
+    {
+      "id": 393724392631291,
+      "kind": "news",
+      "at": 1796015319409,
+      "text": "SoSoValue 数据显示，11 月 23 日至 11 月 27 日这一周，以太坊现货 ETF 净流出 2.87 亿美元，已经是连续九周净流出了。其中贝莱德（Blackrock）ETF ETHA 净流出 2.54 亿美元，目前 ETHA 历史总净流入达 107.30 亿美元；贝莱德（Blackrock）ETF ETHB 净流出 2581.19 万美元，历史总净流入为 7.17 亿。\n\n$ETH "
     }
   ],
   "timeline": [
@@ -559,10 +559,10 @@
   ],
   "timelineKey": "2026-11-30",
   "timelineIdx": 0,
-  "timelineSentCount": 10,
+  "timelineSentCount": 11,
   "timelineDay": "2026-11-30",
-  "lastRunAt": 1796013502633,
-  "lastFetchAt": 1796013502633,
+  "lastRunAt": 1796015303828,
+  "lastFetchAt": 1796015303828,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -581,7 +581,7 @@
   "lastPostAtByKind": {
     "movers": 1796008159651,
     "trending": 1796004536286,
-    "news": 1796013516480,
+    "news": 1796015319409,
     "market": 1795450139374,
     "trend": 1794964121240,
     "binanceMovers": 1796006328341,
