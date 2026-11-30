@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_fna8k1",
     "movers_2026-11-14_FIGR_HELOC_ADA_HYPE_SOL_ZEC_LINK_DOGE",
     "trending_2026-11-15_BTC_KAVA_ETH_HYPE_XRP_PENGU",
     "news_5e2wpa",
@@ -199,19 +198,14 @@
     "foresight_118836",
     "news_1m019wt",
     "market_WLFIUSDT_2026-11-30T09",
-    "news_q99a0"
+    "news_q99a0",
+    "market_WLFIUSDT_2026-11-30T10"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796035118787,
-  "todayPosted": 22,
+  "lastPostAt": 1796036919056,
+  "todayPosted": 23,
   "todayKey": "Mon Nov 30 2026",
   "postHistory": [
-    {
-      "id": 391055462752201,
-      "kind": "trending",
-      "at": 1795363725216,
-      "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. WSTAR (+6.8%)\n2. POPO (+106.8%)\n3. TRUMP (+3.0%)\n4. PEARL (+11.2%)\n5. PENGU (-0.9%)\n6. BTC (+1.7%)\n\n榜单前两名中，POPO 以 24h+106.8% 的涨幅远超其他币种，成为热度最集中的标的；主流币 BTC 仅微涨 1.7%，而 PENGU 为 -0."
-    },
     {
       "id": 391143966919998,
       "kind": "breakout",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1796035118787,
       "text": "QCP：比特币连续8周收跌，11月跌幅或达23%\n\nPANews 11月30日消息，据QCP Capital发布的市场简报，BTC已连续8周收跌，11月跌幅或达23%，为2018年以来表现最差的11月。下周美联储公布利率决议前，市场维持防御态势：前端隐含波动率仍处高位，市场几乎完全计入12月加息25个基点，看跌期权偏度保持坚挺。QCP指出，BTC 30日已实现波动率约为55%，与2019年2月水平"
+    },
+    {
+      "id": 393812864856447,
+      "kind": "market",
+      "at": 1796036919056,
+      "text": "📊 $WLFI 30 分钟跌 2.9%\n开始往下砸了，现在 0.0134，成交量放大到 2.4 倍。\n\n跌幅有限，量却比平时大，这反差挺值得留意。当然，短时间说明不了太多，继续看着就是。\n\n情绪一下就被打下去了\n\n$WLFI #行情异动"
     }
   ],
   "timeline": [
@@ -559,10 +559,10 @@
   ],
   "timelineKey": "2026-11-30",
   "timelineIdx": 0,
-  "timelineSentCount": 22,
+  "timelineSentCount": 23,
   "timelineDay": "2026-11-30",
-  "lastRunAt": 1796035102781,
-  "lastFetchAt": 1796035102781,
+  "lastRunAt": 1796036904266,
+  "lastFetchAt": 1796036904266,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -582,7 +582,7 @@
     "movers": 1796027926043,
     "trending": 1796020721200,
     "news": 1796035118787,
-    "market": 1796033323168,
+    "market": 1796036919056,
     "trend": 1794964121240,
     "binanceMovers": 1796022527124,
     "breakout": 1795968522326
