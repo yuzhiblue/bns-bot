@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_5e2wpa",
     "news_1ygo9mx",
     "news_1mtoaf8",
     "movers_2026-11-15_FIGR_HELOC_ZEC_HYPE_ADA_SOL_LINK_DOGE",
@@ -199,19 +198,14 @@
     "news_q99a0",
     "market_WLFIUSDT_2026-11-30T10",
     "news_k8m0w8",
-    "trending_2026-11-30_EVAA_WLFI_PENGU_FIGHT_PONS_EUL"
+    "trending_2026-11-30_EVAA_WLFI_PENGU_FIGHT_PONS_EUL",
+    "bmovers_2026-11-30_FIGHT442_EVAA302_EUL70_SWARMS49_RE24_O-25_BLUR-23_WLFI-20_TAG-20_XMR-10"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796040522822,
-  "todayPosted": 25,
+  "lastPostAt": 1796042327884,
+  "todayPosted": 26,
   "todayKey": "Mon Nov 30 2026",
   "postHistory": [
-    {
-      "id": 391320830058465,
-      "kind": "news",
-      "at": 1795428512131,
-      "text": "Cyber（原 CyberConnect）团队说已经拦截了漏洞利用，国库会全额承担攻击中增发的 CYBER。之前 11 月 21 日 Solana 上确实出了事，16:13（UTC）左右 521.3 万枚 CYBER 异常增发，不到两分钟就有同数量的币从以太坊锁仓合约转出。现在交易所正在配合恢复充提，跨链桥暂停并接受安全审查，等结果出来再说。\n\n$CYBER $UTC #加密资讯"
-    },
     {
       "id": 391409415213245,
       "kind": "market",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1796040522822,
       "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. EVAA (+329.1%)\n2. WLFI (-20.3%)\n3. PENGU (+3.3%)\n4. FIGHT (+417.8%)\n5. PONS (+20.2%)\n6. EUL (+110.1%)\n\n榜单中涨幅居首的FIGHT单日上涨417.8%，而跌幅最大的WLFI则下跌20.3%，两者价格表现相差438.2个百分点。整体来看，六个热搜币种里"
+    },
+    {
+      "id": 393835019338020,
+      "kind": "binanceMovers",
+      "at": 1796042327884,
+      "text": "📊 币安合约 24h 涨跌榜\n\n领涨：FIGHT +442.1% / EVAA +302.4% / EUL +69.9% / SWARMS +48.7% / RE +24.2%\n领跌：O -24.6% / BLUR -22.8% / WLFI -20.2% / TAG -19.8% / XMR -10.0%\n\n领涨第一的 FIGHT 上涨 442.1%，领跌第一的 O 下跌 24.6%，两者呈现"
     }
   ],
   "timeline": [
@@ -559,10 +559,10 @@
   ],
   "timelineKey": "2026-11-30",
   "timelineIdx": 0,
-  "timelineSentCount": 25,
+  "timelineSentCount": 26,
   "timelineDay": "2026-11-30",
-  "lastRunAt": 1796040501717,
-  "lastFetchAt": 1796040501717,
+  "lastRunAt": 1796042305139,
+  "lastFetchAt": 1796042305139,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -584,7 +584,7 @@
     "news": 1796038752747,
     "market": 1796036919056,
     "trend": 1794964121240,
-    "binanceMovers": 1796022527124,
+    "binanceMovers": 1796042327884,
     "breakout": 1795968522326
   }
 }
