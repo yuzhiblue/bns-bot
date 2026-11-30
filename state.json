@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_id29rx",
     "news_fna8k1",
     "movers_2026-11-14_FIGR_HELOC_ADA_HYPE_SOL_ZEC_LINK_DOGE",
     "trending_2026-11-15_BTC_KAVA_ETH_HYPE_XRP_PENGU",
@@ -199,19 +198,14 @@
     "movers_2026-11-30_HYPE_ZEC_XMR",
     "foresight_118836",
     "news_1m019wt",
-    "market_WLFIUSDT_2026-11-30T09"
+    "market_WLFIUSDT_2026-11-30T09",
+    "news_q99a0"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796033323167,
-  "todayPosted": 21,
+  "lastPostAt": 1796035118787,
+  "todayPosted": 22,
   "todayKey": "Mon Nov 30 2026",
   "postHistory": [
-    {
-      "id": 390834245515857,
-      "kind": "breakout",
-      "at": 1795309717090,
-      "text": "🔺 日线突破监控\n\nU 今天摸到 20 日新高，现价 1.0014\n\n价格摸到区间上沿，说明买盘确实推了一把，但能不能在这里站稳，单看今天这根线还不够，得后面几天确认。\n\n这种位置，光看一根线判断不了什么\n\n#行情异动 #技术分析"
-    },
     {
       "id": 391055462752201,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "market",
       "at": 1796033323168,
       "text": "📊 $WLFI 30 分钟涨 8.3%\n有点加速的意思，现在 0.0143，成交量放大到 3.7 倍。\n\n一下子冲了 8.3%，成交明显比平时活跃，买方这会儿挺集中。不过就这几十分钟的事，先别急着下结论。\n\n成交量跟上了，不是空涨\n\n$WLFI #行情异动"
+    },
+    {
+      "id": 393805490869715,
+      "kind": "news",
+      "at": 1796035118787,
+      "text": "QCP：比特币连续8周收跌，11月跌幅或达23%\n\nPANews 11月30日消息，据QCP Capital发布的市场简报，BTC已连续8周收跌，11月跌幅或达23%，为2018年以来表现最差的11月。下周美联储公布利率决议前，市场维持防御态势：前端隐含波动率仍处高位，市场几乎完全计入12月加息25个基点，看跌期权偏度保持坚挺。QCP指出，BTC 30日已实现波动率约为55%，与2019年2月水平"
     }
   ],
   "timeline": [
@@ -559,10 +559,10 @@
   ],
   "timelineKey": "2026-11-30",
   "timelineIdx": 0,
-  "timelineSentCount": 21,
+  "timelineSentCount": 22,
   "timelineDay": "2026-11-30",
-  "lastRunAt": 1796033305904,
-  "lastFetchAt": 1796033305904,
+  "lastRunAt": 1796035102781,
+  "lastFetchAt": 1796035102781,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -581,7 +581,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1796020721200,
-    "news": 1796031530537,
+    "news": 1796035118787,
     "market": 1796033323168,
     "trend": 1794964121240,
     "binanceMovers": 1796022527124,
