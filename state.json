@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "movers_2026-11-14_SOL_ADA_ZEC",
     "trending_2026-11-14_AKE_BTC_HYPE_ETH_PENGU_SOL",
     "news_hq6cw6",
     "news_id29rx",
@@ -199,19 +198,14 @@
     "bmovers_2026-11-30_FIGHT318_EUL72_BTW35_BULLA19_IDOL14_O-40_BLUR-26_AKE-21_WLFI-20_PORTAL-11",
     "news_j60imu",
     "foresight_118835",
-    "movers_2026-11-30_HYPE_ZEC_XMR"
+    "movers_2026-11-30_HYPE_ZEC_XMR",
+    "foresight_118836"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796027926043,
-  "todayPosted": 18,
+  "lastPostAt": 1796029730079,
+  "todayPosted": 19,
   "todayKey": "Mon Nov 30 2026",
   "postHistory": [
-    {
-      "id": 390701557313841,
-      "kind": "trending",
-      "at": 1795277322478,
-      "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. BP (+11.0%)\n2. ZEC (+1.6%)\n3. DOGE (+2.4%)\n4. WASTED (-4.7%)\n5. PENGU (+3.1%)\n6. WSTAR (+3404.0%)\n\nWanted Star (WSTAR) 24h涨幅达3404.0%，Backpack (BP) 上涨11.0%，榜单前六中五只币种为中小市值项目，仅Zca"
-    },
     {
       "id": 390745781514533,
       "kind": "breakout",
@@ -505,6 +499,12 @@
       "kind": "movers",
       "at": 1796027926043,
       "text": "📊 24h 涨跌榜（全市场）\n\n领涨：HYPE +6.7% / ZEC +6.6%\n领跌：XMR -7.9%\n\nHyperliquid(HYPE)以24小时上涨6.7%领涨，Monero(XMR)则以下跌7.9%领跌，两者波动幅度相差14.6个百分点。本轮榜单中，上涨与下跌样本数量持平，呈现一进一退的对称结构。整体看，波动率≥4%的品种集中度不高，市场情绪在头部币种间呈方向分化。\n\n涨跌两头都拉"
+    },
+    {
+      "id": 393783418710712,
+      "kind": "news",
+      "at": 1796029730079,
+      "text": "EVAA 这波行情走得挺猛，Lookonchain 监测到一个地址在 16 天前从 Galaxy Digital 拿到了 329,917 枚 EVAA，当时市值只有 35.6 万美元。随着价格拉升，这批持仓目前价值已达 385 万美元，回报率超过 10 倍。\n\n#加密资讯"
     }
   ],
   "timeline": [
@@ -559,10 +559,10 @@
   ],
   "timelineKey": "2026-11-30",
   "timelineIdx": 0,
-  "timelineSentCount": 18,
+  "timelineSentCount": 19,
   "timelineDay": "2026-11-30",
-  "lastRunAt": 1796027910658,
-  "lastFetchAt": 1796027910658,
+  "lastRunAt": 1796029705066,
+  "lastFetchAt": 1796029705066,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -581,7 +581,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1796020721200,
-    "news": 1796026138993,
+    "news": 1796029730079,
     "market": 1795450139374,
     "trend": 1794964121240,
     "binanceMovers": 1796022527124,
