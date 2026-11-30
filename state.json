@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_1mgpnp7",
     "news_18b1vxb",
     "news_a521j6",
     "news_10yhmeh",
@@ -199,19 +198,14 @@
     "trending_2026-11-30_DRV_PUMPCHAN_PEI_ZYLO_WLFI_PENGU",
     "bmovers_2026-11-30_FIGHT352_EVAA182_ICNT34_ROBO33_BTW17_O-18_AKE-14_PARTI-7_TRUMP-6_LISTA-6",
     "news_nsswus",
-    "trending_2026-11-30_EVAA_FIGHT_WLFI_LIT_PENGU_TRUMP"
+    "trending_2026-11-30_EVAA_FIGHT_WLFI_LIT_PENGU_TRUMP",
+    "bmovers_2026-11-30_FIGHT383_EVAA346_BTW34_ICNT32_ROBO22_O-27_WLFI-20_AKE-9_LAB-9_PORTAL-8"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796004536286,
-  "todayPosted": 5,
+  "lastPostAt": 1796006328341,
+  "todayPosted": 6,
   "todayKey": "Mon Nov 30 2026",
   "postHistory": [
-    {
-      "id": 390259253680541,
-      "kind": "movers",
-      "at": 1795169338256,
-      "text": "📊 24h 涨跌榜（全市场）\n\n领跌：ZEC -11.7% / XMR -5.3% / HYPE -5.0%\n\nZcash领跌11.7%，Hyperliquid领跌5.0%，榜单呈现单边下行结构。三个上榜币种全部为跌幅居前品种，无领涨标的，显示当前波动集中在抛售端。\n\n涨跌两头都拉得挺开，说明今天分歧不小；这种分化能维持多久，单看一天的榜单说不准。\n\n#涨跌榜单 #行情异动"
-    },
     {
       "id": 390288660774861,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1796004536286,
       "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. EVAA (+315.4%)\n2. FIGHT (+320.4%)\n3. WLFI (-24.7%)\n4. LIT (+11.9%)\n5. PENGU (+0.9%)\n6. TRUMP (-9.4%)\n\n榜单中 FIGHT 24h 上涨 320.4%，而 WLFI 下跌 24.7%，两端价差达 345.0 个百分点。整体来看，前六名中有四只币种收涨，"
+    },
+    {
+      "id": 393687565267420,
+      "kind": "binanceMovers",
+      "at": 1796006328341,
+      "text": "📊 币安合约 24h 涨跌榜\n\n领涨：FIGHT +382.7% / EVAA +345.7% / BTW +33.7% / ICNT +31.7% / ROBO +21.8%\n领跌：O -26.9% / WLFI -20.3% / AKE -9.2% / LAB -9.1% / PORTAL -7.8%\n\n领涨榜首FIGHT涨幅+382.7%与领跌榜首O跌幅-26.9%显示，多端极端值显著大于"
     }
   ],
   "timeline": [
@@ -559,10 +559,10 @@
   ],
   "timelineKey": "2026-11-30",
   "timelineIdx": 0,
-  "timelineSentCount": 5,
+  "timelineSentCount": 6,
   "timelineDay": "2026-11-30",
-  "lastRunAt": 1796004508136,
-  "lastFetchAt": 1796004508136,
+  "lastRunAt": 1796006303024,
+  "lastFetchAt": 1796006303024,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -584,7 +584,7 @@
     "news": 1796000949354,
     "market": 1795450139374,
     "trend": 1794964121240,
-    "binanceMovers": 1795990134538,
+    "binanceMovers": 1796006328341,
     "breakout": 1795968522326
   }
 }
