@@ -914,7 +914,7 @@ function fmtPrice(p) {
 }
 // 简单去重: 记住最近 N 次用过的句子, 随机时优先从未用过的里挑, 全用过再放行
 const RECENT_DEPTH = 6;
-const recentUsed = { opener: [], closer: [], cta: [] };
+const recentUsed = { opener: [], closer: [], cta: [], judge: [] };
 function pickFrom(list, slot) {
   const recent = recentUsed[slot];
   const fresh = list.filter((s) => !recent.includes(s));
