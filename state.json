@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trending_2026-11-15_MIHAO_BTC_SOL_ASTER_ZEC_HYPE",
     "news_1cl5115",
     "news_io2rt3",
     "market_SHELLUSDT_2026-11-14T23",
@@ -199,19 +198,14 @@
     "bmovers_2026-11-30_FIGHT442_EVAA302_EUL70_SWARMS49_RE24_O-25_BLUR-23_WLFI-20_TAG-20_XMR-10",
     "market_EULUSDT_2026-11-30T23",
     "foresight_118903",
-    "market_EULUSDT_2026-12-01T07"
+    "market_EULUSDT_2026-12-01T07",
+    "news_codr6x"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796112531402,
-  "todayPosted": 3,
+  "lastPostAt": 1796126928238,
+  "todayPosted": 4,
   "todayKey": "Tue Dec 01 2026",
   "postHistory": [
-    {
-      "id": 391763312826845,
-      "kind": "trending",
-      "at": 1795536540234,
-      "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. VAR (+635.2%)\n2. PEI (+9.7%)\n3. MON (-17.3%)\n4. BTC (-4.9%)\n5. PEARL (-11.5%)\n6. ZEC (-16.9%)\n\n榜单结构呈现显著的中小市值主导特征，热度高度集中在个别币种，如 Variational X 单日上涨635.2%而 Pepe Intelligence 仅上涨9."
-    },
     {
       "id": 391851677726726,
       "kind": "binanceMovers",
@@ -505,6 +499,12 @@
       "kind": "market",
       "at": 1796112531402,
       "text": "📊 $EUL 30 分钟涨 8.8%\n买盘明显比刚才积极了，现在 1.452，成交量放大到 2.9 倍。\n\n短时间拉了 8.8%，量也跟着放出来，这种齐头并进的样子说明买盘不是零零散散的。不过就这几十分钟的事，先别急着下结论。\n\n我的判断：EUL 这波涨 8.8%，量比 2.9x；我先盯 1.452 附近的量价能不能延续，没确认前不把单点波动当信号。\n\n这波拉升挺干脆，就是不知道能撑多久\n\n这种"
+    },
+    {
+      "id": 394181542442577,
+      "kind": "news",
+      "at": 1796126928238,
+      "text": "57,800 美元是这轮波动的底部，比特币直接从这儿拉回 6.1万美元上方，自 UTC 午夜以来涨了 2.6%。虽然最近经历了 2022年以来最糟糕单月行情，且 ETF 流出已连续第九天，但这次反弹让不少老玩家重新看到了企稳的迹象。\n\n这事跟你原来的预期差别大吗？\n\n我会这样看：这条消息里 BTC 是最直接的关联标的；我会先看它有没有同步放量，再等第二个来源确认，没交叉验证前不扩大解读。\n\n$BT"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-01",
   "timelineIdx": 0,
-  "timelineSentCount": 1,
+  "timelineSentCount": 2,
   "timelineDay": "2026-12-01",
-  "lastRunAt": 1796112513158,
-  "lastFetchAt": 1796112513158,
+  "lastRunAt": 1796126917214,
+  "lastFetchAt": 1796126917214,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -540,7 +540,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1796040522822,
-    "news": 1796102647012,
+    "news": 1796126928238,
     "market": 1796112531402,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
