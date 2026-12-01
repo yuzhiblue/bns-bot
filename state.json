@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_1mtoaf8",
     "movers_2026-11-15_FIGR_HELOC_ZEC_HYPE_ADA_SOL_LINK_DOGE",
     "trending_2026-11-15_MIHAO_BTC_SOL_ASTER_ZEC_HYPE",
     "news_1cl5115",
@@ -199,19 +198,14 @@
     "news_k8m0w8",
     "trending_2026-11-30_EVAA_WLFI_PENGU_FIGHT_PONS_EUL",
     "bmovers_2026-11-30_FIGHT442_EVAA302_EUL70_SWARMS49_RE24_O-25_BLUR-23_WLFI-20_TAG-20_XMR-10",
-    "market_EULUSDT_2026-11-30T23"
+    "market_EULUSDT_2026-11-30T23",
+    "foresight_118903"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796083718131,
-  "todayPosted": 1,
+  "lastPostAt": 1796102647012,
+  "todayPosted": 2,
   "todayKey": "Tue Dec 01 2026",
   "postHistory": [
-    {
-      "id": 391497918384697,
-      "kind": "trending",
-      "at": 1795471746599,
-      "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. DRV (-7.7%)\n2. PEARL (+23.7%)\n3. PENGU (+4.5%)\n4. BTC (+0.8%)\n5. VVV (-6.0%)\n6. SOL (+2.9%)\n\nPearl（PEARL）领涨24小时涨幅达23.7%，而Derive（DRV）和Venice Token（VVV）分别下跌7.7%和6.0%，显示中小市值代币波动剧烈"
-    },
     {
       "id": 391674750736839,
       "kind": "binanceMovers",
@@ -505,6 +499,12 @@
       "kind": "market",
       "at": 1796083718131,
       "text": "📊 $EUL 30 分钟跌 2.5%\n抛压一下出来了，现在 1.269，成交量放大到 3.1 倍。\n\n跌 2.5% 幅度不大，可量能比平时高，有点不对劲。不过就这几十分钟的事，先别急着下结论。\n\n跌得这么急，盘口明显慌了\n\n$EUL #行情异动"
+    },
+    {
+      "id": 394082086502902,
+      "kind": "news",
+      "at": 1796102647012,
+      "text": "12 月 7 日前得从 Perp Vault 提走资金，Ferra 官方发推确认要关闭 Perp DEX。他们打算把重点和资源全转到开发与改进核心功能上，不过流动性、Spot DLMM、CLMM 与 DAMM 这些模块还照常跑。\n\n这类消息你会去查原文吗？\n\n我会这样看：这条消息里 SUI 是最直接的关联标的；我会先看它有没有同步放量，再等第二个来源确认，没交叉验证前不扩大解读。\n\n$SUI #加"
     }
   ],
   "timeline": [
@@ -513,9 +513,9 @@
   ],
   "timelineKey": "2026-12-01",
   "timelineIdx": 0,
-  "timelineSentCount": 1,
+  "timelineSentCount": 2,
   "timelineDay": "2026-12-01",
-  "lastRunAt": 1796083703245,
+  "lastRunAt": 1796102631017,
   "lastFetchAt": 1796083703245,
   "symbols": [
     "BTCUSDT",
@@ -538,7 +538,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1796040522822,
-    "news": 1796038752747,
+    "news": 1796102647012,
     "market": 1796083718131,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
