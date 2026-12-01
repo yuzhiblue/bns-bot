@@ -3,7 +3,7 @@
  * bns-bot — 币安广场自动发帖机器人（GitHub Actions 纯云端单次模式）
  * 抓取行情异动 / 热搜榜 / 涨跌榜 / 资讯 RSS / Foresight / 形态突破 / 币安合约涨跌榜 → 生成带 $币种 的帖子 → 调官方 OpenAPI 发布
  *
- * 每次运行只跑一轮就退出, 由外部定时器(CNB, 每天 08:08 / 20:08 POST workflow_dispatch)唤起;
+ * 每次运行只跑一轮就退出, 由外部定时器(CNB, 每天 08:08 / 12:08 / 16:08 / 20:08 POST workflow_dispatch)唤起;
  * 状态靠 state.json 持久化,
  * 配置: 仓库 config.json 为基准(不含 Key), 云端由 workflow 把 Secret 里的 openApiKey 注入;
  * 本地可放 config.local.json(含 Key, gitignore, 优先)。没有常驻进程、没有长连接。
@@ -22,7 +22,7 @@ const TPL = require("./templates");
 const { buildTake } = require("./takes");
 const { fetchSymbolPool, SHELL_BASES, DEFAULT_TOP_N, DEFAULT_MIN_USD } = require("./symbolPool");
 const { uploadImage } = require("./squareMedia");
-const { makeMarketCard, makeTrendingCard, makeMoversCard, makeNewsCard, makeDataCard } = require("./imageCard");
+const { makeMarketCard, makeTrendingCard, makeMoversCard, makeNewsCard, makeDataCard, makeCandleChart } = require("./imageCard");
 
 const ROOT = __dirname;
 // 本地若有 config.local.json(含 Key, gitignore)则优先; 否则用仓库 config.json(CI 已注入 Key)
@@ -671,7 +671,7 @@ async function genNewsRewrite(m, cfg) {
     "新闻里的发布时间(如'11月18日消息')可以口语化省略或说成'日前', 不必原样保留; 但事件本身发生的日期(如上线的具体日期)必须保留;",
     "不要用'我'来表达对行情或资产的观点——新闻人物的观点要明确标注是谁说的(如'他认为'), 不能当成发帖人自己的判断;",
     "不要用'讲真/有意思的是/这事儿挺意外/懂的都懂/看来/有点意思/挺意外/确实挺有意思'这类被用滥的口头语——每帖冒出一次反而像机器模板, 整条一句口头语都没有也完全没问题;",
-    "开头直接从事实、具体数字、人物动作或时间切入, 别用评价式套语开场; 每条换一种起手方式, 句子短一点, 别堆长定语;",
+    "第一句就像标题: 直接用最强数字/事件开头, 3 秒内让人知道发生了什么, 不要先铺背景; 后面从事实、具体数字、人物动作或时间切入, 别用评价式套语开场; 每条换一种起手方式, 句子短一点, 别堆长定语;",
     "结尾别固定加总结式评价('数字摆在这里/摆在那里'、'值得关注'、'算是...信号'、'更值得关注'这类), 说完事实就停或只留一句很短的自然感受;",
     "口语化、有自然过渡, 像个人观察而不是新闻稿; 2 到 4 句; 不用'暴跌/崩盘/狂潮'等煽动词;",
     "不给买卖建议; 不以问号结尾; 不要用'解读:'这类前缀; 不要加任何话题标签。",
@@ -931,20 +931,87 @@ function fill(template, data) {
   );
 }
 
-// 解读段: LLM 预生成的榜单点评(m.take, 仅热搜/涨跌榜走这里)优先, 回退 takes.js 规则推导;
-// CTA: 一个开放式提问。受 post.take 控制(默认开)。
+// 判断段: 官方建议"你的分析/你会怎么看", 但不能伪造交易或持仓。
+// 这里只写基于素材的观察点, 不给买卖建议; 随机前缀避免每帖同一句。
+const JUDGE_PREFIXES = ["我的判断：", "我怎么看：", "我会这样看：", "先说我的看法："];
+function judgmentLine(m, cfg) {
+  if (cfg.post?.take === false || m.lang === "en") return "";
+  const fp = (n) => `${Number(n) >= 0 ? "+" : ""}${Number(n).toFixed(1)}%`;
+  let body = "";
+  switch (m.kind) {
+    case "market": {
+      const sym = String(m.baseSymbol ?? m.symbol ?? "").replace(/USDT$/, "");
+      body = `${sym} 这波${Number(m.pct) >= 0 ? "涨" : "跌"} ${Math.abs(Number(m.pct)).toFixed(1)}%，量比 ${Number(m.volMultiple).toFixed(1)}x；我先盯 ${fmtPrice(m.price)} 附近的量价能不能延续，没确认前不把单点波动当信号。`;
+      break;
+    }
+    case "trending": {
+      const rows = (m.items ?? []).map((it) => ({ sym: it.sym, pct: it.data?.price_change_percentage_24h?.usd }))
+        .filter((x) => Number.isFinite(Number(x.pct)));
+      if (rows.length < 2) return "";
+      const up = [...rows].sort((a, b) => b.pct - a.pct)[0];
+      const down = [...rows].sort((a, b) => a.pct - b.pct)[0];
+      if (up.sym === down.sym) return "";
+      body = `${up.sym} ${fp(up.pct)} 和 ${down.sym} ${fp(down.pct)} 拉开 ${Math.abs(up.pct - down.pct).toFixed(1)} 个百分点；我先把两端放进观察名单，看 24h 后谁还留在榜上。`;
+      break;
+    }
+    case "movers": {
+      const rows = (m.items ?? []).map((it) => ({ sym: it.sym, pct: Number(it.pct) })).filter((x) => Number.isFinite(x.pct));
+      if (rows.length < 2) return "";
+      const up = [...rows].sort((a, b) => b.pct - a.pct)[0];
+      const down = [...rows].sort((a, b) => a.pct - b.pct)[0];
+      if (up.sym === down.sym) return "";
+      body = `领涨 ${up.sym} ${fp(up.pct)} 和领跌 ${down.sym} ${fp(down.pct)} 两端差 ${Math.abs(up.pct - down.pct).toFixed(1)} 个点；这种分化里我先看量能跟不跟，不拿单个涨跌幅直接下结论。`;
+      break;
+    }
+    case "binanceMovers": {
+      const ups = [...(m.up ?? [])].sort((a, b) => b.pct - a.pct);
+      const downs = [...(m.down ?? [])].sort((a, b) => a.pct - b.pct);
+      if (!ups[0] || !downs[0]) return "";
+      body = `领涨 ${ups[0].sym} ${fp(ups[0].pct)}、领跌 ${downs[0].sym} ${fp(downs[0].pct)}；我先看这两端的成交是否同步放大，只看榜单快照容易误判。`;
+      break;
+    }
+    case "breakout": {
+      const it = (m.items ?? [])[0];
+      if (!it) return "";
+      body = `${it.sym} 现价 ${fmtPrice(it.price)} 摸到 ${it.lookback ?? 20} 日${it.dir === "high" ? "高" : "低"}点 ${fmtPrice(it.level)}；我先看日线收在哪，不把盘中一插当成确认。`;
+      break;
+    }
+    case "news": {
+      const tags = cfg.news?.autoCashtag === false ? [] : extractCashtags(`${m.title ?? ""} ${m.summary ?? ""}`, cfg);
+      const sym = tags[0]?.replace(/^\$/, "");
+      body = sym
+        ? `这条消息里 ${sym} 是最直接的关联标的；我会先看它有没有同步放量，再等第二个来源确认，没交叉验证前不扩大解读。`
+        : `这条消息我先放在观察位，等后续数据或第二个来源确认再判断，不把单一快讯直接当结论。`;
+      break;
+    }
+    default: return "";
+  }
+  return `${pickFrom(JUDGE_PREFIXES, "judge")}${body}`;
+}
+
+// 解读段: LLM 点评优先, 回退 takes.js; 后面补一条确定性判断段(不编造交易)。
 // 英文原帖(翻译失败回退)解读段与 CTA 都不加, 避免再叠加中文。
-// 关闭时返回空数组, 输出与改动前逐字一致, 便于一键回退。
 function takeLines(m, cfg) {
   if (cfg.post?.take === false || m.lang === "en") return [];
+  const lines = [];
   const take = m.take || buildTake(m);
-  return take ? ["", take] : [];
+  if (take) lines.push("", take);
+  const judgment = judgmentLine(m, cfg);
+  if (judgment) lines.push("", judgment);
+  return lines;
 }
-// 收尾提问(CTA): 默认关闭——固定套路的"你们怎么看"用多了像尬聊、易被判机器模板。
-// 需要恢复时把 post.cta 设为 true 即可(同时恢复资讯帖的 newsQuestion)。
+
+// 收尾提问(CTA): 默认开启, 但按素材 id 只让约 1/4 的帖子带关注引导, 避免每帖同一句。
+function ctaPool(m, base) {
+  const list = Array.isArray(base) ? [...base] : [];
+  if (m.id && TPL.followLines?.length && hashStr(String(m.id)).charCodeAt(0) % 4 === 0) {
+    list.push(...TPL.followLines);
+  }
+  return list;
+}
 function ctaLines(m, cfg, closer) {
   if (cfg.post?.cta !== true || cfg.post?.take === false || m.lang === "en") return [];
-  const list = TPL.ctas?.[m.kind] ?? [];
+  const list = ctaPool(m, TPL.ctas?.[m.kind] ?? []);
   if (!list.length || /[？?]/.test(closer || "")) return [];
   return ["", pickFrom(list, "cta")];
 }
@@ -970,7 +1037,15 @@ function genMarketPost(m, cfg) {
 
 function genTrendingPost(m, cfg) {
   const lines = [];
-  lines.push("🔥 24 小时热搜币种（大家都在看）");
+  const fp = (n) => `${Number(n) >= 0 ? "+" : ""}${Number(n).toFixed(1)}%`;
+  const rows = (m.items ?? []).slice(0, 6).map((it) => ({ sym: it.sym, pct: it.data?.price_change_percentage_24h?.usd }))
+    .filter((x) => Number.isFinite(Number(x.pct)));
+  const up = [...rows].sort((a, b) => b.pct - a.pct)[0];
+  const down = [...rows].sort((a, b) => a.pct - b.pct)[0];
+  const hook = up && down && up.sym !== down.sym
+    ? `🔥 ${up.sym} ${fp(up.pct)} / ${down.sym} ${fp(down.pct)}，两端差 ${Math.abs(up.pct - down.pct).toFixed(1)} 个点`
+    : `🔥 24 小时热搜：${m.items?.[0]?.sym ?? "热门币种"} 仍在榜上`;
+  lines.push(hook);
   lines.push("");
   m.items.slice(0, 6).forEach((it, i) => {
     const chg = it.data?.price_change_percentage_24h?.usd;
@@ -987,9 +1062,13 @@ function genTrendingPost(m, cfg) {
 function genMoversPost(m, cfg) {
   const closer = "涨跌两头都拉得挺开，说明今天分歧不小；这种分化能维持多久，单看一天的榜单说不准。";
   const lines = [];
-  const up = m.items.filter((i) => i.pct >= 0).sort((a, b) => b.pct - a.pct);
-  const down = m.items.filter((i) => i.pct < 0).sort((a, b) => a.pct - b.pct);
-  lines.push("📊 24h 涨跌榜（全市场）");
+  const up = (m.items ?? []).filter((i) => i.pct >= 0).sort((a, b) => b.pct - a.pct);
+  const down = (m.items ?? []).filter((i) => i.pct < 0).sort((a, b) => a.pct - b.pct);
+  const fp = (n) => `${Number(n) >= 0 ? "+" : ""}${Number(n).toFixed(1)}%`;
+  const hook = up[0] && down[0]
+    ? `📊 24h 涨跌榜：领涨 ${up[0].sym} ${fp(up[0].pct)}，领跌 ${down[0].sym} ${fp(down[0].pct)}，两端差 ${Math.abs(up[0].pct - down[0].pct).toFixed(1)} 个点`
+    : "📊 24h 涨跌榜（全市场）";
+  lines.push(hook);
   lines.push("");
   if (up.length) lines.push("领涨：" + up.slice(0, 5).map((i) => `${i.sym} +${i.pct.toFixed(1)}%`).join(" / "));
   if (down.length) lines.push("领跌：" + down.slice(0, 5).map((i) => `${i.sym} ${i.pct.toFixed(1)}%`).join(" / "));
@@ -1006,7 +1085,12 @@ function genMoversPost(m, cfg) {
 const pct1 = (n) => `${n >= 0 ? "+" : ""}${Number(n).toFixed(1)}%`;
 
 function genBreakoutPost(m, cfg) {
-  const lines = ["🔺 日线突破监控"];
+  const ranked = [...(m.items ?? [])].sort((a, b) => Math.abs(b.price - b.level) - Math.abs(a.price - a.level));
+  const top = ranked[0];
+  const hook = top
+    ? `🔺 ${top.sym} 现价 ${fmtPrice(top.price)}，摸到 ${top.lookback ?? 20} 日${top.dir === "high" ? "新高" : "新低"}`
+    : "🔺 日线突破监控";
+  const lines = [hook];
   lines.push("");
   for (const x of m.items) {
     lines.push(`${x.sym} 今天摸到 ${x.dir === "high" ? `${x.lookback ?? 20} 日新高` : `${x.lookback ?? 20} 日新低`}，现价 ${fmtPrice(x.price)}`);
@@ -1020,7 +1104,12 @@ function genBreakoutPost(m, cfg) {
 }
 
 function genBinanceMoversPost(m, cfg) {
-  const lines = ["📊 币安合约 24h 涨跌榜"];
+  const ups = [...(m.up ?? [])].sort((a, b) => b.pct - a.pct);
+  const downs = [...(m.down ?? [])].sort((a, b) => a.pct - b.pct);
+  const hook = ups[0] && downs[0]
+    ? `📊 币安合约榜：${ups[0].sym} ${pct1(ups[0].pct)} / ${downs[0].sym} ${pct1(downs[0].pct)}，两端差 ${Math.abs(ups[0].pct - downs[0].pct).toFixed(1)} 个点`
+    : "📊 币安合约 24h 涨跌榜";
+  const lines = [hook];
   lines.push("");
   if (m.up.length) lines.push("领涨：" + m.up.map((i) => `${i.sym} ${pct1(i.pct)}`).join(" / "));
   if (m.down.length) lines.push("领跌：" + m.down.map((i) => `${i.sym} ${pct1(i.pct)}`).join(" / "));
@@ -1071,7 +1160,7 @@ function extractCashtags(text, cfg) {
 // 专属中文资讯; 英文原帖与关闭 take 时不加。
 function newsQuestion(m, cfg) {
   if (cfg.post?.cta !== true || cfg.post?.take === false || m.lang === "en") return "";
-  return pickFrom(TPL.newsQuestions, "cta");
+  return pickFrom(ctaPool(m, TPL.newsQuestions), "cta");
 }
 
 function genNewsPost(m, cfg) {
@@ -1079,14 +1168,15 @@ function genNewsPost(m, cfg) {
   // 帖首挂别家媒体名容易被当成引流。m.source 仅保留在素材里供日志排查, 不渲染。
   // 中文资讯优先用 LLM 整帖改写(m.rewrite, 口语化分享帖, 降低搬运判定)。
   // 流量优化: 末行带 $cashtag 进币种讨论区(币安广场主要自然流量入口), 受 autoCashtag 控制。
-  // 结尾提问已随 post.cta 默认关闭; 改写失败走 A 兜底(标题+摘要+cashtag)。
+  // 结尾提问与关注引导由 post.cta 控制; 改写失败走 A 兜底(标题+摘要+cashtag)。
   const tags = cfg.news?.autoCashtag === false ? [] : extractCashtags(`${m.title ?? ""} ${m.summary ?? ""}`, cfg);
   const tagLine = [...tags, "#加密资讯"].join(" ");
   const question = newsQuestion(m, cfg);
+  const judgment = judgmentLine(m, cfg);
   if (m.rewrite) {
     // LLM 改写里若已自带问号, 不再叠加(避免连续两个问句)
     const end = question && !/[？?]/.test(m.rewrite) ? `\n\n${question}` : "";
-    return `${m.rewrite}${end}\n\n${tagLine}`;
+    return `${m.rewrite}${end}${judgment ? `\n\n${judgment}` : ""}\n\n${tagLine}`;
   }
   const isOff = cfg.post?.take === false;
   const lines = [];
@@ -1095,6 +1185,7 @@ function genNewsPost(m, cfg) {
     lines.push("");
     lines.push(m.summary);
   }
+  if (judgment) lines.push("", judgment);
   if (isOff) {
     lines.push("", "消息面仅供参考，操作看自己的判断。");
   } else if (question) {
@@ -1155,8 +1246,8 @@ function marketAnchorBonus(m, anchors, cfg) {
 }
 
 // 热度评分: 事件强度 + 新鲜度, 只用于同一轮多条素材里挑一条发。
-// 类型优先级: 行情异动 > 热搜 > 涨跌榜 > 新闻; 各类一天可多条(按内容去重),
-// 相邻两条不能同类(选择逻辑见 runOnce)。
+// 类型优先级(2026-12-01 流量对比测试): 行情异动 > 热搜≈普通中文资讯 > 形态突破 > 涨跌榜/合约榜 > 普通英文资讯;
+// 各类一天可多条(按内容去重), 相邻两条不能同类(选择逻辑见 runOnce)。
 function heatScore(m, anchors, cfg) {
   const ageHours = Math.max(0, (Date.now() - (m.ts ?? Date.now())) / 3600000);
   const freshBonus = Math.max(0, 20 - ageHours); // 越新越高, 20 分封顶
@@ -1181,8 +1272,8 @@ function heatScore(m, anchors, cfg) {
     case "news":
       // P1: 选题价值分直接叠加到 base —— 交易相关帖能压过热搜榜, 政治监管冷门帖沉底。
       // 中文资讯加权: 走 LLM 整帖改写(质量更高), 英文仅机翻兜底; 同轮中文优先于英文。
-      // news.baseScore 控制资讯相对其它类型的优先级(原硬编码 40, 已下调); 只有选题分+盘面
-      // 锚点都高的资讯才能压过榜单, 普通资讯沉底。可在 config.news.baseScore 继续微调。
+      // 流量对比测试(2026-12-01): news.baseScore=50, 普通中文资讯 50+10=60 与热搜基础分相当;
+      // 英文 50 略低, 避免机翻稿抢位。选题分/盘面锚点仍可叠加上浮; 测试后改回 25 可恢复资讯沉底。
       base = (cfg.news?.baseScore ?? 25) + (m.topicScore ?? 0) + (m.lang === "zh" ? 10 : 0) + marketAnchorBonus(m, anchors, cfg);
       break;
     default:
@@ -1257,38 +1348,64 @@ async function publishPost(text, imageList) {
   }
 }
 
-// 行情帖尝试配图: 本地生成行情卡片 -> 上传到币安 -> 返回 imageList
+// 配图: 本地生成 K 线/卡片 -> 上传到币安 -> 返回 imageList
 // 任何一步失败都返回 null, 由上层降级为纯文本发帖(不影响发帖链路)。
-// 下载远程图片为 buffer(供上传币安); 体积/类型异常则抛错, 由上层降级纯文本
-async function downloadImage(url, timeoutMs = 12000) {
-  const ctrl = new AbortController();
-  const t = setTimeout(() => ctrl.abort(), timeoutMs);
-  try {
-    const res = await fetch(url, {
-      signal: ctrl.signal,
-      headers: { "User-Agent": "Mozilla/5.0 (compatible; bns-bot/1.0)" },
-      redirect: "follow",
-    });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const buf = Buffer.from(await res.arrayBuffer());
-    if (buf.length < 1024 || buf.length > 5 * 1024 * 1024) throw new Error(`体积异常 ${buf.length}`);
-    return buf;
-  } finally {
-    clearTimeout(t);
+
+// K 线配图: 主币种必须与正文第一个 cashtag 一致; 抓不到 klines 时回退旧卡片。
+function chartPlan(m, cfg) {
+  const pair = (s) => {
+    const sym = String(s ?? "").toUpperCase().replace(/USDT$/, "");
+    return /^[A-Z0-9]{2,10}$/.test(sym) ? `${sym}USDT` : "";
+  };
+  let sym = "", interval = "1h", limit = 24, label = "1H";
+  if (m.kind === "market") {
+    sym = pair(m.baseSymbol ?? m.symbol);
+    interval = "1m";
+    limit = Math.min(Math.max(Number(m.windowMinutes) || 30, 30), 120);
+    label = `${m.windowMinutes || 30}M`;
+  } else if (m.kind === "breakout") {
+    sym = pair(m.items?.[0]?.sym);
+    interval = "1d"; limit = 30; label = "1D";
+  } else if (m.kind === "news") {
+    const tags = cfg.news?.autoCashtag === false ? [] : extractCashtags(`${m.title ?? ""} ${m.summary ?? ""}`, cfg);
+    sym = pair(tags[0]?.replace(/^\$/, ""));
+  } else if (m.kind === "trending") {
+    sym = pair(m.items?.[0]?.sym);
+  } else if (m.kind === "movers") {
+    sym = pair((m.items ?? []).filter((i) => i.pct >= 0).sort((a, b) => b.pct - a.pct)[0]?.sym);
+  } else if (m.kind === "binanceMovers") {
+    sym = pair([...(m.up ?? [])].sort((a, b) => b.pct - a.pct)[0]?.sym);
   }
+  return sym ? { symbol: sym, interval, limit, label } : null;
 }
-// 仅接受 jpg/png(币安上传接口目前只认这两种); 其它格式返回 null 表示不配图
-function imageExt(url) {
-  const m = /\.(jpg|jpeg|png)(?:[?#]|$)/i.exec(url || "");
-  if (!m) return null;
-  const e = m[1].toLowerCase();
-  return e === "jpeg" ? "jpg" : e;
+async function fetchCandles(symbol, interval, limit) {
+  const arr = await fetchJson(
+    `${BINANCE_API}/api/v3/klines?symbol=${encodeURIComponent(symbol)}&interval=${interval}&limit=${limit}`,
+    {}, 10000
+  );
+  if (!Array.isArray(arr) || arr.length < 8) return null;
+  const out = arr.map((k) => ({ o: Number(k[1]), h: Number(k[2]), l: Number(k[3]), c: Number(k[4]), v: Number(k[5]) }));
+  return out.every((c) => [c.o, c.h, c.l, c.c].every(Number.isFinite)) ? out : null;
 }
 
 async function tryImageForMaterial(material, cfg) {
   // 默认开, 仅显式 false 才关(避免 Secret 里漏配 imageCard 导致日常配图悄悄不生效)
   if (cfg.post?.imageCard === false) return null;
   try {
+    const plan = chartPlan(material, cfg);
+    if (plan) {
+      try {
+        const candles = await fetchCandles(plan.symbol, plan.interval, plan.limit);
+        if (candles) {
+          const buf = makeCandleChart({ symbol: plan.symbol, candles, intervalLabel: plan.label, at: material.ts });
+          const url = await uploadImage(cfg.openApiKey, buf, "png");
+          log(`  配图: ${plan.symbol} ${plan.label} K线上传成功 ${url}`);
+          return [url];
+        }
+      } catch (e) {
+        log(`  配图: K线失败(${e.message}), 回退卡片`);
+      }
+    }
     if (material.kind === "market") {
       const buf = makeMarketCard({
         baseSymbol: material.baseSymbol,
@@ -1327,35 +1444,13 @@ async function tryImageForMaterial(material, cfg) {
       log(`  配图: ${material.kind} 卡片上传成功 ${url}`);
       return [url];
     }
-    // 资讯帖: news.cardFeeds 列出的源强制用自生成卡片(避开第三方封面水印);
-    // 其余源优先用 RSS 自带配图, 没有图 / 图格式不支持 / 下载上传失败时, 自动补一张资讯卡片,
-    // 避免 Odaily 等无图源的资讯帖裸奔。总开关仍是 post.imageCard。
+    // 资讯帖统一用自生成图: 有 cashtag 时上面已走原创 K 线; 否则资讯卡片。
+    // 不再下载/上传 RSS 第三方封面, 规避水印、版权和"纯搬运"判定。
     if (material.kind === "news") {
-      const newsCard = async () => {
-        const buf = makeNewsCard({ titleZh: material.title, titleEn: material.titleEn, at: material.ts });
-        const url = await uploadImage(cfg.openApiKey, buf, "png");
-        log(`  配图: news 卡片上传成功 ${url}`);
-        return [url];
-      };
-      if ((cfg.news?.cardFeeds ?? []).includes(material.source)) return await newsCard();
-      if (material.image) {
-        const ext = imageExt(material.image);
-        if (!ext) {
-          log("  配图: 非 jpg/png, 改用 news 卡片");
-        } else {
-          try {
-            const buf = await downloadImage(material.image);
-            const url = await uploadImage(cfg.openApiKey, buf, ext);
-            log(`  配图: 远程图上传成功 ${url}`);
-            return [url];
-          } catch (e) {
-            log(`  配图: 远程图失败(${e.message}), 改用 news 卡片`);
-          }
-        }
-      } else {
-        log("  配图: RSS 无图, 改用 news 卡片");
-      }
-      return await newsCard();
+      const buf = makeNewsCard({ titleZh: material.title, titleEn: material.titleEn, at: material.ts });
+      const url = await uploadImage(cfg.openApiKey, buf, "png");
+      log(`  配图: news 卡片上传成功 ${url}`);
+      return [url];
     }
   } catch (e) {
     log(`  配图失败, 降级纯文本: ${e.message}`);
@@ -1447,7 +1542,7 @@ function buildTimeline(state) {
   if (!s?.enabled) return null;
   const tz = s.timezone ?? "Asia/Shanghai";
   const dayKey = todayStrTZ(tz);
-  // 频率配置变更时重置旧节奏的状态。否则从 48 条/天切到 2 条/天后,
+  // 频率配置变更时重置旧节奏的状态。否则从旧节奏切到新节奏后,
   // 旧 timelineSentCount(可能 >2) 和 30min 粒度的 lastFetchAt 会把新 slot 全挡住,
   // 部署当天可能一条都发不出。
   const cfgKey = [s.enabled, s.evenSpread, s.startHour, s.intervalMinutes, s.maxPerDay, tz].join("|");
@@ -1463,7 +1558,7 @@ function buildTimeline(state) {
   const maxPerDay = s.maxPerDay ?? 15;
   // evenSpread: 把 maxPerDay 个 slot 平均铺满 24 小时(从本地 0:00 起), 不设静默期。
   // 例: 15 帖 -> 1440/15 = 96min 一个 slot: 0:00 / 1:36 / ... / 22:24。
-  // 当前用 false: 8:00 起每 720min 一个 slot, 即 08:00 / 20:00 两条。
+  // 当前用 false: 8:00 起每 240min 一个 slot, 即 08:00 / 12:00 / 16:00 / 20:00 四条。
   const evenSpread = s.evenSpread === true;
   const intervalMinutes = evenSpread ? (24 * 60) / maxPerDay : (s.intervalMinutes ?? 90);
   const intervalMs = intervalMinutes * 60000;
@@ -1604,7 +1699,7 @@ async function runOnce() {
 
   // 1. 先判节奏再抓接口: 没到发帖时点就零请求退出, 且完全不改动 state,
   //    GitHub Actions 也不会为这种空转轮次提交 state.json。
-  //    抓取频率按时间线 slot 控制: 当前固定 8:00 / 20:00 两个 slot, 间隔 720min。
+  //    抓取频率按时间线 slot 控制: 当前固定 8:00 / 12:00 / 16:00 / 20:00 四个 slot, 间隔 240min。
   if (config.schedule?.enabled && !forceMode) {
     const gate = timelineGate(state);
     if (!gate.ok) {

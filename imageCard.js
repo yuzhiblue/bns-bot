@@ -237,6 +237,83 @@ function wrapCjk(ctx, text, maxWidth, maxLines) {
   return kept;
 }
 
+// 原创 K 线图: 用 Binance 现货 klines 画蜡烛 + 成交量, 替换"标题放大 + 空白"的资讯卡。
+// 只渲染 ASCII; 币种与正文 cashtag 由 bot.js 的 chartPlan 保证一致。
+function makeCandleChart({ symbol, candles = [], intervalLabel = "1H", at }) {
+  return makeCard((ctx) => {
+    drawChrome(ctx, {
+      title: `$${ascii(symbol, 12)} ${intervalLabel}`,
+      subtitle: "Binance spot klines",
+      accent: GOLD,
+      at,
+    });
+    const data = candles.slice(-80).filter((c) => [c.o, c.h, c.l, c.c].every((v) => Number.isFinite(v)));
+    if (data.length < 8) {
+      ctx.fillStyle = SUB;
+      ctx.font = '36px "DejaVuSans", sans-serif';
+      ctx.fillText("Not enough kline data", 90, 430);
+      return;
+    }
+    const left = 90, right = 990, top = 270, bottom = 830;
+    const hi = Math.max(...data.map((c) => c.h));
+    const lo = Math.min(...data.map((c) => c.l));
+    const pad = (hi - lo) * 0.08 || Math.abs(hi) * 0.01 || 1;
+    const max = hi + pad, min = lo - pad;
+    const y = (p) => bottom - ((p - min) / (max - min)) * (bottom - top);
+
+    ctx.lineWidth = 1;
+    ctx.strokeStyle = "#2b3139";
+    ctx.fillStyle = SUB;
+    ctx.font = '24px "DejaVuSans", sans-serif';
+    for (let i = 0; i <= 4; i++) {
+      const v = min + ((max - min) * i) / 4;
+      const yy = y(v);
+      ctx.beginPath();
+      ctx.moveTo(left, yy);
+      ctx.lineTo(right, yy);
+      ctx.stroke();
+      ctx.textAlign = "right";
+      ctx.fillText(fmtPrice(v), 1015, yy + 8);
+      ctx.textAlign = "left";
+    }
+
+    const slot = (right - left) / data.length;
+    const bodyW = Math.max(3, Math.min(14, slot * 0.62));
+    const maxVol = Math.max(1, ...data.map((c) => c.v || 0));
+    data.forEach((c, i) => {
+      const x = left + slot * i + slot / 2;
+      const up = c.c >= c.o;
+      const color = up ? GREEN : RED;
+      ctx.globalAlpha = 0.25;
+      ctx.fillStyle = color;
+      const vh = ((c.v || 0) / maxVol) * 80;
+      ctx.fillRect(x - bodyW / 2, 945 - vh, bodyW, vh);
+      ctx.globalAlpha = 1;
+      ctx.strokeStyle = color;
+      ctx.fillStyle = color;
+      ctx.beginPath();
+      ctx.moveTo(x, y(c.h));
+      ctx.lineTo(x, y(c.l));
+      ctx.stroke();
+      const yo = y(c.o), yc = y(c.c);
+      ctx.fillRect(x - bodyW / 2, Math.min(yo, yc), bodyW, Math.max(2, Math.abs(yo - yc)));
+    });
+
+    const last = data[data.length - 1].c;
+    const ly = y(last);
+    const lastUp = last >= data[0].o;
+    ctx.globalAlpha = 0.65;
+    ctx.strokeStyle = lastUp ? GREEN : RED;
+    ctx.beginPath();
+    ctx.moveTo(left, ly);
+    ctx.lineTo(right, ly);
+    ctx.stroke();
+    ctx.globalAlpha = 1;
+    ctx.fillStyle = lastUp ? GREEN : RED;
+    ctx.fillText(fmtPrice(last), 92, Math.max(top + 24, ly - 12));
+  });
+}
+
 function makeNewsCard({ titleZh, titleEn, at }) {
   return makeCard((ctx) => {
     // 不写来源媒体名: 卡片上挂第三方平台标识容易被当成引流
@@ -287,4 +364,4 @@ function makeDataCard({ title, subtitle, rows = [], accent = GOLD, at }) {
   });
 }
 
-module.exports = { makeMarketCard, makeTrendingCard, makeMoversCard, makeNewsCard, makeDataCard };
+module.exports = { makeMarketCard, makeTrendingCard, makeMoversCard, makeNewsCard, makeDataCard, makeCandleChart };
