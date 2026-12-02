@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_io2rt3",
     "market_SHELLUSDT_2026-11-14T23",
     "movers_2026-11-15_ADA_DOGE_HYPE_XMR_LINK_SOL",
     "market_UNIUSDT_2026-11-15T01",
@@ -199,19 +198,14 @@
     "foresight_118903",
     "market_EULUSDT_2026-12-01T07",
     "news_codr6x",
-    "trending_2026-12-02_WLFI_EVAA_HYPE_BLESS_PENGU_TRUMP"
+    "trending_2026-12-02_WLFI_EVAA_HYPE_BLESS_PENGU_TRUMP",
+    "news_ottzwh"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796184547557,
-  "todayPosted": 1,
+  "lastPostAt": 1796198932708,
+  "todayPosted": 2,
   "todayKey": "Wed Dec 02 2026",
   "postHistory": [
-    {
-      "id": 391940161811283,
-      "kind": "trending",
-      "at": 1795579716181,
-      "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. PEARL (-4.8%)\n2. SOL (-3.0%)\n3. BTC (-1.6%)\n4. ZEC (-3.7%)\n5. MON (-21.2%)\n6. VVV (+0.7%)\n\n榜单上六只币中五只下跌，其中Monad（MON）以24小时-21.2%的跌幅领跌，Solana（SOL）则下跌3.0%。整体结构显示主流币与中小市值币均出现回调，热度相对"
-    },
     {
       "id": 392028640131619,
       "kind": "binanceMovers",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1796184547557,
       "text": "🔥 BLESS +3.3% / HYPE -4.0%，两端差 7.3 个点\n\n1. WLFI (-0.6%)\n2. EVAA (-0.1%)\n3. HYPE (-4.0%)\n4. BLESS (+3.3%)\n5. PENGU (-3.6%)\n6. TRUMP (+2.7%)\n\n榜首 WLFI 微跌 0.6%，而 HYPE 下跌 4.0%，两端涨跌幅相差 7.3 个百分点。榜单六只代币中四跌两涨，"
+    },
+    {
+      "id": 394476472694127,
+      "kind": "news",
+      "at": 1796198932708,
+      "text": "币安通过23444笔小额比特币转账向北朝鲜黑客送达法庭命令\n\nCoinDesk 追踪了 23,444 个带有法律通知的地址，发现 94% 已经空了。另外 19 人仍持有 10 月份被盗的价值约 11 亿美元的比特币。\n\n我会这样看：这条消息里 BTC 是最直接的关联标的；我会先看它有没有同步放量，再等第二个来源确认，没交叉验证前不扩大解读。\n\n这条消息会改变你原来的判断吗？\n\n$BTC #加密资讯"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-02",
   "timelineIdx": 0,
-  "timelineSentCount": 1,
+  "timelineSentCount": 2,
   "timelineDay": "2026-12-02",
-  "lastRunAt": 1796184519306,
-  "lastFetchAt": 1796184519306,
+  "lastRunAt": 1796198921787,
+  "lastFetchAt": 1796198921787,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -542,7 +542,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1796184547557,
-    "news": 1796126928238,
+    "news": 1796198932708,
     "market": 1796112531402,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
