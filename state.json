@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "market_SHELLUSDT_2026-11-14T23",
     "movers_2026-11-15_ADA_DOGE_HYPE_XMR_LINK_SOL",
     "market_UNIUSDT_2026-11-15T01",
     "trending_2026-11-15_BTC_SOL_ETH_NEAR_HYPE_PEARL",
@@ -199,19 +198,14 @@
     "market_EULUSDT_2026-12-01T07",
     "news_codr6x",
     "trending_2026-12-02_WLFI_EVAA_HYPE_BLESS_PENGU_TRUMP",
-    "news_ottzwh"
+    "news_ottzwh",
+    "trending_2026-12-02_MEME_MON_BLESS_EVAA_FIGHT"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796198932708,
-  "todayPosted": 2,
+  "lastPostAt": 1796213314479,
+  "todayPosted": 3,
   "todayKey": "Wed Dec 02 2026",
   "postHistory": [
-    {
-      "id": 392028640131619,
-      "kind": "binanceMovers",
-      "at": 1795601317318,
-      "text": "📊 币安合约 24h 涨跌榜\n\n领涨：BIGTIME +60.6% / GUA +45.6% / BTW +28.4% / OPG +24.5% / PHAROS +20.8%\n领跌：DOS -37.9% / MON -19.4% / AKE -17.8% / BLESS -13.4% / PIEVERSE -8.9%\n\n涨幅第一的BIGTIME上涨60.6%与跌幅第一的DOS下跌37.9%形成"
-    },
     {
       "id": 392205617315028,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1796198932708,
       "text": "币安通过23444笔小额比特币转账向北朝鲜黑客送达法庭命令\n\nCoinDesk 追踪了 23,444 个带有法律通知的地址，发现 94% 已经空了。另外 19 人仍持有 10 月份被盗的价值约 11 亿美元的比特币。\n\n我会这样看：这条消息里 BTC 是最直接的关联标的；我会先看它有没有同步放量，再等第二个来源确认，没交叉验证前不扩大解读。\n\n这条消息会改变你原来的判断吗？\n\n$BTC #加密资讯"
+    },
+    {
+      "id": 394535380417783,
+      "kind": "trending",
+      "at": 1796213314479,
+      "text": "🔥 MEME +174.6% / MON +3.1%，两端差 171.5 个点\n\n1. MEME (+174.6%)\n2. MON (+3.1%)\n3. BLESS (+5.1%)\n4. EVAA (+48.1%)\n5. FIGHT (+97.3%)\n\nMEME 24小时涨幅达174.6%，而 MON 仅上涨3.1%，两者价差171.5个百分点。榜单前5名均实现正收益，无币种下跌。MEME、FI"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-02",
   "timelineIdx": 0,
-  "timelineSentCount": 2,
+  "timelineSentCount": 3,
   "timelineDay": "2026-12-02",
-  "lastRunAt": 1796198921787,
-  "lastFetchAt": 1796198921787,
+  "lastRunAt": 1796213304570,
+  "lastFetchAt": 1796213304570,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -541,7 +541,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1796184547557,
+    "trending": 1796213314479,
     "news": 1796198932708,
     "market": 1796112531402,
     "trend": 1794964121240,
