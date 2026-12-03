@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "movers_2026-11-15_ADA_DOGE_HYPE_XMR_LINK_SOL",
     "market_UNIUSDT_2026-11-15T01",
     "trending_2026-11-15_BTC_SOL_ETH_NEAR_HYPE_PEARL",
     "news_19zfv2m",
@@ -199,19 +198,14 @@
     "news_codr6x",
     "trending_2026-12-02_WLFI_EVAA_HYPE_BLESS_PENGU_TRUMP",
     "news_ottzwh",
-    "trending_2026-12-02_MEME_MON_BLESS_EVAA_FIGHT"
+    "trending_2026-12-02_MEME_MON_BLESS_EVAA_FIGHT",
+    "news_18jeo2x"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796213314479,
-  "todayPosted": 3,
-  "todayKey": "Wed Dec 02 2026",
+  "lastPostAt": 1796256527219,
+  "todayPosted": 1,
+  "todayKey": "Thu Dec 03 2026",
   "postHistory": [
-    {
-      "id": 392205617315028,
-      "kind": "trending",
-      "at": 1795644524655,
-      "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. TRX (-1.6%)\n2. PENGU (+2.6%)\n3. VVV (+19.7%)\n4. PEARL (+6.6%)\n5. BTC (+0.7%)\n6. ATOM (-0.9%)\n\nVenice Token (VVV) 大涨19.7%与TRON(TRX) 微跌1.6%形成明显反差，显示资金并未集中在单一标的。榜单中中小市值币种如Pudgy Pe"
-    },
     {
       "id": 392294043485308,
       "kind": "news",
@@ -505,35 +499,37 @@
       "kind": "trending",
       "at": 1796213314479,
       "text": "🔥 MEME +174.6% / MON +3.1%，两端差 171.5 个点\n\n1. MEME (+174.6%)\n2. MON (+3.1%)\n3. BLESS (+5.1%)\n4. EVAA (+48.1%)\n5. FIGHT (+97.3%)\n\nMEME 24小时涨幅达174.6%，而 MON 仅上涨3.1%，两者价差171.5个百分点。榜单前5名均实现正收益，无币种下跌。MEME、FI"
+    },
+    {
+      "id": 394712379880639,
+      "kind": "news",
+      "at": 1796256527219,
+      "text": "纳斯达克上市公司GameSquare刚披露，他们卖掉了97%的以太坊持仓，套现约1930万美元。这笔钱是他们在2026年10月1日至11月16日期间，以平均约2050美元的价格卖出约9413枚ETH换来的。拿这笔钱还了1050万美元的以太坊抵押本票后，剩余本金只剩下约27万美元。CEO Justin Kenna直接说链上收益环境变了，近期回报没达到最初预期，接下来公司打算转去做波动更低的现金和稳定"
     }
   ],
   "timeline": [
-    1796169600000,
-    1796184000000,
-    1796198400000,
-    1796212800000
+    1796256000000,
+    1796270400000,
+    1796284800000,
+    1796299200000
   ],
-  "timelineKey": "2026-12-02",
+  "timelineKey": "2026-12-03",
   "timelineIdx": 0,
-  "timelineSentCount": 3,
-  "timelineDay": "2026-12-02",
-  "lastRunAt": 1796213304570,
-  "lastFetchAt": 1796213304570,
+  "timelineSentCount": 1,
+  "timelineDay": "2026-12-03",
+  "lastRunAt": 1796256514218,
+  "lastFetchAt": 1796256514218,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
-    "ZECUSDT",
     "SOLUSDT",
-    "BNBUSDT",
+    "ZECUSDT",
     "NEARUSDT",
     "XRPUSDT",
-    "TRUMPUSDT",
-    "NVDABUSDT",
-    "HYPEUSDT",
-    "PEPEUSDT",
-    "WLFIUSDT"
+    "BNBUSDT",
+    "MEMEUSDT"
   ],
-  "symbolsUpdatedAt": "2026-12-02",
+  "symbolsUpdatedAt": "2026-12-03",
   "symbolsMeta": {
     "topN": 16,
     "minUsd": 30000000,
@@ -542,7 +538,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1796213314479,
-    "news": 1796198932708,
+    "news": 1796256527219,
     "market": 1796112531402,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
