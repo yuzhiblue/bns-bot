@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trending_2026-11-15_BTC_SOL_ETH_NEAR_HYPE_PEARL",
     "news_19zfv2m",
     "movers_2026-11-15_ADA_DOGE_SOL_XMR_LINK_ETH",
     "news_1kj6pm3",
@@ -199,19 +198,14 @@
     "news_ottzwh",
     "trending_2026-12-02_MEME_MON_BLESS_EVAA_FIGHT",
     "news_18jeo2x",
-    "trending_2026-12-03_PENGU_MEME_APE_RIVER_FIGHT"
+    "trending_2026-12-03_PENGU_MEME_APE_RIVER_FIGHT",
+    "news_1n77ttc"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796270917968,
-  "todayPosted": 2,
+  "lastPostAt": 1796285316362,
+  "todayPosted": 3,
   "todayKey": "Thu Dec 03 2026",
   "postHistory": [
-    {
-      "id": 392382553804522,
-      "kind": "trending",
-      "at": 1795687722044,
-      "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. VVV (+9.8%)\n2. BTC (+3.2%)\n3. PENGU (+5.8%)\n4. PEARL (+1.3%)\n5. SOL (+5.1%)\n6. HYPE (+6.1%)\n\nVenice Token 24小时上涨9.8%领跑，Hyperliquid以6.1%紧随其后。榜单中主流币占比过半，Solana和比特币均录得正收益。整体热度分散在多"
-    },
     {
       "id": 392471082506564,
       "kind": "breakout",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1796270917968,
       "text": "🔥 MEME +113.4% / APE -20.5%，两端差 133.9 个点\n\n1. PENGU (+1.6%)\n2. MEME (+113.4%)\n3. APE (-20.5%)\n4. RIVER (+51.5%)\n5. FIGHT (+1.1%)\n\n榜单中MEME上涨113.4%与APE下跌20.5%形成强烈反差，两端相差133.9个百分点。五个席位中四枚代币录得正收益，仅APE处于负增"
+    },
+    {
+      "id": 394830300168099,
+      "kind": "news",
+      "at": 1796285316362,
+      "text": "Solana 协议开发者将在 2027年3月31日前 把后量子资产安全技术引入主网。Solana 表示，开发者今年一直在全天候推进向新的面向未来的签名方案过渡，并依据 NSA 及科技行业的指引加快了时间表。包括 Anza 和 Firedancer 在内的核心协议团队自 10 月以来一直运行带后量子签名的测试集群，以确保 2027 年一季度末前完成由后量子密码学提供的保护。\n\n这类消息你会马上调整关"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-03",
   "timelineIdx": 0,
-  "timelineSentCount": 2,
+  "timelineSentCount": 3,
   "timelineDay": "2026-12-03",
-  "lastRunAt": 1796270905419,
-  "lastFetchAt": 1796270905419,
+  "lastRunAt": 1796285303987,
+  "lastFetchAt": 1796285303987,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -538,7 +538,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1796270917968,
-    "news": 1796256527219,
+    "news": 1796285316362,
     "market": 1796112531402,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
