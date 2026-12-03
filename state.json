@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "market_UNIUSDT_2026-11-15T01",
     "trending_2026-11-15_BTC_SOL_ETH_NEAR_HYPE_PEARL",
     "news_19zfv2m",
     "movers_2026-11-15_ADA_DOGE_SOL_XMR_LINK_ETH",
@@ -199,19 +198,14 @@
     "trending_2026-12-02_WLFI_EVAA_HYPE_BLESS_PENGU_TRUMP",
     "news_ottzwh",
     "trending_2026-12-02_MEME_MON_BLESS_EVAA_FIGHT",
-    "news_18jeo2x"
+    "news_18jeo2x",
+    "trending_2026-12-03_PENGU_MEME_APE_RIVER_FIGHT"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796256527219,
-  "todayPosted": 1,
+  "lastPostAt": 1796270917968,
+  "todayPosted": 2,
   "todayKey": "Thu Dec 03 2026",
   "postHistory": [
-    {
-      "id": 392294043485308,
-      "kind": "news",
-      "at": 1795666113073,
-      "text": "Lookonchain 监测到一个大户在 14 小时前干了票大的，通过 Aster 开了 20 倍杠杆做多。具体是买入了 100 枚 BTC（约 607 万美元）和 1.1 万枚 ETH（约 1866 万美元）。目前这个仓位浮盈 82.8 万美元，行情走得还挺顺。\n\n$BTC $ETH #加密资讯"
-    },
     {
       "id": 392382553804522,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1796256527219,
       "text": "纳斯达克上市公司GameSquare刚披露，他们卖掉了97%的以太坊持仓，套现约1930万美元。这笔钱是他们在2026年10月1日至11月16日期间，以平均约2050美元的价格卖出约9413枚ETH换来的。拿这笔钱还了1050万美元的以太坊抵押本票后，剩余本金只剩下约27万美元。CEO Justin Kenna直接说链上收益环境变了，近期回报没达到最初预期，接下来公司打算转去做波动更低的现金和稳定"
+    },
+    {
+      "id": 394771324353958,
+      "kind": "trending",
+      "at": 1796270917968,
+      "text": "🔥 MEME +113.4% / APE -20.5%，两端差 133.9 个点\n\n1. PENGU (+1.6%)\n2. MEME (+113.4%)\n3. APE (-20.5%)\n4. RIVER (+51.5%)\n5. FIGHT (+1.1%)\n\n榜单中MEME上涨113.4%与APE下跌20.5%形成强烈反差，两端相差133.9个百分点。五个席位中四枚代币录得正收益，仅APE处于负增"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-03",
   "timelineIdx": 0,
-  "timelineSentCount": 1,
+  "timelineSentCount": 2,
   "timelineDay": "2026-12-03",
-  "lastRunAt": 1796256514218,
-  "lastFetchAt": 1796256514218,
+  "lastRunAt": 1796270905419,
+  "lastFetchAt": 1796270905419,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -537,7 +537,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1796213314479,
+    "trending": 1796270917968,
     "news": 1796256527219,
     "market": 1796112531402,
     "trend": 1794964121240,
