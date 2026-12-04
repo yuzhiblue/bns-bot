@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_1kj6pm3",
     "news_jgxeb5",
     "trending_2026-11-15_BTC_KAVA_HYPE_XRP_ETH_PEARL",
     "news_1mfoysy",
@@ -199,19 +198,14 @@
     "trending_2026-12-03_PENGU_MEME_APE_RIVER_FIGHT",
     "news_1n77ttc",
     "trending_2026-12-03_BTC_QTC_ALGO_QRL_STRK_EVAA",
-    "foresight_119195"
+    "foresight_119195",
+    "trending_2026-12-04_QRL_BTC_ZEC_QTC_EVAA_STRK"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796342933994,
-  "todayPosted": 1,
+  "lastPostAt": 1796357321691,
+  "todayPosted": 2,
   "todayKey": "Fri Dec 04 2026",
   "postHistory": [
-    {
-      "id": 392648029221858,
-      "kind": "binanceMovers",
-      "at": 1795752535368,
-      "text": "📊 币安合约 24h 涨跌榜\n\n领涨：BULLA +81.4% / INIT +61.5% / BIGTIME +17.2% / AIOT +16.2% / SSV +11.2%\n领跌：MMT -37.7% / LISTA -24.6% / EVAA -20.4% / ELSA -15.4% / XMR -10.4%\n\nBULLA以+81.4%领涨，MMT以-37.7%领跌，前者涨幅约为后者跌幅"
-    },
     {
       "id": 392736460995309,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1796342933994,
       "text": "Mantle 公布了后量子安全路线图，计划分四个阶段加固控制合约升级的多签机制。前两个阶段重点在于密钥管理与轮换，以及为升级设置延迟和紧急响应机制。后续动作包括引入需同时具备传统签名与后量子签名的混合签名者，并在钱包、硬件和经审计的验证器就绪后，改为仅使用后量子签名。官方表示，当前使用的密码学可抵御所有已知的实际攻击，优先加固自身可控的部分，其余部分将与以太坊同步推进。\n\n你觉得市场把这事儿反应到"
+    },
+    {
+      "id": 395125234027749,
+      "kind": "trending",
+      "at": 1796357321691,
+      "text": "🔥 QRL +39.2% / EVAA -85.5%，两端差 124.6 个点\n\n1. QRL (+39.2%)\n2. BTC (-12.4%)\n3. ZEC (+17.3%)\n4. QTC (+25.3%)\n5. EVAA (-85.5%)\n6. STRK (+33.0%)\n\nQuantum Resistant Ledger 24小时上涨39.2%，与跌幅榜首的 EVAA Protocol 下"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-04",
   "timelineIdx": 0,
-  "timelineSentCount": 1,
+  "timelineSentCount": 2,
   "timelineDay": "2026-12-04",
-  "lastRunAt": 1796342919607,
-  "lastFetchAt": 1796342919607,
+  "lastRunAt": 1796357309728,
+  "lastFetchAt": 1796357309728,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -549,7 +549,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1796299725806,
+    "trending": 1796357321691,
     "news": 1796342933994,
     "market": 1796112531402,
     "trend": 1794964121240,
