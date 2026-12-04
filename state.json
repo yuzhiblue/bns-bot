@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trending_2026-11-15_BTC_KAVA_HYPE_XRP_ETH_PEARL",
     "news_1mfoysy",
     "movers_2026-11-15_DOGE_ADA_XMR_SOL_ETH",
     "news_d1u32r",
@@ -199,19 +198,14 @@
     "trending_2026-12-03_BTC_QTC_ALGO_QRL_STRK_EVAA",
     "foresight_119195",
     "trending_2026-12-04_QRL_BTC_ZEC_QTC_EVAA_STRK",
-    "foresight_119260"
+    "foresight_119260",
+    "trending_2026-12-04_BTC_EVAA_STRK_NEAR_QTC_ETH"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796371716501,
-  "todayPosted": 3,
+  "lastPostAt": 1796386122272,
+  "todayPosted": 4,
   "todayKey": "Fri Dec 04 2026",
   "postHistory": [
-    {
-      "id": 392824944849753,
-      "kind": "trending",
-      "at": 1795795727666,
-      "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. PENGU (+0.5%)\n2. BTC (-0.8%)\n3. PORTAL (+118.4%)\n4. ZYLO (+1.5%)\n5. SOL (+1.5%)\n6. PEARL (-8.7%)\n\nPortal（PORTAL）在24小时内飙升118.4%，显著高于榜单中其他币种如Pearl（PEARL）的-8.7%表现。主流币如比特币和索拉纳的波动相对"
-    },
     {
       "id": 392913402512769,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1796371716501,
       "text": "深圳创投机构国雄资本董事长姚尚坤透露，公司今年初已减持超 90% 的 BTC 及 ETH。他认为 AI 与量子计算加速融合可能在未来两年冲击私钥加密体系，近期加密市场承压也受到流动性收紧及高杠杆爆仓等因素影响。要知道国雄资本此前还在 2025 年 7 月表示将全面进军 Web3 与加密资产领域，并已获批总额 2 亿元的专项预算用于未来三年发展相关业务及进行加密资产投资。\n\n如果是你在盯这个方向，接"
+    },
+    {
+      "id": 395243201171246,
+      "kind": "trending",
+      "at": 1796386122272,
+      "text": "🔥 NEAR +3.0% / EVAA -59.5%，两端差 62.5 个点\n\n1. BTC (-3.1%)\n2. EVAA (-59.5%)\n3. STRK (+2.0%)\n4. NEAR (+3.0%)\n5. QTC (-31.2%)\n6. ETH (+2.7%)\n\nNEAR Protocol 上涨 3.0% 与 EVAA Protocol 下跌 59.5%，两者涨跌极差达 62.5 个百分"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-04",
   "timelineIdx": 0,
-  "timelineSentCount": 3,
+  "timelineSentCount": 4,
   "timelineDay": "2026-12-04",
-  "lastRunAt": 1796371704756,
-  "lastFetchAt": 1796371704756,
+  "lastRunAt": 1796386106765,
+  "lastFetchAt": 1796386106765,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -549,7 +549,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1796357321691,
+    "trending": 1796386122272,
     "news": 1796371716501,
     "market": 1796112531402,
     "trend": 1794964121240,
