@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_jgxeb5",
     "trending_2026-11-15_BTC_KAVA_HYPE_XRP_ETH_PEARL",
     "news_1mfoysy",
     "movers_2026-11-15_DOGE_ADA_XMR_SOL_ETH",
@@ -199,19 +198,14 @@
     "news_1n77ttc",
     "trending_2026-12-03_BTC_QTC_ALGO_QRL_STRK_EVAA",
     "foresight_119195",
-    "trending_2026-12-04_QRL_BTC_ZEC_QTC_EVAA_STRK"
+    "trending_2026-12-04_QRL_BTC_ZEC_QTC_EVAA_STRK",
+    "foresight_119260"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796357321691,
-  "todayPosted": 2,
+  "lastPostAt": 1796371716501,
+  "todayPosted": 3,
   "todayKey": "Fri Dec 04 2026",
   "postHistory": [
-    {
-      "id": 392736460995309,
-      "kind": "news",
-      "at": 1795774125168,
-      "text": "比特币站上61000美元，同时美国股指期货在感恩节休市后继续延续周三的反弹势头。其中人工智能基础设施股在盘前领涨，撑起了这轮反弹的主要涨幅。\n\n$BTC #加密资讯"
-    },
     {
       "id": 392824944849753,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1796357321691,
       "text": "🔥 QRL +39.2% / EVAA -85.5%，两端差 124.6 个点\n\n1. QRL (+39.2%)\n2. BTC (-12.4%)\n3. ZEC (+17.3%)\n4. QTC (+25.3%)\n5. EVAA (-85.5%)\n6. STRK (+33.0%)\n\nQuantum Resistant Ledger 24小时上涨39.2%，与跌幅榜首的 EVAA Protocol 下"
+    },
+    {
+      "id": 395184194976145,
+      "kind": "news",
+      "at": 1796371716501,
+      "text": "深圳创投机构国雄资本董事长姚尚坤透露，公司今年初已减持超 90% 的 BTC 及 ETH。他认为 AI 与量子计算加速融合可能在未来两年冲击私钥加密体系，近期加密市场承压也受到流动性收紧及高杠杆爆仓等因素影响。要知道国雄资本此前还在 2025 年 7 月表示将全面进军 Web3 与加密资产领域，并已获批总额 2 亿元的专项预算用于未来三年发展相关业务及进行加密资产投资。\n\n如果是你在盯这个方向，接"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-04",
   "timelineIdx": 0,
-  "timelineSentCount": 2,
+  "timelineSentCount": 3,
   "timelineDay": "2026-12-04",
-  "lastRunAt": 1796357309728,
-  "lastFetchAt": 1796357309728,
+  "lastRunAt": 1796371704756,
+  "lastFetchAt": 1796371704756,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -550,7 +550,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1796357321691,
-    "news": 1796342933994,
+    "news": 1796371716501,
     "market": 1796112531402,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
