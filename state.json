@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "movers_2026-11-15_ADA_DOGE_SOL_XMR_LINK_ETH",
     "news_1kj6pm3",
     "news_jgxeb5",
     "trending_2026-11-15_BTC_KAVA_HYPE_XRP_ETH_PEARL",
@@ -199,19 +198,14 @@
     "news_18jeo2x",
     "trending_2026-12-03_PENGU_MEME_APE_RIVER_FIGHT",
     "news_1n77ttc",
-    "trending_2026-12-03_BTC_QTC_ALGO_QRL_STRK_EVAA"
+    "trending_2026-12-03_BTC_QTC_ALGO_QRL_STRK_EVAA",
+    "foresight_119195"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796299725806,
-  "todayPosted": 4,
-  "todayKey": "Thu Dec 03 2026",
+  "lastPostAt": 1796342933994,
+  "todayPosted": 1,
+  "todayKey": "Fri Dec 04 2026",
   "postHistory": [
-    {
-      "id": 392559500061448,
-      "kind": "trending",
-      "at": 1795730921805,
-      "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. PENGU (+1.8%)\n2. XTZ (+2.5%)\n3. ZYLO (+9.2%)\n4. XMR (-13.7%)\n5. SOL (+1.4%)\n6. VVV (-7.6%)\n\nPudgy Penguins (PENGU) 和 Tezos (XTZ) 分别录得 1.8% 和 2.5% 的温和上涨，而 Monero (XMR) 则大幅下跌 13."
-    },
     {
       "id": 392648029221858,
       "kind": "binanceMovers",
@@ -505,31 +499,49 @@
       "kind": "trending",
       "at": 1796299725806,
       "text": "🔥 QTC +150.8% / EVAA -64.3%，两端差 215.0 个点\n\n1. BTC (-12.5%)\n2. QTC (+150.8%)\n3. ALGO (+27.3%)\n4. QRL (+63.5%)\n5. STRK (+22.7%)\n6. EVAA (-64.3%)\n\n榜单顶端 QTC 24h 上涨 150.8% 与垫底 EVAA 下跌 64.3%，两者价差达 215.0 个百分"
+    },
+    {
+      "id": 395066302017514,
+      "kind": "news",
+      "at": 1796342933994,
+      "text": "Mantle 公布了后量子安全路线图，计划分四个阶段加固控制合约升级的多签机制。前两个阶段重点在于密钥管理与轮换，以及为升级设置延迟和紧急响应机制。后续动作包括引入需同时具备传统签名与后量子签名的混合签名者，并在钱包、硬件和经审计的验证器就绪后，改为仅使用后量子签名。官方表示，当前使用的密码学可抵御所有已知的实际攻击，优先加固自身可控的部分，其余部分将与以太坊同步推进。\n\n你觉得市场把这事儿反应到"
     }
   ],
   "timeline": [
-    1796256000000,
-    1796270400000,
-    1796284800000,
-    1796299200000
+    1796342400000,
+    1796356800000,
+    1796371200000,
+    1796385600000
   ],
-  "timelineKey": "2026-12-03",
+  "timelineKey": "2026-12-04",
   "timelineIdx": 0,
-  "timelineSentCount": 4,
-  "timelineDay": "2026-12-03",
-  "lastRunAt": 1796299714362,
-  "lastFetchAt": 1796299714362,
+  "timelineSentCount": 1,
+  "timelineDay": "2026-12-04",
+  "lastRunAt": 1796342919607,
+  "lastFetchAt": 1796342919607,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
     "SOLUSDT",
     "ZECUSDT",
-    "NEARUSDT",
     "XRPUSDT",
+    "NEARUSDT",
     "BNBUSDT",
-    "MEMEUSDT"
+    "RWUSDUSDT",
+    "HYPEUSDT",
+    "PEPEUSDT",
+    "DOGEUSDT",
+    "STRKUSDT",
+    "UUSDT",
+    "UNIUSDT",
+    "SUIUSDT",
+    "NVDABUSDT",
+    "ENAUSDT",
+    "ADAUSDT",
+    "LINKUSDT",
+    "TRXUSDT"
   ],
-  "symbolsUpdatedAt": "2026-12-03",
+  "symbolsUpdatedAt": "2026-12-04",
   "symbolsMeta": {
     "topN": 16,
     "minUsd": 30000000,
@@ -538,7 +550,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1796299725806,
-    "news": 1796285316362,
+    "news": 1796342933994,
     "market": 1796112531402,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
