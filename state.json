@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "movers_2026-11-15_DOGE_ADA_XMR_SOL_ETH",
     "news_d1u32r",
     "news_1cu1wl6",
     "trending_2026-11-15_IMD_GATO_BTC_KAVA_SOL_XRP",
@@ -199,19 +198,14 @@
     "trending_2026-12-04_QRL_BTC_ZEC_QTC_EVAA_STRK",
     "foresight_119260",
     "trending_2026-12-04_BTC_EVAA_STRK_NEAR_QTC_ETH",
-    "news_lvcgsw"
+    "news_lvcgsw",
+    "trending_2026-12-05_BTC_SOL_ZEC_ALGO_QTC_TAO"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796429348567,
-  "todayPosted": 1,
+  "lastPostAt": 1796443712983,
+  "todayPosted": 2,
   "todayKey": "Sat Dec 05 2026",
   "postHistory": [
-    {
-      "id": 393001963556276,
-      "kind": "trending",
-      "at": 1795838945108,
-      "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. PORTAL (+29.0%)\n2. TAO (+0.5%)\n3. HYPE (-2.4%)\n4. BTC (-2.1%)\n5. NEAR (-1.3%)\n6. VVV (-4.3%)\n\n榜单结构由中小市值币主导，Portal单日大涨29.0%占据热度顶端，而Venice Token下跌4.3%垫底。主流币中比特币微跌2.1%，多数中小项目处于阴跌状"
-    },
     {
       "id": 393090311683283,
       "kind": "breakout",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1796429348568,
       "text": "过去 4 小时，15.6 亿美元的比特币多头仓位被清算。Bitcoin News 在 X 平台发文证实了这一数据。短时间内如此体量的多头止损，行情波动确实剧烈。\n\n这事跟你原来的预期差别大吗？\n\n我怎么看：这条消息里 BTC 是最直接的关联标的；我会先看它有没有同步放量，再等第二个来源确认，没交叉验证前不扩大解读。\n\n$BTC #加密资讯"
+    },
+    {
+      "id": 395479092688712,
+      "kind": "trending",
+      "at": 1796443712983,
+      "text": "🔥 QTC +21.4% / SOL -17.4%，两端差 38.8 个点\n\n1. BTC (-15.3%)\n2. SOL (-17.4%)\n3. ZEC (-6.8%)\n4. ALGO (+6.1%)\n5. QTC (+21.4%)\n6. TAO (-17.2%)\n\n榜单中涨幅居首的 QTC 上涨 21.4%，跌幅居首的 SOL 下跌 17.4%，两者价差达 38.8 个百分点。六只上榜币种里"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-05",
   "timelineIdx": 0,
-  "timelineSentCount": 1,
+  "timelineSentCount": 2,
   "timelineDay": "2026-12-05",
-  "lastRunAt": 1796429337847,
-  "lastFetchAt": 1796429337847,
+  "lastRunAt": 1796443702753,
+  "lastFetchAt": 1796443702753,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -549,7 +549,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1796386122272,
+    "trending": 1796443712983,
     "news": 1796429348568,
     "market": 1796112531402,
     "trend": 1794964121240,
