@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_1mfoysy",
     "movers_2026-11-15_DOGE_ADA_XMR_SOL_ETH",
     "news_d1u32r",
     "news_1cu1wl6",
@@ -199,19 +198,14 @@
     "foresight_119195",
     "trending_2026-12-04_QRL_BTC_ZEC_QTC_EVAA_STRK",
     "foresight_119260",
-    "trending_2026-12-04_BTC_EVAA_STRK_NEAR_QTC_ETH"
+    "trending_2026-12-04_BTC_EVAA_STRK_NEAR_QTC_ETH",
+    "news_lvcgsw"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796386122272,
-  "todayPosted": 4,
-  "todayKey": "Fri Dec 04 2026",
+  "lastPostAt": 1796429348567,
+  "todayPosted": 1,
+  "todayKey": "Sat Dec 05 2026",
   "postHistory": [
-    {
-      "id": 392913402512769,
-      "kind": "news",
-      "at": 1795817323746,
-      "text": "CryptoQuant 的数据显示，尽管市场低迷，比特币鲸鱼正在打破第四季度历史销售模式。这和以往的季节性规律不太一样，大家盯着盘面看就行。\n\n$BTC #加密资讯"
-    },
     {
       "id": 393001963556276,
       "kind": "trending",
@@ -505,43 +499,49 @@
       "kind": "trending",
       "at": 1796386122272,
       "text": "🔥 NEAR +3.0% / EVAA -59.5%，两端差 62.5 个点\n\n1. BTC (-3.1%)\n2. EVAA (-59.5%)\n3. STRK (+2.0%)\n4. NEAR (+3.0%)\n5. QTC (-31.2%)\n6. ETH (+2.7%)\n\nNEAR Protocol 上涨 3.0% 与 EVAA Protocol 下跌 59.5%，两者涨跌极差达 62.5 个百分"
+    },
+    {
+      "id": 395420256029421,
+      "kind": "news",
+      "at": 1796429348568,
+      "text": "过去 4 小时，15.6 亿美元的比特币多头仓位被清算。Bitcoin News 在 X 平台发文证实了这一数据。短时间内如此体量的多头止损，行情波动确实剧烈。\n\n这事跟你原来的预期差别大吗？\n\n我怎么看：这条消息里 BTC 是最直接的关联标的；我会先看它有没有同步放量，再等第二个来源确认，没交叉验证前不扩大解读。\n\n$BTC #加密资讯"
     }
   ],
   "timeline": [
-    1796342400000,
-    1796356800000,
-    1796371200000,
-    1796385600000
+    1796428800000,
+    1796443200000,
+    1796457600000,
+    1796472000000
   ],
-  "timelineKey": "2026-12-04",
+  "timelineKey": "2026-12-05",
   "timelineIdx": 0,
-  "timelineSentCount": 4,
-  "timelineDay": "2026-12-04",
-  "lastRunAt": 1796386106765,
-  "lastFetchAt": 1796386106765,
+  "timelineSentCount": 1,
+  "timelineDay": "2026-12-05",
+  "lastRunAt": 1796429337847,
+  "lastFetchAt": 1796429337847,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
     "SOLUSDT",
     "ZECUSDT",
     "XRPUSDT",
-    "NEARUSDT",
     "BNBUSDT",
-    "RWUSDUSDT",
+    "NEARUSDT",
     "HYPEUSDT",
-    "PEPEUSDT",
     "DOGEUSDT",
-    "STRKUSDT",
-    "UUSDT",
-    "UNIUSDT",
-    "SUIUSDT",
     "NVDABUSDT",
+    "UNIUSDT",
+    "PEPEUSDT",
+    "UUSDT",
+    "SUIUSDT",
+    "RWUSDUSDT",
+    "TRXUSDT",
     "ENAUSDT",
+    "KORUBUSDT",
     "ADAUSDT",
-    "LINKUSDT",
-    "TRXUSDT"
+    "LINKUSDT"
   ],
-  "symbolsUpdatedAt": "2026-12-04",
+  "symbolsUpdatedAt": "2026-12-05",
   "symbolsMeta": {
     "topN": 16,
     "minUsd": 30000000,
@@ -550,7 +550,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1796386122272,
-    "news": 1796371716501,
+    "news": 1796429348568,
     "market": 1796112531402,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
