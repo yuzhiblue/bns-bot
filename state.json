@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_d1u32r",
     "news_1cu1wl6",
     "trending_2026-11-15_IMD_GATO_BTC_KAVA_SOL_XRP",
     "news_120bo7f",
@@ -199,19 +198,14 @@
     "foresight_119260",
     "trending_2026-12-04_BTC_EVAA_STRK_NEAR_QTC_ETH",
     "news_lvcgsw",
-    "trending_2026-12-05_BTC_SOL_ZEC_ALGO_QTC_TAO"
+    "trending_2026-12-05_BTC_SOL_ZEC_ALGO_QTC_TAO",
+    "news_13rbbtp"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796443712983,
-  "todayPosted": 2,
+  "lastPostAt": 1796458115081,
+  "todayPosted": 3,
   "todayKey": "Sat Dec 05 2026",
   "postHistory": [
-    {
-      "id": 393090311683283,
-      "kind": "breakout",
-      "at": 1795860514480,
-      "text": "🔺 日线突破监控\n\nU 今天摸到 20 日新低，现价 1\n\n价格探到区间下沿，卖压是有的，不过破位之后能不能延续，还得看接下来几天的成交能不能跟上。\n\n这种位置，光看一根线判断不了什么\n\n#行情异动 #技术分析"
-    },
     {
       "id": 393178845410275,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1796443712983,
       "text": "🔥 QTC +21.4% / SOL -17.4%，两端差 38.8 个点\n\n1. BTC (-15.3%)\n2. SOL (-17.4%)\n3. ZEC (-6.8%)\n4. ALGO (+6.1%)\n5. QTC (+21.4%)\n6. TAO (-17.2%)\n\n榜单中涨幅居首的 QTC 上涨 21.4%，跌幅居首的 SOL 下跌 17.4%，两者价差达 38.8 个百分点。六只上榜币种里"
+    },
+    {
+      "id": 395538083682697,
+      "kind": "news",
+      "at": 1796458115081,
+      "text": "0x64 的 BTC 多单浮亏约 795 万美元，他刚又净增持了约 462 万美元。Odaily 监测显示，这位顶级聪明钱在亏损扩大的情况下没有选择离场，而是继续在原地址 0x64b766b07362405a9cc19c2226490f3015929da9 加大仓位，操作挺决绝。\n\n这事跟你原来的预期差别大吗？\n\n我怎么看：这条消息里 BTC 是最直接的关联标的；我会先看它有没有同步放量，再等第二"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-05",
   "timelineIdx": 0,
-  "timelineSentCount": 2,
+  "timelineSentCount": 3,
   "timelineDay": "2026-12-05",
-  "lastRunAt": 1796443702753,
-  "lastFetchAt": 1796443702753,
+  "lastRunAt": 1796458103285,
+  "lastFetchAt": 1796458103285,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -550,7 +550,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1796443712983,
-    "news": 1796429348568,
+    "news": 1796458115081,
     "market": 1796112531402,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
