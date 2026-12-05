@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_1cu1wl6",
     "trending_2026-11-15_IMD_GATO_BTC_KAVA_SOL_XRP",
     "news_120bo7f",
     "movers_2026-11-15_DOGE_XMR",
@@ -199,19 +198,14 @@
     "trending_2026-12-04_BTC_EVAA_STRK_NEAR_QTC_ETH",
     "news_lvcgsw",
     "trending_2026-12-05_BTC_SOL_ZEC_ALGO_QTC_TAO",
-    "news_13rbbtp"
+    "news_13rbbtp",
+    "trending_2026-12-05_BTC_STRK_SOL_HYPE_ZEC_QTC"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796458115081,
-  "todayPosted": 3,
+  "lastPostAt": 1796472523699,
+  "todayPosted": 4,
   "todayKey": "Sat Dec 05 2026",
   "postHistory": [
-    {
-      "id": 393178845410275,
-      "kind": "news",
-      "at": 1795882129188,
-      "text": "Galaxy 研究主管 Alex Thorn 发文称，美国现货比特币交易所交易产品（ETP）11 月有望录得自 2024 年 1 月推出以来最大的单月资金净流出。他指出，这一净流出额可能创下 2024 年 1 月以来的单月新高。这组数据反映的是资金端的动向，并非市场涨跌的直接判断。\n\n$ETP $BTC #加密资讯"
-    },
     {
       "id": 393267245049158,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1796458115081,
       "text": "0x64 的 BTC 多单浮亏约 795 万美元，他刚又净增持了约 462 万美元。Odaily 监测显示，这位顶级聪明钱在亏损扩大的情况下没有选择离场，而是继续在原地址 0x64b766b07362405a9cc19c2226490f3015929da9 加大仓位，操作挺决绝。\n\n这事跟你原来的预期差别大吗？\n\n我怎么看：这条消息里 BTC 是最直接的关联标的；我会先看它有没有同步放量，再等第二"
+    },
+    {
+      "id": 395597101350000,
+      "kind": "trending",
+      "at": 1796472523699,
+      "text": "🔥 QTC +29.7% / SOL -16.0%，两端差 45.7 个点\n\n1. BTC (-15.6%)\n2. STRK (+18.0%)\n3. SOL (-16.0%)\n4. HYPE (-9.3%)\n5. ZEC (-13.1%)\n6. QTC (+29.7%)\n\nQTC以+29.7%领涨，而SOL以-16.0%领跌，两端相差45.7个百分点。榜单6个项目中4跌2涨，且由BTC、SOL等"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-05",
   "timelineIdx": 0,
-  "timelineSentCount": 3,
+  "timelineSentCount": 4,
   "timelineDay": "2026-12-05",
-  "lastRunAt": 1796458103285,
-  "lastFetchAt": 1796458103285,
+  "lastRunAt": 1796472511525,
+  "lastFetchAt": 1796472511525,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -549,7 +549,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1796443712983,
+    "trending": 1796472523699,
     "news": 1796458115081,
     "market": 1796112531402,
     "trend": 1794964121240,
