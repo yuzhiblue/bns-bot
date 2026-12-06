@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_120bo7f",
     "movers_2026-11-15_DOGE_XMR",
     "news_1kzls42",
     "news_zq2w2n",
@@ -199,19 +198,14 @@
     "trending_2026-12-05_BTC_SOL_ZEC_ALGO_QTC_TAO",
     "news_13rbbtp",
     "trending_2026-12-05_BTC_STRK_SOL_HYPE_ZEC_QTC",
-    "foresight_119382"
+    "foresight_119382",
+    "trending_2026-12-06_BTC_STRK_ALGO_SOL_CKB_HBAR"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796515719603,
-  "todayPosted": 1,
+  "lastPostAt": 1796530118803,
+  "todayPosted": 2,
   "todayKey": "Sun Dec 06 2026",
   "postHistory": [
-    {
-      "id": 393355727221106,
-      "kind": "breakout",
-      "at": 1795925313223,
-      "text": "🔺 日线突破监控\n\nWLFI 今天摸到 20 日新低，现价 0.017\n\nWLFI 现价 0.017，今日已跌破 20 日低点 0.0156，创出 20 日新低。该币种收盘价相对此前 20 日低点 0.0156 的下跌幅度为 9.0%，是所有监控币种中偏离原区间最远的。\n\n$WLFI #行情异动 #技术分析"
-    },
     {
       "id": 393399990751688,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1796515719603,
       "text": "41,872.3 美元这个价格，pension-usdt.eth 又进场了。这次是以 3 倍杠杆做多 218.42 枚 BTC，对应约 934 万美元。之前它刚因 50,000 枚 ETH（1.06 亿美元）被清算，直接损失 2,390 万美元。据 Lookonchain 监测，该地址目前可能还会继续加仓。\n\n这条消息会改变你原来的判断吗？\n\n我怎么看：这条消息里 BTC 是最直接的关联标的；我会"
+    },
+    {
+      "id": 395833011006590,
+      "kind": "trending",
+      "at": 1796530118803,
+      "text": "🔥 CKB +75.3% / BTC -0.1%，两端差 75.5 个点\n\n1. BTC (-0.1%)\n2. STRK (+65.5%)\n3. ALGO (+18.8%)\n4. SOL (+4.7%)\n5. CKB (+75.3%)\n6. HBAR (+13.1%)\n\n榜首Nervos Network(CKB)24h上涨75.3%，显著高于跌幅榜首Bitcoin(BTC)的-0.1%，两者区间"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-06",
   "timelineIdx": 0,
-  "timelineSentCount": 1,
+  "timelineSentCount": 2,
   "timelineDay": "2026-12-06",
-  "lastRunAt": 1796515703463,
-  "lastFetchAt": 1796515703463,
+  "lastRunAt": 1796530105430,
+  "lastFetchAt": 1796530105430,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -549,7 +549,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1796472523699,
+    "trending": 1796530118803,
     "news": 1796515719603,
     "market": 1796112531402,
     "trend": 1794964121240,
