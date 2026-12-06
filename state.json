@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "movers_2026-11-15_DOGE_XMR",
     "news_1kzls42",
     "news_zq2w2n",
     "trending_2026-11-16_MACCA_MIHAO_GATO_DACITYCOIN_IMD_PENGU",
@@ -199,19 +198,14 @@
     "news_13rbbtp",
     "trending_2026-12-05_BTC_STRK_SOL_HYPE_ZEC_QTC",
     "foresight_119382",
-    "trending_2026-12-06_BTC_STRK_ALGO_SOL_CKB_HBAR"
+    "trending_2026-12-06_BTC_STRK_ALGO_SOL_CKB_HBAR",
+    "foresight_119402"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796530118803,
-  "todayPosted": 2,
+  "lastPostAt": 1796544534623,
+  "todayPosted": 3,
   "todayKey": "Sun Dec 06 2026",
   "postHistory": [
-    {
-      "id": 393399990751688,
-      "kind": "trending",
-      "at": 1795936119705,
-      "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. WLFI (-6.2%)\n2. PENGU (-2.6%)\n3. EVAA (+7.4%)\n4. QNT (-3.7%)\n5. BTC (-0.4%)\n6. USD1 (+6.3%)\n\nWLFI 24h下跌6.2%，跌幅深于QNT的3.7%，两者相差2.5个百分点。USD1 24h上涨6.3%，涨幅超过EVAA的7.4%的误述，实际是EVAA涨幅6."
-    },
     {
       "id": 393444223680942,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1796530118803,
       "text": "🔥 CKB +75.3% / BTC -0.1%，两端差 75.5 个点\n\n1. BTC (-0.1%)\n2. STRK (+65.5%)\n3. ALGO (+18.8%)\n4. SOL (+4.7%)\n5. CKB (+75.3%)\n6. HBAR (+13.1%)\n\n榜首Nervos Network(CKB)24h上涨75.3%，显著高于跌幅榜首Bitcoin(BTC)的-0.1%，两者区间"
+    },
+    {
+      "id": 395892058238438,
+      "kind": "news",
+      "at": 1796544534623,
+      "text": "10 个新的冷钱包地址，币安计划在未来几天分批把 BTC 转过去。这是 12 月 5 日那波冷钱包安全增强措施的一部分，官方说这纯属内部转账，用户不用动。等挪完这些资产，币安会更新储备证明（PoR），方便大家去核对一下底账。\n\n这事跟你原来的预期差别大吗？\n\n先说我的看法：这条消息里 BTC 是最直接的关联标的；我会先看它有没有同步放量，再等第二个来源确认，没交叉验证前不扩大解读。\n\n$BTC #"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-06",
   "timelineIdx": 0,
-  "timelineSentCount": 2,
+  "timelineSentCount": 3,
   "timelineDay": "2026-12-06",
-  "lastRunAt": 1796530105430,
-  "lastFetchAt": 1796530105430,
+  "lastRunAt": 1796544522978,
+  "lastFetchAt": 1796544522978,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -550,7 +550,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1796530118803,
-    "news": 1796515719603,
+    "news": 1796544534623,
     "market": 1796112531402,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
