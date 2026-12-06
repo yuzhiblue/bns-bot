@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trending_2026-11-15_IMD_GATO_BTC_KAVA_SOL_XRP",
     "news_120bo7f",
     "movers_2026-11-15_DOGE_XMR",
     "news_1kzls42",
@@ -199,19 +198,14 @@
     "news_lvcgsw",
     "trending_2026-12-05_BTC_SOL_ZEC_ALGO_QTC_TAO",
     "news_13rbbtp",
-    "trending_2026-12-05_BTC_STRK_SOL_HYPE_ZEC_QTC"
+    "trending_2026-12-05_BTC_STRK_SOL_HYPE_ZEC_QTC",
+    "foresight_119382"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796472523699,
-  "todayPosted": 4,
-  "todayKey": "Sat Dec 05 2026",
+  "lastPostAt": 1796515719603,
+  "todayPosted": 1,
+  "todayKey": "Sun Dec 06 2026",
   "postHistory": [
-    {
-      "id": 393267245049158,
-      "kind": "trending",
-      "at": 1795903711089,
-      "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. WLFI (-53.9%)\n2. VAR (+1864.9%)\n3. ZYLO (-0.8%)\n4. USD1 (-0.2%)\n5. BTC (-0.6%)\n6. SOL (-1.9%)\n\nVAR 24小时大涨1864.9%与WLFI的53.9%跌幅形成极端反差，显示热度高度集中在个别中小市值项目上，而BTC、SOL等主流币种波动均在2%以内。榜单结"
-    },
     {
       "id": 393355727221106,
       "kind": "breakout",
@@ -505,20 +499,26 @@
       "kind": "trending",
       "at": 1796472523699,
       "text": "🔥 QTC +29.7% / SOL -16.0%，两端差 45.7 个点\n\n1. BTC (-15.6%)\n2. STRK (+18.0%)\n3. SOL (-16.0%)\n4. HYPE (-9.3%)\n5. ZEC (-13.1%)\n6. QTC (+29.7%)\n\nQTC以+29.7%领涨，而SOL以-16.0%领跌，两端相差45.7个百分点。榜单6个项目中4跌2涨，且由BTC、SOL等"
+    },
+    {
+      "id": 395774031790086,
+      "kind": "news",
+      "at": 1796515719603,
+      "text": "41,872.3 美元这个价格，pension-usdt.eth 又进场了。这次是以 3 倍杠杆做多 218.42 枚 BTC，对应约 934 万美元。之前它刚因 50,000 枚 ETH（1.06 亿美元）被清算，直接损失 2,390 万美元。据 Lookonchain 监测，该地址目前可能还会继续加仓。\n\n这条消息会改变你原来的判断吗？\n\n我怎么看：这条消息里 BTC 是最直接的关联标的；我会"
     }
   ],
   "timeline": [
-    1796428800000,
-    1796443200000,
-    1796457600000,
-    1796472000000
+    1796515200000,
+    1796529600000,
+    1796544000000,
+    1796558400000
   ],
-  "timelineKey": "2026-12-05",
+  "timelineKey": "2026-12-06",
   "timelineIdx": 0,
-  "timelineSentCount": 4,
-  "timelineDay": "2026-12-05",
-  "lastRunAt": 1796472511525,
-  "lastFetchAt": 1796472511525,
+  "timelineSentCount": 1,
+  "timelineDay": "2026-12-06",
+  "lastRunAt": 1796515703463,
+  "lastFetchAt": 1796515703463,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -527,21 +527,21 @@
     "XRPUSDT",
     "BNBUSDT",
     "NEARUSDT",
+    "RWUSDUSDT",
     "HYPEUSDT",
     "DOGEUSDT",
-    "NVDABUSDT",
-    "UNIUSDT",
     "PEPEUSDT",
-    "UUSDT",
-    "SUIUSDT",
-    "RWUSDUSDT",
+    "STRKUSDT",
     "TRXUSDT",
-    "ENAUSDT",
-    "KORUBUSDT",
+    "UNIUSDT",
+    "SUIUSDT",
+    "ALGOUSDT",
+    "UUSDT",
+    "LINKUSDT",
     "ADAUSDT",
-    "LINKUSDT"
+    "ENAUSDT"
   ],
-  "symbolsUpdatedAt": "2026-12-05",
+  "symbolsUpdatedAt": "2026-12-06",
   "symbolsMeta": {
     "topN": 16,
     "minUsd": 30000000,
@@ -550,7 +550,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1796472523699,
-    "news": 1796458115081,
+    "news": 1796515719603,
     "market": 1796112531402,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
