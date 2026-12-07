@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_zq2w2n",
     "trending_2026-11-16_MACCA_MIHAO_GATO_DACITYCOIN_IMD_PENGU",
     "news_1sbtfyr",
     "movers_2026-11-16_ZEC",
@@ -199,19 +198,14 @@
     "foresight_119382",
     "trending_2026-12-06_BTC_STRK_ALGO_SOL_CKB_HBAR",
     "foresight_119402",
-    "trending_2026-12-06_BTC_STRK_ALGO_PEARL_SOL_PENGU"
+    "trending_2026-12-06_BTC_STRK_ALGO_PEARL_SOL_PENGU",
+    "market_STRKUSDT_2026-12-06T23"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796558914667,
-  "todayPosted": 4,
-  "todayKey": "Sun Dec 06 2026",
+  "lastPostAt": 1796602131396,
+  "todayPosted": 1,
+  "todayKey": "Mon Dec 07 2026",
   "postHistory": [
-    {
-      "id": 393488457458126,
-      "kind": "trending",
-      "at": 1795957718034,
-      "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. ZYLO (+0.9%)\n2. WLFI (-16.0%)\n3. BTC (-0.4%)\n4. ZEC (+0.1%)\n5. PENGU (-2.2%)\n6. TAG (+30.5%)\n\n榜单中 TAG 上涨 30.5% 与 WLFI 下跌 16.0% 形成鲜明反差，两者价差达 46.5 个百分点。除 WLFI 外，其余上榜币种多为中小市值项目，仅比"
-    },
     {
       "id": 393532711727985,
       "kind": "breakout",
@@ -505,43 +499,43 @@
       "kind": "trending",
       "at": 1796558914667,
       "text": "🔥 STRK +60.2% / PEARL -0.2%，两端差 60.4 个点\n\n1. BTC (+4.4%)\n2. STRK (+60.2%)\n3. ALGO (+16.5%)\n4. PEARL (-0.2%)\n5. SOL (+7.0%)\n6. PENGU (+3.6%)\n\nSTRK的24小时涨幅达+60.2%，而PEARL微跌-0.2%，两者价差为60.4个百分点。榜单中STRK、ALGO"
+    },
+    {
+      "id": 396127974488469,
+      "kind": "market",
+      "at": 1796602131396,
+      "text": "📊 $STRK 30 分钟跌 2.1%\n盘面突然就绿了，现在 0.05721，成交量放大到 2 倍。\n\n跌 2.1% 幅度不大，可量能比平时高，有点不对劲。当然，短时间说明不了太多，继续看着就是。\n\n我会这样看：STRK 这波跌 2.1%，量比 2.0x；我先盯 0.05721 附近的量价能不能延续，没确认前不把单点波动当信号。\n\n跌得这么急，盘口明显慌了\n\n这波动静你们注意到了吗？\n\n$STR"
     }
   ],
   "timeline": [
-    1796515200000,
-    1796529600000,
-    1796544000000,
-    1796558400000
+    1796601600000,
+    1796616000000,
+    1796630400000,
+    1796644800000
   ],
-  "timelineKey": "2026-12-06",
+  "timelineKey": "2026-12-07",
   "timelineIdx": 0,
-  "timelineSentCount": 4,
-  "timelineDay": "2026-12-06",
-  "lastRunAt": 1796558901678,
-  "lastFetchAt": 1796558901678,
+  "timelineSentCount": 1,
+  "timelineDay": "2026-12-07",
+  "lastRunAt": 1796602121420,
+  "lastFetchAt": 1796602121420,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
     "SOLUSDT",
     "ZECUSDT",
     "XRPUSDT",
+    "STRKUSDT",
     "BNBUSDT",
+    "PEPEUSDT",
     "NEARUSDT",
     "RWUSDUSDT",
     "HYPEUSDT",
     "DOGEUSDT",
-    "PEPEUSDT",
-    "STRKUSDT",
-    "TRXUSDT",
-    "UNIUSDT",
-    "SUIUSDT",
-    "ALGOUSDT",
-    "UUSDT",
-    "LINKUSDT",
-    "ADAUSDT",
-    "ENAUSDT"
+    "NVDABUSDT",
+    "TRXUSDT"
   ],
-  "symbolsUpdatedAt": "2026-12-06",
+  "symbolsUpdatedAt": "2026-12-07",
   "symbolsMeta": {
     "topN": 16,
     "minUsd": 30000000,
@@ -551,7 +545,7 @@
     "movers": 1796027926043,
     "trending": 1796558914667,
     "news": 1796544534623,
-    "market": 1796112531402,
+    "market": 1796602131396,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
     "breakout": 1795968522326
