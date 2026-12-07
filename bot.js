@@ -935,14 +935,18 @@ function fill(template, data) {
 // 用"我觉得/我认为…应该…"这种口语句式——真人不会写"我会这样看：…我先…";
 // 只写该盯什么、该确认什么, 不给买卖建议、不预测价格; 随机前缀避免每帖同一句。
 const JUDGE_PREFIXES = ["我觉得", "我认为", "我看", "我的看法是", "照我看来"];
+// 数字由各帖开头的 hook 行和解读段负责, 判断段只给"该怎么看", 不再把币种/涨跌幅/价位复述一遍
+// ——同一组数字在一条帖里出现两三次是最明显的机器味。字段缺失时也不输出 NaN/空位。
 function judgmentLine(m, cfg) {
   if (cfg.post?.take === false || m.lang === "en") return "";
-  const fp = (n) => `${Number(n) >= 0 ? "+" : ""}${Number(n).toFixed(1)}%`;
   let body = "";
   switch (m.kind) {
     case "market": {
-      const sym = String(m.baseSymbol ?? m.symbol ?? "").replace(/USDT$/, "");
-      body = `这波 ${sym} ${Number(m.pct) >= 0 ? "涨" : "跌"} ${Math.abs(Number(m.pct)).toFixed(1)}%，量比 ${Number(m.volMultiple).toFixed(1)}x，后面应该盯 ${fmtPrice(m.price)} 附近的量价能不能延续；单点波动这会儿还说明不了什么。`;
+      const sym = String(m.baseSymbol ?? m.symbol ?? "").replace(/USDT$/, "") || "这个币";
+      const up = Number(m.pct) >= 0;
+      // 开头用中文起笔, 接在前缀("我觉得"等)后面才不会有中英粘连;
+      // 收尾不重复解读段已有的"短时间说明不了什么"那层意思。
+      body = `这波 ${sym} 是${up ? "量价一起动" : "带着量往下砸"}的，后面该盯的是这个价位${up ? "能不能守住" : "有没有人接"}，这比${up ? "涨幅" : "跌幅"}本身值得看。`;
       break;
     }
     case "trending": {
@@ -952,7 +956,7 @@ function judgmentLine(m, cfg) {
       const up = [...rows].sort((a, b) => b.pct - a.pct)[0];
       const down = [...rows].sort((a, b) => a.pct - b.pct)[0];
       if (up.sym === down.sym) return "";
-      body = `榜单两头 ${up.sym} ${fp(up.pct)} 和 ${down.sym} ${fp(down.pct)} 拉开 ${Math.abs(up.pct - down.pct).toFixed(1)} 个百分点，接下来应该把这两个都留在观察名单里，24h 后谁还挂在榜上谁才算数。`;
+      body = `冲得最猛和跌得最狠的这两个，接下来应该一起留在观察名单里，24h 后谁还挂在榜上谁才算数。`;
       break;
     }
     case "movers": {
@@ -961,20 +965,19 @@ function judgmentLine(m, cfg) {
       const up = [...rows].sort((a, b) => b.pct - a.pct)[0];
       const down = [...rows].sort((a, b) => a.pct - b.pct)[0];
       if (up.sym === down.sym) return "";
-      body = `领涨 ${up.sym} ${fp(up.pct)} 和领跌 ${down.sym} ${fp(down.pct)} 两端差 ${Math.abs(up.pct - down.pct).toFixed(1)} 个点，这种分化里应该先确认量能跟没跟上，不能只拿一个涨跌幅下结论。`;
+      body = `一头涨一头跌的日子，应该先确认涨的那头量跟没跟上，光比涨跌幅排不出先后。`;
       break;
     }
     case "binanceMovers": {
       const ups = [...(m.up ?? [])].sort((a, b) => b.pct - a.pct);
       const downs = [...(m.down ?? [])].sort((a, b) => a.pct - b.pct);
       if (!ups[0] || !downs[0]) return "";
-      body = `领涨 ${ups[0].sym} ${fp(ups[0].pct)}、领跌 ${downs[0].sym} ${fp(downs[0].pct)}，这两端应该对着成交看是不是同步放大，只凭一张榜单快照容易误判。`;
+      body = `这两端应该对着成交看是不是同步放大，只凭一张榜单快照容易误判。`;
       break;
     }
     case "breakout": {
-      const it = (m.items ?? [])[0];
-      if (!it) return "";
-      body = `盘面上 ${it.sym} 现价 ${fmtPrice(it.price)} 摸到 ${it.lookback ?? 20} 日${it.dir === "high" ? "高" : "低"}点 ${fmtPrice(it.level)}，这种位置应该看日线收在哪，盘中插一下不算确认。`;
+      if (!(m.items ?? []).length) return "";
+      body = `这种刚摸到前期高低点的位置，应该看日线收在哪，盘中插一下不算确认。`;
       break;
     }
     case "news": {
@@ -1174,24 +1177,19 @@ function genNewsPost(m, cfg) {
   const tagLine = [...tags, "#加密资讯"].join(" ");
   const question = newsQuestion(m, cfg);
   const judgment = judgmentLine(m, cfg);
-  if (m.rewrite) {
-    // LLM 改写里若已自带问号, 不再叠加(避免连续两个问句)
-    const end = question && !/[？?]/.test(m.rewrite) ? `\n\n${question}` : "";
-    return `${m.rewrite}${end}${judgment ? `\n\n${judgment}` : ""}\n\n${tagLine}`;
-  }
+  // 段落顺序两类帖子统一: 正文 → 判断段 → 提问收尾 → 标签(提问放最后才拉得到评论)。
   const isOff = cfg.post?.take === false;
   const lines = [];
-  if (m.title) lines.push(m.title);
-  if (m.summary) {
-    lines.push("");
-    lines.push(m.summary);
+  if (m.rewrite) {
+    lines.push(m.rewrite);
+  } else {
+    if (m.title) lines.push(m.title);
+    if (m.summary) lines.push("", m.summary);
   }
   if (judgment) lines.push("", judgment);
-  if (isOff) {
-    lines.push("", "消息面仅供参考，操作看自己的判断。");
-  } else if (question) {
-    lines.push("", question);
-  }
+  // 仅供参考只在没走 LLM 改写的兜底帖上出现; 改写帖本身已要求"不给买卖建议"。
+  if (!m.rewrite && isOff) lines.push("", "消息面仅供参考，操作看自己的判断。");
+  else if (question && !/[？?]/.test(m.rewrite ?? "")) lines.push("", question);
   lines.push("", tagLine);
   return lines.join("\n");
 }
