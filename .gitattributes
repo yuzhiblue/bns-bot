@@ -1,0 +1,12 @@
+# 统一行尾为 LF。本机 core.autocrlf=true, 不设这条每次改文件都会报
+# "LF will be replaced by CRLF"; 而 state.json 由 Actions 每轮提交, 行尾一抖
+# 整文件重写式的 diff 会把真实改动盖掉。
+* text=auto eol=lf
+
+# 二进制素材不参与换行转换
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
