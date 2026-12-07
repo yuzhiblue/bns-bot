@@ -13,6 +13,9 @@ config.local.json
 node_modules/
 package-lock.json
 
+# IDE 生成的仓库 wiki(.qoder/repowiki), 属本地缓存, 不入库
+.qoder/
+
 # 杂项
 .DS_Store
 Thumbs.db
