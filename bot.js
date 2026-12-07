@@ -932,8 +932,9 @@ function fill(template, data) {
 }
 
 // 判断段: 官方建议"你的分析/你会怎么看", 但不能伪造交易或持仓。
-// 这里只写基于素材的观察点, 不给买卖建议; 随机前缀避免每帖同一句。
-const JUDGE_PREFIXES = ["我的判断：", "我怎么看：", "我会这样看：", "先说我的看法："];
+// 用"我觉得/我认为…应该…"这种口语句式——真人不会写"我会这样看：…我先…";
+// 只写该盯什么、该确认什么, 不给买卖建议、不预测价格; 随机前缀避免每帖同一句。
+const JUDGE_PREFIXES = ["我觉得", "我认为", "我看", "我的看法是", "照我看来"];
 function judgmentLine(m, cfg) {
   if (cfg.post?.take === false || m.lang === "en") return "";
   const fp = (n) => `${Number(n) >= 0 ? "+" : ""}${Number(n).toFixed(1)}%`;
@@ -941,7 +942,7 @@ function judgmentLine(m, cfg) {
   switch (m.kind) {
     case "market": {
       const sym = String(m.baseSymbol ?? m.symbol ?? "").replace(/USDT$/, "");
-      body = `${sym} 这波${Number(m.pct) >= 0 ? "涨" : "跌"} ${Math.abs(Number(m.pct)).toFixed(1)}%，量比 ${Number(m.volMultiple).toFixed(1)}x；我先盯 ${fmtPrice(m.price)} 附近的量价能不能延续，没确认前不把单点波动当信号。`;
+      body = `这波 ${sym} ${Number(m.pct) >= 0 ? "涨" : "跌"} ${Math.abs(Number(m.pct)).toFixed(1)}%，量比 ${Number(m.volMultiple).toFixed(1)}x，后面应该盯 ${fmtPrice(m.price)} 附近的量价能不能延续；单点波动这会儿还说明不了什么。`;
       break;
     }
     case "trending": {
@@ -951,7 +952,7 @@ function judgmentLine(m, cfg) {
       const up = [...rows].sort((a, b) => b.pct - a.pct)[0];
       const down = [...rows].sort((a, b) => a.pct - b.pct)[0];
       if (up.sym === down.sym) return "";
-      body = `${up.sym} ${fp(up.pct)} 和 ${down.sym} ${fp(down.pct)} 拉开 ${Math.abs(up.pct - down.pct).toFixed(1)} 个百分点；我先把两端放进观察名单，看 24h 后谁还留在榜上。`;
+      body = `榜单两头 ${up.sym} ${fp(up.pct)} 和 ${down.sym} ${fp(down.pct)} 拉开 ${Math.abs(up.pct - down.pct).toFixed(1)} 个百分点，接下来应该把这两个都留在观察名单里，24h 后谁还挂在榜上谁才算数。`;
       break;
     }
     case "movers": {
@@ -960,28 +961,28 @@ function judgmentLine(m, cfg) {
       const up = [...rows].sort((a, b) => b.pct - a.pct)[0];
       const down = [...rows].sort((a, b) => a.pct - b.pct)[0];
       if (up.sym === down.sym) return "";
-      body = `领涨 ${up.sym} ${fp(up.pct)} 和领跌 ${down.sym} ${fp(down.pct)} 两端差 ${Math.abs(up.pct - down.pct).toFixed(1)} 个点；这种分化里我先看量能跟不跟，不拿单个涨跌幅直接下结论。`;
+      body = `领涨 ${up.sym} ${fp(up.pct)} 和领跌 ${down.sym} ${fp(down.pct)} 两端差 ${Math.abs(up.pct - down.pct).toFixed(1)} 个点，这种分化里应该先确认量能跟没跟上，不能只拿一个涨跌幅下结论。`;
       break;
     }
     case "binanceMovers": {
       const ups = [...(m.up ?? [])].sort((a, b) => b.pct - a.pct);
       const downs = [...(m.down ?? [])].sort((a, b) => a.pct - b.pct);
       if (!ups[0] || !downs[0]) return "";
-      body = `领涨 ${ups[0].sym} ${fp(ups[0].pct)}、领跌 ${downs[0].sym} ${fp(downs[0].pct)}；我先看这两端的成交是否同步放大，只看榜单快照容易误判。`;
+      body = `领涨 ${ups[0].sym} ${fp(ups[0].pct)}、领跌 ${downs[0].sym} ${fp(downs[0].pct)}，这两端应该对着成交看是不是同步放大，只凭一张榜单快照容易误判。`;
       break;
     }
     case "breakout": {
       const it = (m.items ?? [])[0];
       if (!it) return "";
-      body = `${it.sym} 现价 ${fmtPrice(it.price)} 摸到 ${it.lookback ?? 20} 日${it.dir === "high" ? "高" : "低"}点 ${fmtPrice(it.level)}；我先看日线收在哪，不把盘中一插当成确认。`;
+      body = `盘面上 ${it.sym} 现价 ${fmtPrice(it.price)} 摸到 ${it.lookback ?? 20} 日${it.dir === "high" ? "高" : "低"}点 ${fmtPrice(it.level)}，这种位置应该看日线收在哪，盘中插一下不算确认。`;
       break;
     }
     case "news": {
       const tags = cfg.news?.autoCashtag === false ? [] : extractCashtags(`${m.title ?? ""} ${m.summary ?? ""}`, cfg);
       const sym = tags[0]?.replace(/^\$/, "");
       body = sym
-        ? `这条消息里 ${sym} 是最直接的关联标的；我会先看它有没有同步放量，再等第二个来源确认，没交叉验证前不扩大解读。`
-        : `这条消息我先放在观察位，等后续数据或第二个来源确认再判断，不把单一快讯直接当结论。`;
+        ? `这条消息里 ${sym} 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。`
+        : `这条消息应该先放进观察位，等后续数据或第二个来源确认再判断，单一快讯当不了结论。`;
       break;
     }
     default: return "";
