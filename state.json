@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_1sbtfyr",
     "movers_2026-11-16_ZEC",
     "market_ASTERUSDT_2026-11-15T20",
     "news_55lslb",
@@ -199,19 +198,14 @@
     "foresight_119402",
     "trending_2026-12-06_BTC_STRK_ALGO_PEARL_SOL_PENGU",
     "market_STRKUSDT_2026-12-06T23",
-    "news_18is0ul"
+    "news_18is0ul",
+    "trending_2026-12-07_STRK_BTC_AZTEC_PENGU_QRL_XRP"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796616516895,
-  "todayPosted": 2,
+  "lastPostAt": 1796630920668,
+  "todayPosted": 3,
   "todayKey": "Mon Dec 07 2026",
   "postHistory": [
-    {
-      "id": 393576977527858,
-      "kind": "trending",
-      "at": 1795979329378,
-      "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. DRV (+7.8%)\n2. PUMPCHAN (+67.2%)\n3. PEI (+413.7%)\n4. ZYLO (+0.8%)\n5. WLFI (-6.1%)\n6. PENGU (+3.4%)\n\n榜单中涨幅居首的 Pepe Intelligence (PEI) 24小时上涨 413.7%，而跌幅最大的 World Liberty Financia"
-    },
     {
       "id": 393621235408091,
       "kind": "binanceMovers",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1796616516895,
       "text": "MEME 市值刚冲过 1000 万美元关口，现报 1020 万美元，日内涨幅超 100%。这波行情是 AMC 首席执行官 Adam Aron 要求 17 家交易所下架未经授权的 AMC Meme 币带起来的，消息一出价格反应挺快。\n\n这事儿后面你会重点盯哪个信号？\n\n先说我的看法：这条消息我先放在观察位，等后续数据或第二个来源确认再判断，不把单一快讯直接当结论。\n\n#加密资讯"
+    },
+    {
+      "id": 396245895427683,
+      "kind": "trending",
+      "at": 1796630920668,
+      "text": "🔥 AZTEC +42.5% / STRK -1.8%，两端差 44.2 个点\n\n1. STRK (-1.8%)\n2. BTC (+9.1%)\n3. AZTEC (+42.5%)\n4. PENGU (+4.9%)\n5. QRL (+2.1%)\n6. XRP (+6.0%)\n\nAztec (AZTEC) 24小时涨幅为+42.5%，而Starknet (STRK) 下跌1.8%，两者价差达44.2"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-07",
   "timelineIdx": 0,
-  "timelineSentCount": 2,
+  "timelineSentCount": 3,
   "timelineDay": "2026-12-07",
-  "lastRunAt": 1796616506314,
-  "lastFetchAt": 1796616506314,
+  "lastRunAt": 1796630910366,
+  "lastFetchAt": 1796630910366,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -543,7 +543,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1796558914667,
+    "trending": 1796630920668,
     "news": 1796616516895,
     "market": 1796602131396,
     "trend": 1794964121240,
