@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "market_ASTERUSDT_2026-11-15T20",
     "news_55lslb",
     "trending_2026-11-16_MACCA_DACITYCOIN_GATO_BTC_PENGU_SOL",
     "market_ASTERUSDT_2026-11-15T23",
@@ -199,19 +198,14 @@
     "market_STRKUSDT_2026-12-06T23",
     "news_18is0ul",
     "trending_2026-12-07_STRK_BTC_AZTEC_PENGU_QRL_XRP",
-    "news_jfefyw"
+    "news_jfefyw",
+    "trending_2026-12-08_TRUMP_BTC_ALGO_HYPE_STRK_PENGU"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796645340176,
-  "todayPosted": 4,
-  "todayKey": "Mon Dec 07 2026",
+  "lastPostAt": 1796688517114,
+  "todayPosted": 1,
+  "todayKey": "Tue Dec 08 2026",
   "postHistory": [
-    {
-      "id": 393665532884036,
-      "kind": "news",
-      "at": 1796000949354,
-      "text": "Lookonchain 监测到有个交易员刚刚开了一笔 965.57 枚 BTC 的 20 倍杠杆多单，仓位价值 5812 万美元，清算价格定在 55201.5 美元。这人其实刚经历过一次大亏，10 个月前他那笔价值 1880 万美元的 1 万枚 ETH 仓位被强平，直接亏了 405 万美元。现在又带着 20 倍杠杆回到市场，这波操作确实让人捏把汗。\n\n$BTC $ETH #加密资讯"
-    },
     {
       "id": 393680225037446,
       "kind": "trending",
@@ -505,37 +499,43 @@
       "kind": "news",
       "at": 1796645340176,
       "text": "Galaxy Research 追踪到 2009 年和 2010 年期间，有 15,400 个 BTC 被分配到 308 个区块奖励中。币安将约 150 亿美元的 BTC 转移到了 8 个新地址。早期矿工移动了 7.14亿美元 的资产，量子风险导致比特币供应量下降 3.7%。\n\n我认为这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。"
+    },
+    {
+      "id": 396481810355383,
+      "kind": "trending",
+      "at": 1796688517115,
+      "text": "🔥 BTC +2.4% / ALGO -10.2%，两端差 12.6 个点\n\n1. TRUMP (+2.3%)\n2. BTC (+2.4%)\n3. ALGO (-10.2%)\n4. HYPE (-7.4%)\n5. STRK (-8.3%)\n6. PENGU (-2.5%)\n\nBTC 24h 上涨 2.4%，而 ALGO 下跌 10.2%，两端价差达 12.6 个百分点。榜单六个币种中四跌两涨，中"
     }
   ],
   "timeline": [
-    1796601600000,
-    1796616000000,
-    1796630400000,
-    1796644800000
+    1796688000000,
+    1796702400000,
+    1796716800000,
+    1796731200000
   ],
-  "timelineKey": "2026-12-07",
+  "timelineKey": "2026-12-08",
   "timelineIdx": 0,
-  "timelineSentCount": 4,
-  "timelineDay": "2026-12-07",
-  "lastRunAt": 1796645331241,
-  "lastFetchAt": 1796645331241,
+  "timelineSentCount": 1,
+  "timelineDay": "2026-12-08",
+  "lastRunAt": 1796688504853,
+  "lastFetchAt": 1796688504853,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
     "SOLUSDT",
     "ZECUSDT",
     "XRPUSDT",
-    "STRKUSDT",
     "BNBUSDT",
-    "PEPEUSDT",
+    "STRKUSDT",
     "NEARUSDT",
-    "RWUSDUSDT",
-    "HYPEUSDT",
-    "DOGEUSDT",
     "NVDABUSDT",
-    "TRXUSDT"
+    "PEPEUSDT",
+    "HYPEUSDT",
+    "RWUSDUSDT",
+    "UNIUSDT",
+    "DOGEUSDT"
   ],
-  "symbolsUpdatedAt": "2026-12-07",
+  "symbolsUpdatedAt": "2026-12-08",
   "symbolsMeta": {
     "topN": 16,
     "minUsd": 30000000,
@@ -543,7 +543,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1796630920668,
+    "trending": 1796688517115,
     "news": 1796645340176,
     "market": 1796602131396,
     "trend": 1794964121240,
