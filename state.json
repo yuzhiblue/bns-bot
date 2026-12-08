@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "market_ASTERUSDT_2026-11-15T23",
     "movers_2026-11-16_HYPE_ADA_ZEC_XRP_DOGE_XMR",
     "news_14cht7l",
     "news_pqkpf8",
@@ -199,19 +198,14 @@
     "news_jfefyw",
     "trending_2026-12-08_TRUMP_BTC_ALGO_HYPE_STRK_PENGU",
     "news_1rkwnep",
-    "trending_2026-12-08_BTC_ZETA_STRK_ALGO_ZEC_SOL"
+    "trending_2026-12-08_BTC_ZETA_STRK_ALGO_ZEC_SOL",
+    "foresight_119585"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796717315569,
-  "todayPosted": 3,
+  "lastPostAt": 1796731718526,
+  "todayPosted": 4,
   "todayKey": "Tue Dec 08 2026",
   "postHistory": [
-    {
-      "id": 393695066232511,
-      "kind": "movers",
-      "at": 1796008159651,
-      "text": "📊 24h 涨跌榜（全市场）\n\n领涨：HYPE +5.7% / ZEC +5.2%\n\n本轮领涨由HYPE贡献，涨幅为5.7%，领跌名单中ZEC实际上涨5.2%，两端相差0.5个百分点。目前榜单仅呈现这两只上涨资产，无明确下跌标的，整体呈现单一向上的集中度特征。\n\n涨跌两头都拉得挺开，说明今天分歧不小；这种分化能维持多久，单看一天的榜单说不准。\n\n$HYPE $ZEC #涨跌榜单 #行情异动"
-    },
     {
       "id": 393702323012981,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1796717315569,
       "text": "🔥 ZETA +133.1% / STRK -10.8%，两端差 143.9 个点\n\n1. BTC (-0.5%)\n2. ZETA (+133.1%)\n3. STRK (-10.8%)\n4. ALGO (-10.3%)\n5. ZEC (-4.4%)\n6. SOL (-3.5%)\n\nZetaChain（ZETA）24小时上涨133.1%，而Starknet（STRK）下跌10.8%，两者价差达14"
+    },
+    {
+      "id": 396658763449732,
+      "kind": "news",
+      "at": 1796731718526,
+      "text": "5万美元和当周净流入，Wintermute 把这两个条件摆出来，说只要比特币收盘站上 5 万美元且美国现货比特币 ETF 资金流转为净流入，他们就会推翻目前的谨慎判断。报告里提到，12 月 7 日比特币反弹至 4.8 万美元，Wintermute 认为这主要由空头回补推动，买盘在周日晚间及亚洲市场开盘时出现后迅速减弱。如果收盘跌破周末低点 4.1 万美元，他们的判断方向也会随之改变。\n\n我看这条消"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-08",
   "timelineIdx": 0,
-  "timelineSentCount": 3,
+  "timelineSentCount": 4,
   "timelineDay": "2026-12-08",
-  "lastRunAt": 1796717305075,
-  "lastFetchAt": 1796717305075,
+  "lastRunAt": 1796731708214,
+  "lastFetchAt": 1796731708214,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -544,7 +544,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1796717315569,
-    "news": 1796702919355,
+    "news": 1796731718526,
     "market": 1796602131396,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
