@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_55lslb",
     "trending_2026-11-16_MACCA_DACITYCOIN_GATO_BTC_PENGU_SOL",
     "market_ASTERUSDT_2026-11-15T23",
     "movers_2026-11-16_HYPE_ADA_ZEC_XRP_DOGE_XMR",
@@ -199,19 +198,14 @@
     "news_18is0ul",
     "trending_2026-12-07_STRK_BTC_AZTEC_PENGU_QRL_XRP",
     "news_jfefyw",
-    "trending_2026-12-08_TRUMP_BTC_ALGO_HYPE_STRK_PENGU"
+    "trending_2026-12-08_TRUMP_BTC_ALGO_HYPE_STRK_PENGU",
+    "news_1rkwnep"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796688517114,
-  "todayPosted": 1,
+  "lastPostAt": 1796702919355,
+  "todayPosted": 2,
   "todayKey": "Tue Dec 08 2026",
   "postHistory": [
-    {
-      "id": 393680225037446,
-      "kind": "trending",
-      "at": 1796004536286,
-      "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. EVAA (+315.4%)\n2. FIGHT (+320.4%)\n3. WLFI (-24.7%)\n4. LIT (+11.9%)\n5. PENGU (+0.9%)\n6. TRUMP (-9.4%)\n\n榜单中 FIGHT 24h 上涨 320.4%，而 WLFI 下跌 24.7%，两端价差达 345.0 个百分点。整体来看，前六名中有四只币种收涨，"
-    },
     {
       "id": 393687565267420,
       "kind": "binanceMovers",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1796688517115,
       "text": "🔥 BTC +2.4% / ALGO -10.2%，两端差 12.6 个点\n\n1. TRUMP (+2.3%)\n2. BTC (+2.4%)\n3. ALGO (-10.2%)\n4. HYPE (-7.4%)\n5. STRK (-8.3%)\n6. PENGU (-2.5%)\n\nBTC 24h 上涨 2.4%，而 ALGO 下跌 10.2%，两端价差达 12.6 个百分点。榜单六个币种中四跌两涨，中"
+    },
+    {
+      "id": 396540801987767,
+      "kind": "news",
+      "at": 1796702919355,
+      "text": "分析：主流加密资产深陷历史MVRV机会区，近1年活跃交易者平均亏损超30%\n\nPANews 12月8日消息，链上数据分析平台Santiment发文称，加密市场最大资产正深陷历史MVRV（市值与已实现价值比率）机会区间。过去一年，主流资产的平均交易者回报严重为负。其中BTC为-31.2%，ETH为-34.6%，XRP为-39.7%，DOGE为-41.2%，LINK为-25.0%。这并非单纯的价格损失"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-08",
   "timelineIdx": 0,
-  "timelineSentCount": 1,
+  "timelineSentCount": 2,
   "timelineDay": "2026-12-08",
-  "lastRunAt": 1796688504853,
-  "lastFetchAt": 1796688504853,
+  "lastRunAt": 1796702907655,
+  "lastFetchAt": 1796702907655,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -544,7 +544,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1796688517115,
-    "news": 1796645340176,
+    "news": 1796702919355,
     "market": 1796602131396,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
