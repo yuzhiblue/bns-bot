@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_pqkpf8",
     "trending_2026-11-16_BTC_AKE_ZEC_PENGU_PEARL_SOL",
     "news_1pox4r7",
     "news_1htew7i",
@@ -199,19 +198,14 @@
     "trending_2026-12-08_BTC_ZETA_STRK_ALGO_ZEC_SOL",
     "foresight_119585",
     "trending_2026-12-09_TRUMP_BTC_PENGU_STRK_HYPE_SOL",
-    "news_1h7k10j"
+    "news_1h7k10j",
+    "trending_2026-12-09_BTC_ENA_CASHCAT_ZETA_HYPE_EDEN"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796789335034,
-  "todayPosted": 2,
+  "lastPostAt": 1796803738903,
+  "todayPosted": 3,
   "todayKey": "Wed Dec 09 2026",
   "postHistory": [
-    {
-      "id": 393717007957272,
-      "kind": "news",
-      "at": 1796013516480,
-      "text": "ZEC 和 HYPE 领涨，把比特币带回了 6 万美元上方。韩国那边因为官员同意扩大市场稳定基金，股市也跟着涨了将近 4%，这波 AI 板块的反弹直接把亚洲股市的情绪带起来了。\n\n$ZEC $HYPE #加密资讯"
-    },
     {
       "id": 393724392631291,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1796789335035,
       "text": "Bitcoin.com Research 指出巨鲸入场了。市场之前跌了不少，但资金还是跟着来了。老鲸鱼在低点捡筹码这事，说明他们没打算离场。\n\n我认为这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n是你们先刷到的还是我反应太慢？\n\n$BTC #加密资讯"
+    },
+    {
+      "id": 396953758898035,
+      "kind": "trending",
+      "at": 1796803738903,
+      "text": "🔥 EDEN +50.2% / ZETA -33.0%，两端差 83.1 个点\n\n1. BTC (+1.3%)\n2. ENA (+15.1%)\n3. CASHCAT (-4.0%)\n4. ZETA (-33.0%)\n5. HYPE (+2.7%)\n6. EDEN (+50.2%)\n\n榜单内 OpenEden (EDEN) 24小时上涨50.2%，ZetaChain (ZETA) 24小时下跌33"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-09",
   "timelineIdx": 0,
-  "timelineSentCount": 2,
+  "timelineSentCount": 3,
   "timelineDay": "2026-12-09",
-  "lastRunAt": 1796789323505,
-  "lastFetchAt": 1796789323505,
+  "lastRunAt": 1796803726546,
+  "lastFetchAt": 1796803726546,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -542,7 +542,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1796774917880,
+    "trending": 1796803738903,
     "news": 1796789335035,
     "market": 1796602131396,
     "trend": 1794964121240,
