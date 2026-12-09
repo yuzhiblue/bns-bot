@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_14cht7l",
     "news_pqkpf8",
     "trending_2026-11-16_BTC_AKE_ZEC_PENGU_PEARL_SOL",
     "news_1pox4r7",
@@ -199,19 +198,14 @@
     "news_1rkwnep",
     "trending_2026-12-08_BTC_ZETA_STRK_ALGO_ZEC_SOL",
     "foresight_119585",
-    "trending_2026-12-09_TRUMP_BTC_PENGU_STRK_HYPE_SOL"
+    "trending_2026-12-09_TRUMP_BTC_PENGU_STRK_HYPE_SOL",
+    "news_1h7k10j"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796774917880,
-  "todayPosted": 1,
+  "lastPostAt": 1796789335034,
+  "todayPosted": 2,
   "todayKey": "Wed Dec 09 2026",
   "postHistory": [
-    {
-      "id": 393709763465538,
-      "kind": "news",
-      "at": 1796011747841,
-      "text": "Cathie Wood 这次没提具体数字，倒是把定性下了：她发推说比特币是反脆弱资产，现在正对着 AI 赋能的黑客做防御。在她看来，这种开源系统比那些靠收购拼凑、生态封闭的银行表现更好。ARK Invest 的创始人对银行架构的抱怨，还是有点意思的。\n\n提到 BTC 的话，它今天在热搜榜上是 +2.0%，可以对照着看。\n\n$BTC #加密资讯"
-    },
     {
       "id": 393717007957272,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1796774917880,
       "text": "🔥 HYPE +2.6% / STRK -8.3%，两端差 10.9 个点\n\n1. TRUMP (-1.3%)\n2. BTC (-0.3%)\n3. PENGU (-0.6%)\n4. STRK (-8.3%)\n5. HYPE (+2.6%)\n6. SOL (+0.9%)\n\n热搜榜头部HYPE上涨2.6%，尾部STRK下跌8.3%，两端价差达10.9个百分点。榜单前列中，BTC、SOL等主流币与TR"
+    },
+    {
+      "id": 396894760666510,
+      "kind": "news",
+      "at": 1796789335035,
+      "text": "Bitcoin.com Research 指出巨鲸入场了。市场之前跌了不少，但资金还是跟着来了。老鲸鱼在低点捡筹码这事，说明他们没打算离场。\n\n我认为这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n是你们先刷到的还是我反应太慢？\n\n$BTC #加密资讯"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-09",
   "timelineIdx": 0,
-  "timelineSentCount": 1,
+  "timelineSentCount": 2,
   "timelineDay": "2026-12-09",
-  "lastRunAt": 1796774904837,
-  "lastFetchAt": 1796774904837,
+  "lastRunAt": 1796789323505,
+  "lastFetchAt": 1796789323505,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -543,7 +543,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1796774917880,
-    "news": 1796731718526,
+    "news": 1796789335035,
     "market": 1796602131396,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
