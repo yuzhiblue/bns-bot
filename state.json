@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "movers_2026-11-16_HYPE_ADA_ZEC_XRP_DOGE_XMR",
     "news_14cht7l",
     "news_pqkpf8",
     "trending_2026-11-16_BTC_AKE_ZEC_PENGU_PEARL_SOL",
@@ -199,19 +198,14 @@
     "trending_2026-12-08_TRUMP_BTC_ALGO_HYPE_STRK_PENGU",
     "news_1rkwnep",
     "trending_2026-12-08_BTC_ZETA_STRK_ALGO_ZEC_SOL",
-    "foresight_119585"
+    "foresight_119585",
+    "trending_2026-12-09_TRUMP_BTC_PENGU_STRK_HYPE_SOL"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796731718526,
-  "todayPosted": 4,
-  "todayKey": "Tue Dec 08 2026",
+  "lastPostAt": 1796774917880,
+  "todayPosted": 1,
+  "todayKey": "Wed Dec 09 2026",
   "postHistory": [
-    {
-      "id": 393702323012981,
-      "kind": "news",
-      "at": 1796009931324,
-      "text": "11月美国现货比特币ETF净流出约55亿美元，直接刷掉了6月份45.1亿美元的纪录。周五又连续第八天出现流出，资金撤退的压力比之前预想的还要大。\n\n提到 BTC 的话，它今天在热搜榜上是 +1.8%，可以对照着看。\n\n$BTC #加密资讯"
-    },
     {
       "id": 393709763465538,
       "kind": "news",
@@ -505,37 +499,42 @@
       "kind": "news",
       "at": 1796731718526,
       "text": "5万美元和当周净流入，Wintermute 把这两个条件摆出来，说只要比特币收盘站上 5 万美元且美国现货比特币 ETF 资金流转为净流入，他们就会推翻目前的谨慎判断。报告里提到，12 月 7 日比特币反弹至 4.8 万美元，Wintermute 认为这主要由空头回补推动，买盘在周日晚间及亚洲市场开盘时出现后迅速减弱。如果收盘跌破周末低点 4.1 万美元，他们的判断方向也会随之改变。\n\n我看这条消"
+    },
+    {
+      "id": 396835708014831,
+      "kind": "trending",
+      "at": 1796774917880,
+      "text": "🔥 HYPE +2.6% / STRK -8.3%，两端差 10.9 个点\n\n1. TRUMP (-1.3%)\n2. BTC (-0.3%)\n3. PENGU (-0.6%)\n4. STRK (-8.3%)\n5. HYPE (+2.6%)\n6. SOL (+0.9%)\n\n热搜榜头部HYPE上涨2.6%，尾部STRK下跌8.3%，两端价差达10.9个百分点。榜单前列中，BTC、SOL等主流币与TR"
     }
   ],
   "timeline": [
-    1796688000000,
-    1796702400000,
-    1796716800000,
-    1796731200000
+    1796774400000,
+    1796788800000,
+    1796803200000,
+    1796817600000
   ],
-  "timelineKey": "2026-12-08",
+  "timelineKey": "2026-12-09",
   "timelineIdx": 0,
-  "timelineSentCount": 4,
-  "timelineDay": "2026-12-08",
-  "lastRunAt": 1796731708214,
-  "lastFetchAt": 1796731708214,
+  "timelineSentCount": 1,
+  "timelineDay": "2026-12-09",
+  "lastRunAt": 1796774904837,
+  "lastFetchAt": 1796774904837,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
     "SOLUSDT",
     "ZECUSDT",
+    "ENAUSDT",
+    "NVDABUSDT",
     "XRPUSDT",
+    "NEARUSDT",
     "BNBUSDT",
     "STRKUSDT",
-    "NEARUSDT",
-    "NVDABUSDT",
-    "PEPEUSDT",
-    "HYPEUSDT",
     "RWUSDUSDT",
-    "UNIUSDT",
-    "DOGEUSDT"
+    "UUSDT",
+    "EDENUSDT"
   ],
-  "symbolsUpdatedAt": "2026-12-08",
+  "symbolsUpdatedAt": "2026-12-09",
   "symbolsMeta": {
     "topN": 16,
     "minUsd": 30000000,
@@ -543,7 +542,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1796717315569,
+    "trending": 1796774917880,
     "news": 1796731718526,
     "market": 1796602131396,
     "trend": 1794964121240,
