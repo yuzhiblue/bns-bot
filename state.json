@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_1nqygal",
     "trending_2026-11-16_PEARL_BTC_HYPE_ASTER_ZEC_PENGU",
     "news_1e0tipj",
     "news_18hb6g6",
@@ -199,19 +198,14 @@
     "foresight_119710",
     "trending_2026-12-10_SHRUB_BTC_PONS_PENGU_STRK",
     "foresight_119773",
-    "trending_2026-12-10_PENGU_LIT_BTC_ETH_NEAR_VVV"
+    "trending_2026-12-10_PENGU_LIT_BTC_ETH_NEAR_VVV",
+    "news_11q55ot"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796890118481,
-  "todayPosted": 3,
+  "lastPostAt": 1796904514993,
+  "todayPosted": 4,
   "todayKey": "Thu Dec 10 2026",
   "postHistory": [
-    {
-      "id": 393753915472115,
-      "kind": "binanceMovers",
-      "at": 1796022527124,
-      "text": "📊 币安合约 24h 涨跌榜\n\n领涨：FIGHT +317.9% / EUL +72.1% / BTW +35.2% / BULLA +19.4% / IDOL +14.5%\n领跌：O -40.1% / BLUR -26.3% / AKE -21.0% / WLFI -19.5% / PORTAL -10.8%\n\n领涨第一的FIGHT上涨317.9%，领跌第一的O下跌40.1%。 领涨前两名相差"
-    },
     {
       "id": 393761277544623,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1796890118481,
       "text": "🔥 LIT +11.2% / NEAR -1.1%，两端差 12.4 个点\n\n1. PENGU (+3.3%)\n2. LIT (+11.2%)\n3. BTC (+0.5%)\n4. ETH (+3.1%)\n5. NEAR (-1.1%)\n6. VVV (+10.2%)\n\nLighter（LIT）24小时涨幅11.2%，NEAR Protocol（NEAR）跌幅1.1%，两者价差12.4个百分点。榜"
+    },
+    {
+      "id": 397366537690272,
+      "kind": "news",
+      "at": 1796904514993,
+      "text": "比特币在46,400美元关口承压，收盘价若低于该水平将面临连续第10周下跌。美联储会议立场偏鹰是主要背景，这直接导致了比特币跌破5万美元并给股指期货带来压力。\n\n我的看法是这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n你们觉得还会有第二条公告吗？\n\n$BTC #加密资讯"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-10",
   "timelineIdx": 0,
-  "timelineSentCount": 3,
+  "timelineSentCount": 4,
   "timelineDay": "2026-12-10",
-  "lastRunAt": 1796890106665,
-  "lastFetchAt": 1796890106665,
+  "lastRunAt": 1796904504700,
+  "lastFetchAt": 1796904504700,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -545,7 +545,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1796890118481,
-    "news": 1796875735406,
+    "news": 1796904514993,
     "market": 1796602131396,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
