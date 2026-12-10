@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_1htew7i",
     "news_tg5gpz",
     "news_1nqygal",
     "trending_2026-11-16_PEARL_BTC_HYPE_ASTER_ZEC_PENGU",
@@ -199,19 +198,14 @@
     "news_1h7k10j",
     "trending_2026-12-09_BTC_ENA_CASHCAT_ZETA_HYPE_EDEN",
     "foresight_119710",
-    "trending_2026-12-10_SHRUB_BTC_PONS_PENGU_STRK"
+    "trending_2026-12-10_SHRUB_BTC_PONS_PENGU_STRK",
+    "foresight_119773"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796861316470,
-  "todayPosted": 1,
+  "lastPostAt": 1796875735406,
+  "todayPosted": 2,
   "todayKey": "Thu Dec 10 2026",
   "postHistory": [
-    {
-      "id": 393739136450199,
-      "kind": "news",
-      "at": 1796018918944,
-      "text": "俄罗斯12月1日开放加密货币交易，T-Bank Investments、VTB和Rikom-Trust几家券商直接表态先不提供USDT服务。Finam那边还在琢磨要不要入局。国家清算中心把USDT划成了“外国数字工具”，导致它吃不到数字货币的增值税豁免，年底前按22%税率交。\n\n提到 BTC 的话，它今天在热搜榜上是 +0.7%，可以对照着看。\n\n$BTC $ETH #加密资讯"
-    },
     {
       "id": 393746518450481,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1796861316470,
       "text": "🔥 SHRUB +39.3% / STRK -11.9%，两端差 51.2 个点\n\n1. SHRUB (+39.3%)\n2. BTC (+6.7%)\n3. PONS (+35.5%)\n4. PENGU (-0.9%)\n5. STRK (-11.9%)\n\n榜单头尾价差悬殊，SHRUB 24小时上涨39.3%，而 STRK 下跌11.9%，两端相差51.2个百分点。前五名中三涨两跌，结构上由 SHR"
+    },
+    {
+      "id": 397248656517950,
+      "kind": "news",
+      "at": 1796875735406,
+      "text": "Matt Corallo 在推上明确反对比特币密码学迁移中的“自定义选择”方式。这位 Bitcoin Core 第 10 位已知贡献者认为，如果每个钱包都有无法向用户清晰传达的细微假设，用户既不安全，也无法真正信任比特币及自托管。开发者希望用户迁移至更安全的方案，但前提是得考虑用户实际会做出的决策。\n\n我看这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-10",
   "timelineIdx": 0,
-  "timelineSentCount": 1,
+  "timelineSentCount": 2,
   "timelineDay": "2026-12-10",
-  "lastRunAt": 1796861305042,
-  "lastFetchAt": 1796861305042,
+  "lastRunAt": 1796875724826,
+  "lastFetchAt": 1796875724826,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -545,7 +545,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1796861316470,
-    "news": 1796818115071,
+    "news": 1796875735406,
     "market": 1796602131396,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
