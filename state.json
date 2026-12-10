@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_tg5gpz",
     "news_1nqygal",
     "trending_2026-11-16_PEARL_BTC_HYPE_ASTER_ZEC_PENGU",
     "news_1e0tipj",
@@ -199,19 +198,14 @@
     "trending_2026-12-09_BTC_ENA_CASHCAT_ZETA_HYPE_EDEN",
     "foresight_119710",
     "trending_2026-12-10_SHRUB_BTC_PONS_PENGU_STRK",
-    "foresight_119773"
+    "foresight_119773",
+    "trending_2026-12-10_PENGU_LIT_BTC_ETH_NEAR_VVV"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796875735406,
-  "todayPosted": 2,
+  "lastPostAt": 1796890118481,
+  "todayPosted": 3,
   "todayKey": "Thu Dec 10 2026",
   "postHistory": [
-    {
-      "id": 393746518450481,
-      "kind": "trending",
-      "at": 1796020721200,
-      "text": "🔥 24 小时热搜币种（大家都在看）\n\n1. PENGU (+2.1%)\n2. WLFI (-20.3%)\n3. BTC (+1.0%)\n4. FIGHT (+227.0%)\n5. SOL (+1.6%)\n\n榜单中涨幅第一的FIGHT上涨227.0%，跌幅第一的WLFI下跌20.3%，两端相差247.3个百分点。 在5个上榜币种中，3个上涨、2个下跌，其中主流币（BTC、SOL）仅占2席，中小市"
-    },
     {
       "id": 393753915472115,
       "kind": "binanceMovers",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1796875735406,
       "text": "Matt Corallo 在推上明确反对比特币密码学迁移中的“自定义选择”方式。这位 Bitcoin Core 第 10 位已知贡献者认为，如果每个钱包都有无法向用户清晰传达的细微假设，用户既不安全，也无法真正信任比特币及自托管。开发者希望用户迁移至更安全的方案，但前提是得考虑用户实际会做出的决策。\n\n我看这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉"
+    },
+    {
+      "id": 397307569565910,
+      "kind": "trending",
+      "at": 1796890118481,
+      "text": "🔥 LIT +11.2% / NEAR -1.1%，两端差 12.4 个点\n\n1. PENGU (+3.3%)\n2. LIT (+11.2%)\n3. BTC (+0.5%)\n4. ETH (+3.1%)\n5. NEAR (-1.1%)\n6. VVV (+10.2%)\n\nLighter（LIT）24小时涨幅11.2%，NEAR Protocol（NEAR）跌幅1.1%，两者价差12.4个百分点。榜"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-10",
   "timelineIdx": 0,
-  "timelineSentCount": 2,
+  "timelineSentCount": 3,
   "timelineDay": "2026-12-10",
-  "lastRunAt": 1796875724826,
-  "lastFetchAt": 1796875724826,
+  "lastRunAt": 1796890106665,
+  "lastFetchAt": 1796890106665,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -544,7 +544,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1796861316470,
+    "trending": 1796890118481,
     "news": 1796875735406,
     "market": 1796602131396,
     "trend": 1794964121240,
