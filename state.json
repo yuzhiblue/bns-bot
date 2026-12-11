@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_vrf4cy",
     "movers_2026-11-16_ZEC_HYPE",
     "trending_2026-11-16_MACCA_GATO_LIT_BTC_SOL_HYPE",
     "market_ZECUSDT_2026-11-16T14",
@@ -199,19 +198,14 @@
     "news_11q55ot",
     "trending_2026-12-11_BTC_PENGU_MON_ALGO_XRP_PONS",
     "foresight_119893",
-    "trending_2026-12-11_EVAA_BTC_SOL_AT_STRK_ETH"
+    "trending_2026-12-11_EVAA_BTC_SOL_AT_STRK_ETH",
+    "news_1b7x5ez"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796976531868,
-  "todayPosted": 3,
+  "lastPostAt": 1796990919183,
+  "todayPosted": 4,
   "todayKey": "Fri Dec 11 2026",
   "postHistory": [
-    {
-      "id": 393783418710712,
-      "kind": "news",
-      "at": 1796029730079,
-      "text": "EVAA 这波行情走得挺猛，Lookonchain 监测到一个地址在 16 天前从 Galaxy Digital 拿到了 329,917 枚 EVAA，当时市值只有 35.6 万美元。随着价格拉升，这批持仓目前价值已达 385 万美元，回报率超过 10 倍。\n\n#加密资讯"
-    },
     {
       "id": 393790793442139,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1796976531869,
       "text": "🔥 AT +162.2% / SOL -6.5%，两端差 168.7 个点\n\n1. EVAA (+51.4%)\n2. BTC (-4.6%)\n3. SOL (-6.5%)\n4. AT (+162.2%)\n5. STRK (+0.3%)\n6. ETH (-3.3%)\n\nAT 上涨 162.2%，SOL 下跌 6.5%，两者 24 小时涨跌幅相差 168.7 个百分点。榜单中 EVAA、AT、STR"
+    },
+    {
+      "id": 397720449343022,
+      "kind": "news",
+      "at": 1796990919183,
+      "text": "美国巴尔的摩市直接把两家加密货币自助机运营商 Bitstop（ATM Ops Inc.）和 Express BTM 给告了，指控它们涉嫌不公平、滥用及欺诈性商业行为，没能有效阻止诈骗。调查显示，Bitstop 品牌自助机里至少有 45% 的现金存入都跟诈骗有关，而市长 Brandon Scott 在诉状里明确指出了两家公司本可以通过延迟转账、人工确认或者拦截已知诈骗钱包来避免这种情况。事实已经摆在"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-11",
   "timelineIdx": 0,
-  "timelineSentCount": 3,
+  "timelineSentCount": 4,
   "timelineDay": "2026-12-11",
-  "lastRunAt": 1796976511644,
-  "lastFetchAt": 1796976511644,
+  "lastRunAt": 1796990910359,
+  "lastFetchAt": 1796990910359,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -541,7 +541,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1796976531869,
-    "news": 1796962146781,
+    "news": 1796990919183,
     "market": 1796602131396,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
