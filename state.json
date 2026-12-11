@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trending_2026-11-16_PEARL_BTC_HYPE_ASTER_ZEC_PENGU",
     "news_1e0tipj",
     "news_18hb6g6",
     "news_vrf4cy",
@@ -199,19 +198,14 @@
     "trending_2026-12-10_SHRUB_BTC_PONS_PENGU_STRK",
     "foresight_119773",
     "trending_2026-12-10_PENGU_LIT_BTC_ETH_NEAR_VVV",
-    "news_11q55ot"
+    "news_11q55ot",
+    "trending_2026-12-11_BTC_PENGU_MON_ALGO_XRP_PONS"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796904514993,
-  "todayPosted": 4,
-  "todayKey": "Thu Dec 10 2026",
+  "lastPostAt": 1796947718590,
+  "todayPosted": 1,
+  "todayKey": "Fri Dec 11 2026",
   "postHistory": [
-    {
-      "id": 393761277544623,
-      "kind": "news",
-      "at": 1796024324525,
-      "text": "Krystal 内部服务被入侵，攻击者改了部分自动化订单并通过恶意合约划走资金，导致以太坊上相关仓位损失约 31 万美元。官方回应说漏洞已修复，Vault 金库及其他功能没事，平台会全额承担损失，并且已经直接联系了所有受影响的用户。\n\n$ETH #加密资讯"
-    },
     {
       "id": 393768709677695,
       "kind": "news",
@@ -505,38 +499,40 @@
       "kind": "news",
       "at": 1796904514993,
       "text": "比特币在46,400美元关口承压，收盘价若低于该水平将面临连续第10周下跌。美联储会议立场偏鹰是主要背景，这直接导致了比特币跌破5万美元并给股指期货带来压力。\n\n我的看法是这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n你们觉得还会有第二条公告吗？\n\n$BTC #加密资讯"
+    },
+    {
+      "id": 397543499636191,
+      "kind": "trending",
+      "at": 1796947718590,
+      "text": "🔥 ALGO +2.2% / PONS -27.1%，两端差 29.3 个点\n\n1. BTC (-7.0%)\n2. PENGU (-2.7%)\n3. MON (-8.3%)\n4. ALGO (+2.2%)\n5. XRP (-4.2%)\n6. PONS (-27.1%)\n\nALGO +2.2% 与 PONS -27.1% 两端相差 29.3 个百分点。六币中四跌两升，主流币 BTC、XRP 跌幅分"
     }
   ],
   "timeline": [
-    1796860800000,
-    1796875200000,
-    1796889600000,
-    1796904000000
+    1796947200000,
+    1796961600000,
+    1796976000000,
+    1796990400000
   ],
-  "timelineKey": "2026-12-10",
+  "timelineKey": "2026-12-11",
   "timelineIdx": 0,
-  "timelineSentCount": 4,
-  "timelineDay": "2026-12-10",
-  "lastRunAt": 1796904504700,
-  "lastFetchAt": 1796904504700,
+  "timelineSentCount": 1,
+  "timelineDay": "2026-12-11",
+  "lastRunAt": 1796947706536,
+  "lastFetchAt": 1796947706536,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
     "SOLUSDT",
-    "XRPUSDT",
     "ZECUSDT",
+    "XRPUSDT",
     "NVDABUSDT",
     "NEARUSDT",
     "BNBUSDT",
-    "ENAUSDT",
     "EDENUSDT",
     "UUSDT",
-    "HYPEUSDT",
-    "STRKUSDT",
-    "DOGEUSDT",
-    "PEPEUSDT"
+    "HYPEUSDT"
   ],
-  "symbolsUpdatedAt": "2026-12-10",
+  "symbolsUpdatedAt": "2026-12-11",
   "symbolsMeta": {
     "topN": 16,
     "minUsd": 30000000,
@@ -544,7 +540,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1796890118481,
+    "trending": 1796947718590,
     "news": 1796904514993,
     "market": 1796602131396,
     "trend": 1794964121240,
