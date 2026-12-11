@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_1e0tipj",
     "news_18hb6g6",
     "news_vrf4cy",
     "movers_2026-11-16_ZEC_HYPE",
@@ -199,19 +198,14 @@
     "foresight_119773",
     "trending_2026-12-10_PENGU_LIT_BTC_ETH_NEAR_VVV",
     "news_11q55ot",
-    "trending_2026-12-11_BTC_PENGU_MON_ALGO_XRP_PONS"
+    "trending_2026-12-11_BTC_PENGU_MON_ALGO_XRP_PONS",
+    "foresight_119893"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796947718590,
-  "todayPosted": 1,
+  "lastPostAt": 1796962146781,
+  "todayPosted": 2,
   "todayKey": "Fri Dec 11 2026",
   "postHistory": [
-    {
-      "id": 393768709677695,
-      "kind": "news",
-      "at": 1796026138993,
-      "text": "Pump.fun 刚官宣永续合约加了实时订单簿。这功能能直接看到标记价格、中间价和价差，价格还是按 step 分组显示的，单边最多给 20 档深度。现在做永续合约能看清挂单结构了。\n\n#加密资讯"
-    },
     {
       "id": 393776029383779,
       "kind": "movers",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1796947718590,
       "text": "🔥 ALGO +2.2% / PONS -27.1%，两端差 29.3 个点\n\n1. BTC (-7.0%)\n2. PENGU (-2.7%)\n3. MON (-8.3%)\n4. ALGO (+2.2%)\n5. XRP (-4.2%)\n6. PONS (-27.1%)\n\nALGO +2.2% 与 PONS -27.1% 两端相差 29.3 个百分点。六币中四跌两升，主流币 BTC、XRP 跌幅分"
+    },
+    {
+      "id": 397602597625941,
+      "kind": "news",
+      "at": 1796962146781,
+      "text": "S&P Bitcoin Dominance Indicator 和标普 500 前十大精选指数里的比特币排名权重指标，12 月 18 日收盘后就不算了。标普道琼斯指数公司（S&P Dow Jones Indices）说是因为出现了 Index Impairment 计算障碍，连带停掉的多项还包括标普全球 BMI 与加密货币广泛数字资产指数的多个版本。比特币在这些主流指数里的数据追踪就这么断了，具体"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-11",
   "timelineIdx": 0,
-  "timelineSentCount": 1,
+  "timelineSentCount": 2,
   "timelineDay": "2026-12-11",
-  "lastRunAt": 1796947706536,
-  "lastFetchAt": 1796947706536,
+  "lastRunAt": 1796962126329,
+  "lastFetchAt": 1796962126329,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -541,7 +541,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1796947718590,
-    "news": 1796904514993,
+    "news": 1796962146781,
     "market": 1796602131396,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
