@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_18hb6g6",
     "news_vrf4cy",
     "movers_2026-11-16_ZEC_HYPE",
     "trending_2026-11-16_MACCA_GATO_LIT_BTC_SOL_HYPE",
@@ -199,19 +198,14 @@
     "trending_2026-12-10_PENGU_LIT_BTC_ETH_NEAR_VVV",
     "news_11q55ot",
     "trending_2026-12-11_BTC_PENGU_MON_ALGO_XRP_PONS",
-    "foresight_119893"
+    "foresight_119893",
+    "trending_2026-12-11_EVAA_BTC_SOL_AT_STRK_ETH"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796962146781,
-  "todayPosted": 2,
+  "lastPostAt": 1796976531868,
+  "todayPosted": 3,
   "todayKey": "Fri Dec 11 2026",
   "postHistory": [
-    {
-      "id": 393776029383779,
-      "kind": "movers",
-      "at": 1796027926043,
-      "text": "📊 24h 涨跌榜（全市场）\n\n领涨：HYPE +6.7% / ZEC +6.6%\n领跌：XMR -7.9%\n\nHyperliquid(HYPE)以24小时上涨6.7%领涨，Monero(XMR)则以下跌7.9%领跌，两者波动幅度相差14.6个百分点。本轮榜单中，上涨与下跌样本数量持平，呈现一进一退的对称结构。整体看，波动率≥4%的品种集中度不高，市场情绪在头部币种间呈方向分化。\n\n涨跌两头都拉"
-    },
     {
       "id": 393783418710712,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1796962146781,
       "text": "S&P Bitcoin Dominance Indicator 和标普 500 前十大精选指数里的比特币排名权重指标，12 月 18 日收盘后就不算了。标普道琼斯指数公司（S&P Dow Jones Indices）说是因为出现了 Index Impairment 计算障碍，连带停掉的多项还包括标普全球 BMI 与加密货币广泛数字资产指数的多个版本。比特币在这些主流指数里的数据追踪就这么断了，具体"
+    },
+    {
+      "id": 397661518873015,
+      "kind": "trending",
+      "at": 1796976531869,
+      "text": "🔥 AT +162.2% / SOL -6.5%，两端差 168.7 个点\n\n1. EVAA (+51.4%)\n2. BTC (-4.6%)\n3. SOL (-6.5%)\n4. AT (+162.2%)\n5. STRK (+0.3%)\n6. ETH (-3.3%)\n\nAT 上涨 162.2%，SOL 下跌 6.5%，两者 24 小时涨跌幅相差 168.7 个百分点。榜单中 EVAA、AT、STR"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-11",
   "timelineIdx": 0,
-  "timelineSentCount": 2,
+  "timelineSentCount": 3,
   "timelineDay": "2026-12-11",
-  "lastRunAt": 1796962126329,
-  "lastFetchAt": 1796962126329,
+  "lastRunAt": 1796976511644,
+  "lastFetchAt": 1796976511644,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -540,7 +540,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1796947718590,
+    "trending": 1796976531869,
     "news": 1796962146781,
     "market": 1796602131396,
     "trend": 1794964121240,
