@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "movers_2026-11-16_ZEC_HYPE",
     "trending_2026-11-16_MACCA_GATO_LIT_BTC_SOL_HYPE",
     "market_ZECUSDT_2026-11-16T14",
     "trend_UNI_2026-11-17",
@@ -199,19 +198,14 @@
     "trending_2026-12-11_BTC_PENGU_MON_ALGO_XRP_PONS",
     "foresight_119893",
     "trending_2026-12-11_EVAA_BTC_SOL_AT_STRK_ETH",
-    "news_1b7x5ez"
+    "news_1b7x5ez",
+    "trending_2026-12-12_BTW_PEARL_HYUSD_EVAA_ETH_PENGU"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1796990919183,
-  "todayPosted": 4,
-  "todayKey": "Fri Dec 11 2026",
+  "lastPostAt": 1797034117427,
+  "todayPosted": 1,
+  "todayKey": "Sat Dec 12 2026",
   "postHistory": [
-    {
-      "id": 393790793442139,
-      "kind": "news",
-      "at": 1796031530537,
-      "text": "WisdomTree再次增持514万美元BTC和ETH\n\nPANews 11月30日消息，据Onchain Lens称，资产管理公司WisdomTree再次增持约514万美元的比特币和以太坊。链上数据显示，WisdomTree从做市商Flow Traders收到47.746枚BTC（约284万美元）和1,387枚ETH（约230万美元）。目前WisdomTree已被追踪到的加密资产持仓约为13.8"
-    },
     {
       "id": 393798136006120,
       "kind": "market",
@@ -505,34 +499,42 @@
       "kind": "news",
       "at": 1796990919183,
       "text": "美国巴尔的摩市直接把两家加密货币自助机运营商 Bitstop（ATM Ops Inc.）和 Express BTM 给告了，指控它们涉嫌不公平、滥用及欺诈性商业行为，没能有效阻止诈骗。调查显示，Bitstop 品牌自助机里至少有 45% 的现金存入都跟诈骗有关，而市长 Brandon Scott 在诉状里明确指出了两家公司本可以通过延迟转账、人工确认或者拦截已知诈骗钱包来避免这种情况。事实已经摆在"
+    },
+    {
+      "id": 397897389317851,
+      "kind": "trending",
+      "at": 1797034117427,
+      "text": "🔥 EVAA +66.0% / HYUSD -15.8%，两端差 81.9 个点\n\n1. BTW (+63.0%)\n2. PEARL (+12.0%)\n3. HYUSD (-15.8%)\n4. EVAA (+66.0%)\n5. ETH (+0.0%)\n6. PENGU (+0.4%)\n\nEVAA Protocol上涨66.0%与Hylo USD下跌15.8%形成对比，两者价差为81.9个百分点。"
     }
   ],
   "timeline": [
-    1796947200000,
-    1796961600000,
-    1796976000000,
-    1796990400000
+    1797033600000,
+    1797048000000,
+    1797062400000,
+    1797076800000
   ],
-  "timelineKey": "2026-12-11",
+  "timelineKey": "2026-12-12",
   "timelineIdx": 0,
-  "timelineSentCount": 4,
-  "timelineDay": "2026-12-11",
-  "lastRunAt": 1796990910359,
-  "lastFetchAt": 1796990910359,
+  "timelineSentCount": 1,
+  "timelineDay": "2026-12-12",
+  "lastRunAt": 1797034104039,
+  "lastFetchAt": 1797034104039,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
     "SOLUSDT",
     "ZECUSDT",
     "XRPUSDT",
-    "NVDABUSDT",
-    "NEARUSDT",
     "BNBUSDT",
-    "EDENUSDT",
-    "UUSDT",
-    "HYPEUSDT"
+    "NVDABUSDT",
+    "PREDICTUSDT",
+    "ATUSDT",
+    "HYPEUSDT",
+    "TRXUSDT",
+    "NEARUSDT",
+    "LTCUSDT"
   ],
-  "symbolsUpdatedAt": "2026-12-11",
+  "symbolsUpdatedAt": "2026-12-12",
   "symbolsMeta": {
     "topN": 16,
     "minUsd": 30000000,
@@ -540,7 +542,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1796976531869,
+    "trending": 1797034117427,
     "news": 1796990919183,
     "market": 1796602131396,
     "trend": 1794964121240,
