@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trend_UNI_2026-11-17",
     "trend_PEPE_2026-11-17",
     "trending_2026-11-17_MACCA_DACITYCOIN_GATO_BTC_PENGU_LIT",
     "trend_ZEC_2026-11-17",
@@ -199,19 +198,14 @@
     "news_1b7x5ez",
     "trending_2026-12-12_BTW_PEARL_HYUSD_EVAA_ETH_PENGU",
     "news_pg75rf",
-    "market_PREDICTUSDT_2026-12-12T07"
+    "market_PREDICTUSDT_2026-12-12T07",
+    "news_a2fy5v"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797062918101,
-  "todayPosted": 3,
+  "lastPostAt": 1797077312799,
+  "todayPosted": 4,
   "todayKey": "Sat Dec 12 2026",
   "postHistory": [
-    {
-      "id": 393812864856447,
-      "kind": "market",
-      "at": 1796036919056,
-      "text": "📊 $WLFI 30 分钟跌 2.9%\n开始往下砸了，现在 0.0134，成交量放大到 2.4 倍。\n\n跌幅有限，量却比平时大，这反差挺值得留意。当然，短时间说明不了太多，继续看着就是。\n\n情绪一下就被打下去了\n\n$WLFI #行情异动"
-    },
     {
       "id": 393820375650977,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "market",
       "at": 1797062918101,
       "text": "📊 $PREDICT 30 分钟跌 3.3%\n卖单一波接一波，现在 0.779，成交量放大到 2.1 倍。\n\n跌幅有限，量却比平时大，这反差挺值得留意。当然，短时间说明不了太多，继续看着就是。\n\n我认为这波 PREDICT 是带着量往下砸的，后面该盯的是这个价位有没有人接，这比跌幅本身值得看。\n\n量也跟着放出来了，抛压不是闹着玩的\n\n你们也在看这个币吗？\n\n$PREDICT #行情异动"
+    },
+    {
+      "id": 398074317569512,
+      "kind": "news",
+      "at": 1797077312799,
+      "text": "据外媒报道，Scaramucci 认为比特币价格可能跌至 3 万美元低位区间，他还提到行业正在探索后量子、后人工智能升级。\n\n我认为这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n你们觉得还会有第二条公告吗？\n\n$BTC #加密资讯"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-12",
   "timelineIdx": 0,
-  "timelineSentCount": 3,
+  "timelineSentCount": 4,
   "timelineDay": "2026-12-12",
-  "lastRunAt": 1797062909453,
-  "lastFetchAt": 1797062909453,
+  "lastRunAt": 1797077303230,
+  "lastFetchAt": 1797077303230,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -543,7 +543,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1797034117427,
-    "news": 1797048516603,
+    "news": 1797077312799,
     "market": 1797062918101,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
