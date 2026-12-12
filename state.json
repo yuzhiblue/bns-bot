@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "market_ZECUSDT_2026-11-16T14",
     "trend_UNI_2026-11-17",
     "trend_PEPE_2026-11-17",
     "trending_2026-11-17_MACCA_DACITYCOIN_GATO_BTC_PENGU_LIT",
@@ -199,19 +198,14 @@
     "trending_2026-12-11_EVAA_BTC_SOL_AT_STRK_ETH",
     "news_1b7x5ez",
     "trending_2026-12-12_BTW_PEARL_HYUSD_EVAA_ETH_PENGU",
-    "news_pg75rf"
+    "news_pg75rf",
+    "market_PREDICTUSDT_2026-12-12T07"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797048516603,
-  "todayPosted": 2,
+  "lastPostAt": 1797062918101,
+  "todayPosted": 3,
   "todayKey": "Sat Dec 12 2026",
   "postHistory": [
-    {
-      "id": 393805490869715,
-      "kind": "news",
-      "at": 1796035118787,
-      "text": "QCP：比特币连续8周收跌，11月跌幅或达23%\n\nPANews 11月30日消息，据QCP Capital发布的市场简报，BTC已连续8周收跌，11月跌幅或达23%，为2018年以来表现最差的11月。下周美联储公布利率决议前，市场维持防御态势：前端隐含波动率仍处高位，市场几乎完全计入12月加息25个基点，看跌期权偏度保持坚挺。QCP指出，BTC 30日已实现波动率约为55%，与2019年2月水平"
-    },
     {
       "id": 393812864856447,
       "kind": "market",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1797048516603,
       "text": "Bitdeer 本周挖出并卖掉了完全相同的 249.8 枚 BTC，导致净持仓为零。这家矿企目前的比特币持仓依然是 0 枚，维持着不持有比特币的状态。\n\n我认为这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n这消息是官方发的还是二手转的，有人核实过吗？\n\n$BTC #加密资讯"
+    },
+    {
+      "id": 398015356989638,
+      "kind": "market",
+      "at": 1797062918101,
+      "text": "📊 $PREDICT 30 分钟跌 3.3%\n卖单一波接一波，现在 0.779，成交量放大到 2.1 倍。\n\n跌幅有限，量却比平时大，这反差挺值得留意。当然，短时间说明不了太多，继续看着就是。\n\n我认为这波 PREDICT 是带着量往下砸的，后面该盯的是这个价位有没有人接，这比跌幅本身值得看。\n\n量也跟着放出来了，抛压不是闹着玩的\n\n你们也在看这个币吗？\n\n$PREDICT #行情异动"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-12",
   "timelineIdx": 0,
-  "timelineSentCount": 2,
+  "timelineSentCount": 3,
   "timelineDay": "2026-12-12",
-  "lastRunAt": 1797048507460,
-  "lastFetchAt": 1797048507460,
+  "lastRunAt": 1797062909453,
+  "lastFetchAt": 1797062909453,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -544,7 +544,7 @@
     "movers": 1796027926043,
     "trending": 1797034117427,
     "news": 1797048516603,
-    "market": 1796602131396,
+    "market": 1797062918101,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
     "breakout": 1795968522326
