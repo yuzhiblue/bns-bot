@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trending_2026-11-16_MACCA_GATO_LIT_BTC_SOL_HYPE",
     "market_ZECUSDT_2026-11-16T14",
     "trend_UNI_2026-11-17",
     "trend_PEPE_2026-11-17",
@@ -199,19 +198,14 @@
     "foresight_119893",
     "trending_2026-12-11_EVAA_BTC_SOL_AT_STRK_ETH",
     "news_1b7x5ez",
-    "trending_2026-12-12_BTW_PEARL_HYUSD_EVAA_ETH_PENGU"
+    "trending_2026-12-12_BTW_PEARL_HYUSD_EVAA_ETH_PENGU",
+    "news_pg75rf"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797034117427,
-  "todayPosted": 1,
+  "lastPostAt": 1797048516603,
+  "todayPosted": 2,
   "todayKey": "Sat Dec 12 2026",
   "postHistory": [
-    {
-      "id": 393798136006120,
-      "kind": "market",
-      "at": 1796033323168,
-      "text": "📊 $WLFI 30 分钟涨 8.3%\n有点加速的意思，现在 0.0143，成交量放大到 3.7 倍。\n\n一下子冲了 8.3%，成交明显比平时活跃，买方这会儿挺集中。不过就这几十分钟的事，先别急着下结论。\n\n成交量跟上了，不是空涨\n\n$WLFI #行情异动"
-    },
     {
       "id": 393805490869715,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1797034117427,
       "text": "🔥 EVAA +66.0% / HYUSD -15.8%，两端差 81.9 个点\n\n1. BTW (+63.0%)\n2. PEARL (+12.0%)\n3. HYUSD (-15.8%)\n4. EVAA (+66.0%)\n5. ETH (+0.0%)\n6. PENGU (+0.4%)\n\nEVAA Protocol上涨66.0%与Hylo USD下跌15.8%形成对比，两者价差为81.9个百分点。"
+    },
+    {
+      "id": 397956368393821,
+      "kind": "news",
+      "at": 1797048516603,
+      "text": "Bitdeer 本周挖出并卖掉了完全相同的 249.8 枚 BTC，导致净持仓为零。这家矿企目前的比特币持仓依然是 0 枚，维持着不持有比特币的状态。\n\n我认为这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n这消息是官方发的还是二手转的，有人核实过吗？\n\n$BTC #加密资讯"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-12",
   "timelineIdx": 0,
-  "timelineSentCount": 1,
+  "timelineSentCount": 2,
   "timelineDay": "2026-12-12",
-  "lastRunAt": 1797034104039,
-  "lastFetchAt": 1797034104039,
+  "lastRunAt": 1797048507460,
+  "lastFetchAt": 1797048507460,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -543,7 +543,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1797034117427,
-    "news": 1796990919183,
+    "news": 1797048516603,
     "market": 1796602131396,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
