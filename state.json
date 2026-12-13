@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trend_SOL_2026-11-17",
     "trend_DOGE_2026-11-17",
     "trend_ETH_2026-11-17",
     "trending_2026-11-17_BP_SOL_BTC_TAO_AERO_PENGU",
@@ -199,19 +198,14 @@
     "news_a2fy5v",
     "trending_2026-12-13_MON_SOL_EVAA_PENGU_PONS_BTC",
     "foresight_119980",
-    "trending_2026-12-13_PENGU_BTW_BTC_PONS_PEPE_PUMP"
+    "trending_2026-12-13_PENGU_BTW_BTC_PONS_PEPE_PUMP",
+    "news_1rt2g56"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797149324579,
-  "todayPosted": 3,
+  "lastPostAt": 1797163713690,
+  "todayPosted": 4,
   "todayKey": "Sun Dec 13 2026",
   "postHistory": [
-    {
-      "id": 394004553783965,
-      "kind": "market",
-      "at": 1796083718131,
-      "text": "📊 $EUL 30 分钟跌 2.5%\n抛压一下出来了，现在 1.269，成交量放大到 3.1 倍。\n\n跌 2.5% 幅度不大，可量能比平时高，有点不对劲。不过就这几十分钟的事，先别急着下结论。\n\n跌得这么急，盘口明显慌了\n\n$EUL #行情异动"
-    },
     {
       "id": 394082086502902,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1797149324579,
       "text": "🔥 BTW +17.1% / PEPE +0.4%，两端差 16.7 个点\n\n1. PENGU (+2.0%)\n2. BTW (+17.1%)\n3. BTC (+2.4%)\n4. PONS (+13.0%)\n5. PEPE (+0.4%)\n6. PUMP (+6.3%)\n\nBitway（BTW）24小时上涨17.1%，远高于Pepe（PEPE）的0.4%，两者价差达16.7个百分点。榜单中Bit"
+    },
+    {
+      "id": 398428215579574,
+      "kind": "news",
+      "at": 1797163713690,
+      "text": "比特币跌势还在延续，SkyBridge Capital 创始人 Anthony Scaramucci 认为价格可能跌至 3 万美元出头。自 2025 年 10 月触及约 12.6 万美元的历史高点以来，币价已累计下跌超 50%，并在 12 月 5 日一度下探至 40,876 美元。上一次跌破 4 万美元还是 2024 年 1 月的事。\n\n我觉得这条消息里 BTC 是最直接的关联标的，接下来应该确认"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-13",
   "timelineIdx": 0,
-  "timelineSentCount": 3,
+  "timelineSentCount": 4,
   "timelineDay": "2026-12-13",
-  "lastRunAt": 1797149312932,
-  "lastFetchAt": 1797149312932,
+  "lastRunAt": 1797163702097,
+  "lastFetchAt": 1797163702097,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -538,7 +538,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1797149324579,
-    "news": 1797134919050,
+    "news": 1797163713690,
     "market": 1797062918101,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
