@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trend_ZEC_2026-11-17",
     "trend_SOL_2026-11-17",
     "trend_DOGE_2026-11-17",
     "trend_ETH_2026-11-17",
@@ -199,19 +198,14 @@
     "market_PREDICTUSDT_2026-12-12T07",
     "news_a2fy5v",
     "trending_2026-12-13_MON_SOL_EVAA_PENGU_PONS_BTC",
-    "foresight_119980"
+    "foresight_119980",
+    "trending_2026-12-13_PENGU_BTW_BTC_PONS_PEPE_PUMP"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797134919050,
-  "todayPosted": 2,
+  "lastPostAt": 1797149324579,
+  "todayPosted": 3,
   "todayKey": "Sun Dec 13 2026",
   "postHistory": [
-    {
-      "id": 393835019338020,
-      "kind": "binanceMovers",
-      "at": 1796042327884,
-      "text": "📊 币安合约 24h 涨跌榜\n\n领涨：FIGHT +442.1% / EVAA +302.4% / EUL +69.9% / SWARMS +48.7% / RE +24.2%\n领跌：O -24.6% / BLUR -22.8% / WLFI -20.2% / TAG -19.8% / XMR -10.0%\n\n领涨第一的 FIGHT 上涨 442.1%，领跌第一的 O 下跌 24.6%，两者呈现"
-    },
     {
       "id": 394004553783965,
       "kind": "market",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1797134919050,
       "text": "Hyperliquid 上 AguilaTrades 把比特币多单堆到了 1567 枚，直接成为平台第一大多头头寸。这批仓位价值 7,506 万美元，开仓成本价 46756.5 美元，目前浮盈 178 万美元。期间他曾在开仓初期两次减仓，亏损 15.7 万美元，不过现在整体还是赚的。\n\n我觉得这条消息里 HYPE 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把"
+    },
+    {
+      "id": 398369277810925,
+      "kind": "trending",
+      "at": 1797149324579,
+      "text": "🔥 BTW +17.1% / PEPE +0.4%，两端差 16.7 个点\n\n1. PENGU (+2.0%)\n2. BTW (+17.1%)\n3. BTC (+2.4%)\n4. PONS (+13.0%)\n5. PEPE (+0.4%)\n6. PUMP (+6.3%)\n\nBitway（BTW）24小时上涨17.1%，远高于Pepe（PEPE）的0.4%，两者价差达16.7个百分点。榜单中Bit"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-13",
   "timelineIdx": 0,
-  "timelineSentCount": 2,
+  "timelineSentCount": 3,
   "timelineDay": "2026-12-13",
-  "lastRunAt": 1797134909847,
-  "lastFetchAt": 1797134909847,
+  "lastRunAt": 1797149312932,
+  "lastFetchAt": 1797149312932,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -537,7 +537,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1797120515720,
+    "trending": 1797149324579,
     "news": 1797134919050,
     "market": 1797062918101,
     "trend": 1794964121240,
