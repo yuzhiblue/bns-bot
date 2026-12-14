@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trend_DOGE_2026-11-17",
     "trend_ETH_2026-11-17",
     "trending_2026-11-17_BP_SOL_BTC_TAO_AERO_PENGU",
     "trend_BNB_2026-11-17",
@@ -199,19 +198,14 @@
     "trending_2026-12-13_MON_SOL_EVAA_PENGU_PONS_BTC",
     "foresight_119980",
     "trending_2026-12-13_PENGU_BTW_BTC_PONS_PEPE_PUMP",
-    "news_1rt2g56"
+    "news_1rt2g56",
+    "trending_2026-12-14_BTC_ZEC_NEAR_PONS_KAS_SOL"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797163713690,
-  "todayPosted": 4,
-  "todayKey": "Sun Dec 13 2026",
+  "lastPostAt": 1797206914347,
+  "todayPosted": 1,
+  "todayKey": "Mon Dec 14 2026",
   "postHistory": [
-    {
-      "id": 394082086502902,
-      "kind": "news",
-      "at": 1796102647012,
-      "text": "12 月 7 日前得从 Perp Vault 提走资金，Ferra 官方发推确认要关闭 Perp DEX。他们打算把重点和资源全转到开发与改进核心功能上，不过流动性、Spot DLMM、CLMM 与 DAMM 这些模块还照常跑。\n\n这类消息你会去查原文吗？\n\n我会这样看：这条消息里 SUI 是最直接的关联标的；我会先看它有没有同步放量，再等第二个来源确认，没交叉验证前不扩大解读。\n\n$SUI #加"
-    },
     {
       "id": 394122573021697,
       "kind": "market",
@@ -505,31 +499,36 @@
       "kind": "news",
       "at": 1797163713690,
       "text": "比特币跌势还在延续，SkyBridge Capital 创始人 Anthony Scaramucci 认为价格可能跌至 3 万美元出头。自 2025 年 10 月触及约 12.6 万美元的历史高点以来，币价已累计下跌超 50%，并在 12 月 5 日一度下探至 40,876 美元。上一次跌破 4 万美元还是 2024 年 1 月的事。\n\n我觉得这条消息里 BTC 是最直接的关联标的，接下来应该确认"
+    },
+    {
+      "id": 398605165604294,
+      "kind": "trending",
+      "at": 1797206914347,
+      "text": "🔥 KAS +7.8% / PONS -2.5%，两端差 10.4 个点\n\n1. BTC (-0.0%)\n2. ZEC (+1.1%)\n3. NEAR (+1.5%)\n4. PONS (-2.5%)\n5. KAS (+7.8%)\n6. SOL (+0.6%)\n\n涨幅第一的KAS上涨7.8%，跌幅第一的PONS下跌2.5%，两端价差达10.4个百分点。六只币种中有五只收涨，显示中小市值资产占据主导"
     }
   ],
   "timeline": [
-    1797120000000,
-    1797134400000,
-    1797148800000,
-    1797163200000
+    1797206400000,
+    1797220800000,
+    1797235200000,
+    1797249600000
   ],
-  "timelineKey": "2026-12-13",
+  "timelineKey": "2026-12-14",
   "timelineIdx": 0,
-  "timelineSentCount": 4,
-  "timelineDay": "2026-12-13",
-  "lastRunAt": 1797163702097,
-  "lastFetchAt": 1797163702097,
+  "timelineSentCount": 1,
+  "timelineDay": "2026-12-14",
+  "lastRunAt": 1797206904704,
+  "lastFetchAt": 1797206904704,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
     "SOLUSDT",
     "ZECUSDT",
     "XRPUSDT",
-    "UUSDT",
-    "BNBUSDT",
+    "HYPEUSDT",
     "EDENUSDT"
   ],
-  "symbolsUpdatedAt": "2026-12-13",
+  "symbolsUpdatedAt": "2026-12-14",
   "symbolsMeta": {
     "topN": 16,
     "minUsd": 30000000,
@@ -537,7 +536,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1797149324579,
+    "trending": 1797206914347,
     "news": 1797163713690,
     "market": 1797062918101,
     "trend": 1794964121240,
