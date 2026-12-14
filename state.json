@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trend_ETH_2026-11-17",
     "trending_2026-11-17_BP_SOL_BTC_TAO_AERO_PENGU",
     "trend_BNB_2026-11-17",
     "trend_NEAR_2026-11-17",
@@ -199,19 +198,14 @@
     "foresight_119980",
     "trending_2026-12-13_PENGU_BTW_BTC_PONS_PEPE_PUMP",
     "news_1rt2g56",
-    "trending_2026-12-14_BTC_ZEC_NEAR_PONS_KAS_SOL"
+    "trending_2026-12-14_BTC_ZEC_NEAR_PONS_KAS_SOL",
+    "foresight_119999"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797206914347,
-  "todayPosted": 1,
+  "lastPostAt": 1797221359263,
+  "todayPosted": 2,
   "todayKey": "Mon Dec 14 2026",
   "postHistory": [
-    {
-      "id": 394122573021697,
-      "kind": "market",
-      "at": 1796112531402,
-      "text": "📊 $EUL 30 分钟涨 8.8%\n买盘明显比刚才积极了，现在 1.452，成交量放大到 2.9 倍。\n\n短时间拉了 8.8%，量也跟着放出来，这种齐头并进的样子说明买盘不是零零散散的。不过就这几十分钟的事，先别急着下结论。\n\n我的判断：EUL 这波涨 8.8%，量比 2.9x；我先盯 1.452 附近的量价能不能延续，没确认前不把单点波动当信号。\n\n这波拉升挺干脆，就是不知道能撑多久\n\n这种"
-    },
     {
       "id": 394181542442577,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1797206914347,
       "text": "🔥 KAS +7.8% / PONS -2.5%，两端差 10.4 个点\n\n1. BTC (-0.0%)\n2. ZEC (+1.1%)\n3. NEAR (+1.5%)\n4. PONS (-2.5%)\n5. KAS (+7.8%)\n6. SOL (+0.6%)\n\n涨幅第一的KAS上涨7.8%，跌幅第一的PONS下跌2.5%，两端价差达10.4个百分点。六只币种中有五只收涨，显示中小市值资产占据主导"
+    },
+    {
+      "id": 398664331838128,
+      "kind": "news",
+      "at": 1797221359263,
+      "text": "Blockstream 在 Liquid Network 测试网开放了 Simplicity Lending 应用。这是一款基于 Simplicity 智能合约的点对点借贷工具，支持用户以 LBTC 作为抵押品借入 USDT。借款人能自行设定借款金额、费用及贷款期限，并将 LBTC 转入合约作为超额抵押，贷款人则直接从钱包挑选合适的借款要约出资。每笔贷款都是独立合约，互不影响。\n\n我看这条消息应该"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-14",
   "timelineIdx": 0,
-  "timelineSentCount": 1,
+  "timelineSentCount": 2,
   "timelineDay": "2026-12-14",
-  "lastRunAt": 1797206904704,
-  "lastFetchAt": 1797206904704,
+  "lastRunAt": 1797221350109,
+  "lastFetchAt": 1797221350109,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -537,7 +537,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1797206914347,
-    "news": 1797163713690,
+    "news": 1797221359263,
     "market": 1797062918101,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
