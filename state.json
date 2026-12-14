@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trend_BNB_2026-11-17",
     "trend_NEAR_2026-11-17",
     "trend_BTC_2026-11-17",
     "trend_ASTER_2026-11-17",
@@ -199,19 +198,14 @@
     "news_1rt2g56",
     "trending_2026-12-14_BTC_ZEC_NEAR_PONS_KAS_SOL",
     "foresight_119999",
-    "trending_2026-12-14_TAIKO_BTC_PI_SOL_KAS_ETH"
+    "trending_2026-12-14_TAIKO_BTC_PI_SOL_KAS_ETH",
+    "news_pcwu5k"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797235729631,
-  "todayPosted": 3,
+  "lastPostAt": 1797250117514,
+  "todayPosted": 4,
   "todayKey": "Mon Dec 14 2026",
   "postHistory": [
-    {
-      "id": 394417551089192,
-      "kind": "trending",
-      "at": 1796184547557,
-      "text": "🔥 BLESS +3.3% / HYPE -4.0%，两端差 7.3 个点\n\n1. WLFI (-0.6%)\n2. EVAA (-0.1%)\n3. HYPE (-4.0%)\n4. BLESS (+3.3%)\n5. PENGU (-3.6%)\n6. TRUMP (+2.7%)\n\n榜首 WLFI 微跌 0.6%，而 HYPE 下跌 4.0%，两端涨跌幅相差 7.3 个百分点。榜单六只代币中四跌两涨，"
-    },
     {
       "id": 394476472694127,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1797235729631,
       "text": "🔥 TAIKO +70.4% / BTC -2.7%，两端差 73.1 个点\n\n1. TAIKO (+70.4%)\n2. BTC (-2.7%)\n3. PI (+10.9%)\n4. SOL (-0.9%)\n5. KAS (+0.6%)\n6. ETH (-0.7%)\n\n榜单首位TAIKO的24小时涨幅达70.4%，与跌幅最大的BTC（-2.7%）形成73.1个百分点的价差。六只上榜币种中四涨两跌，"
+    },
+    {
+      "id": 398782125677200,
+      "kind": "news",
+      "at": 1797250117514,
+      "text": "Wintermute：比特币在4.8万美元附近仍为积累区，或维持区间震荡\n\nPANews 12月14日消息，据多家媒体报道，Wintermute发布市场更新称，比特币本周收盘约4.76万美元，结束了连续九周下跌；同期美国现货比特币ETF录得5.71亿美元净流入，结束此前连续六周累计约78亿美元的资金流出，为10月23日以来首次单周净流入。Wintermute表示，其继续将4.8万美元附近视为积累区"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-14",
   "timelineIdx": 0,
-  "timelineSentCount": 3,
+  "timelineSentCount": 4,
   "timelineDay": "2026-12-14",
-  "lastRunAt": 1797235720172,
-  "lastFetchAt": 1797235720172,
+  "lastRunAt": 1797250106320,
+  "lastFetchAt": 1797250106320,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -537,7 +537,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1797235729631,
-    "news": 1797221359263,
+    "news": 1797250117514,
     "market": 1797062918101,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
