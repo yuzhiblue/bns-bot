@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trending_2026-11-17_BP_SOL_BTC_TAO_AERO_PENGU",
     "trend_BNB_2026-11-17",
     "trend_NEAR_2026-11-17",
     "trend_BTC_2026-11-17",
@@ -199,19 +198,14 @@
     "trending_2026-12-13_PENGU_BTW_BTC_PONS_PEPE_PUMP",
     "news_1rt2g56",
     "trending_2026-12-14_BTC_ZEC_NEAR_PONS_KAS_SOL",
-    "foresight_119999"
+    "foresight_119999",
+    "trending_2026-12-14_TAIKO_BTC_PI_SOL_KAS_ETH"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797221359263,
-  "todayPosted": 2,
+  "lastPostAt": 1797235729631,
+  "todayPosted": 3,
   "todayKey": "Mon Dec 14 2026",
   "postHistory": [
-    {
-      "id": 394181542442577,
-      "kind": "news",
-      "at": 1796126928238,
-      "text": "57,800 美元是这轮波动的底部，比特币直接从这儿拉回 6.1万美元上方，自 UTC 午夜以来涨了 2.6%。虽然最近经历了 2022年以来最糟糕单月行情，且 ETF 流出已连续第九天，但这次反弹让不少老玩家重新看到了企稳的迹象。\n\n这事跟你原来的预期差别大吗？\n\n我会这样看：这条消息里 BTC 是最直接的关联标的；我会先看它有没有同步放量，再等第二个来源确认，没交叉验证前不扩大解读。\n\n$BT"
-    },
     {
       "id": 394417551089192,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1797221359263,
       "text": "Blockstream 在 Liquid Network 测试网开放了 Simplicity Lending 应用。这是一款基于 Simplicity 智能合约的点对点借贷工具，支持用户以 LBTC 作为抵押品借入 USDT。借款人能自行设定借款金额、费用及贷款期限，并将 LBTC 转入合约作为超额抵押，贷款人则直接从钱包挑选合适的借款要约出资。每笔贷款都是独立合约，互不影响。\n\n我看这条消息应该"
+    },
+    {
+      "id": 398723192966742,
+      "kind": "trending",
+      "at": 1797235729631,
+      "text": "🔥 TAIKO +70.4% / BTC -2.7%，两端差 73.1 个点\n\n1. TAIKO (+70.4%)\n2. BTC (-2.7%)\n3. PI (+10.9%)\n4. SOL (-0.9%)\n5. KAS (+0.6%)\n6. ETH (-0.7%)\n\n榜单首位TAIKO的24小时涨幅达70.4%，与跌幅最大的BTC（-2.7%）形成73.1个百分点的价差。六只上榜币种中四涨两跌，"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-14",
   "timelineIdx": 0,
-  "timelineSentCount": 2,
+  "timelineSentCount": 3,
   "timelineDay": "2026-12-14",
-  "lastRunAt": 1797221350109,
-  "lastFetchAt": 1797221350109,
+  "lastRunAt": 1797235720172,
+  "lastFetchAt": 1797235720172,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -536,7 +536,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1797206914347,
+    "trending": 1797235729631,
     "news": 1797221359263,
     "market": 1797062918101,
     "trend": 1794964121240,
