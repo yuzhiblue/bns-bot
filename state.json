@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trend_NEAR_2026-11-17",
     "trend_BTC_2026-11-17",
     "trend_ASTER_2026-11-17",
     "trending_2026-11-17_BLESS_BTC_LIT_BP_HYPE_NEAR",
@@ -199,19 +198,14 @@
     "trending_2026-12-14_BTC_ZEC_NEAR_PONS_KAS_SOL",
     "foresight_119999",
     "trending_2026-12-14_TAIKO_BTC_PI_SOL_KAS_ETH",
-    "news_pcwu5k"
+    "news_pcwu5k",
+    "trending_2026-12-15_BTC_ZEC_STRK_TAO_PENGU_SOL"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797250117514,
-  "todayPosted": 4,
-  "todayKey": "Mon Dec 14 2026",
+  "lastPostAt": 1797293323556,
+  "todayPosted": 1,
+  "todayKey": "Tue Dec 15 2026",
   "postHistory": [
-    {
-      "id": 394476472694127,
-      "kind": "news",
-      "at": 1796198932708,
-      "text": "币安通过23444笔小额比特币转账向北朝鲜黑客送达法庭命令\n\nCoinDesk 追踪了 23,444 个带有法律通知的地址，发现 94% 已经空了。另外 19 人仍持有 10 月份被盗的价值约 11 亿美元的比特币。\n\n我会这样看：这条消息里 BTC 是最直接的关联标的；我会先看它有没有同步放量，再等第二个来源确认，没交叉验证前不扩大解读。\n\n这条消息会改变你原来的判断吗？\n\n$BTC #加密资讯"
-    },
     {
       "id": 394535380417783,
       "kind": "trending",
@@ -505,30 +499,41 @@
       "kind": "news",
       "at": 1797250117514,
       "text": "Wintermute：比特币在4.8万美元附近仍为积累区，或维持区间震荡\n\nPANews 12月14日消息，据多家媒体报道，Wintermute发布市场更新称，比特币本周收盘约4.76万美元，结束了连续九周下跌；同期美国现货比特币ETF录得5.71亿美元净流入，结束此前连续六周累计约78亿美元的资金流出，为10月23日以来首次单周净流入。Wintermute表示，其继续将4.8万美元附近视为积累区"
+    },
+    {
+      "id": 398959097641265,
+      "kind": "trending",
+      "at": 1797293323556,
+      "text": "🔥 STRK +10.0% / ZEC -12.4%，两端差 22.4 个点\n\n1. BTC (-3.9%)\n2. ZEC (-12.4%)\n3. STRK (+10.0%)\n4. TAO (-2.7%)\n5. PENGU (-7.1%)\n6. SOL (-2.8%)\n\nStarknet(STRK) 24h上涨10.0%，与下跌12.4%的Zcash(ZEC)形成22.4个百分点的价差对比。榜单"
     }
   ],
   "timeline": [
-    1797206400000,
-    1797220800000,
-    1797235200000,
-    1797249600000
+    1797292800000,
+    1797307200000,
+    1797321600000,
+    1797336000000
   ],
-  "timelineKey": "2026-12-14",
+  "timelineKey": "2026-12-15",
   "timelineIdx": 0,
-  "timelineSentCount": 4,
-  "timelineDay": "2026-12-14",
-  "lastRunAt": 1797250106320,
-  "lastFetchAt": 1797250106320,
+  "timelineSentCount": 1,
+  "timelineDay": "2026-12-15",
+  "lastRunAt": 1797293307397,
+  "lastFetchAt": 1797293307397,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
     "SOLUSDT",
     "ZECUSDT",
     "XRPUSDT",
+    "NVDABUSDT",
     "HYPEUSDT",
-    "EDENUSDT"
+    "EDENUSDT",
+    "BNBUSDT",
+    "NEARUSDT",
+    "UUSDT",
+    "INITUSDT"
   ],
-  "symbolsUpdatedAt": "2026-12-14",
+  "symbolsUpdatedAt": "2026-12-15",
   "symbolsMeta": {
     "topN": 16,
     "minUsd": 30000000,
@@ -536,7 +541,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1797235729631,
+    "trending": 1797293323556,
     "news": 1797250117514,
     "market": 1797062918101,
     "trend": 1794964121240,
