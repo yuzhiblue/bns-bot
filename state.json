@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trending_2026-11-17_BLESS_BTC_LIT_BP_HYPE_NEAR",
     "movers_2026-11-17_HYPE_ZEC",
     "trend_XRP_2026-11-17",
     "trend_NVDAB_2026-11-17",
@@ -199,19 +198,14 @@
     "news_pcwu5k",
     "trending_2026-12-15_BTC_ZEC_STRK_TAO_PENGU_SOL",
     "foresight_120084",
-    "trending_2026-12-15_BTC_SOL_ZEC_SUI_STRK_PI"
+    "trending_2026-12-15_BTC_SOL_ZEC_SUI_STRK_PI",
+    "foresight_120123"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797322121109,
-  "todayPosted": 3,
+  "lastPostAt": 1797336515917,
+  "todayPosted": 4,
   "todayKey": "Tue Dec 15 2026",
   "postHistory": [
-    {
-      "id": 394771324353958,
-      "kind": "trending",
-      "at": 1796270917968,
-      "text": "🔥 MEME +113.4% / APE -20.5%，两端差 133.9 个点\n\n1. PENGU (+1.6%)\n2. MEME (+113.4%)\n3. APE (-20.5%)\n4. RIVER (+51.5%)\n5. FIGHT (+1.1%)\n\n榜单中MEME上涨113.4%与APE下跌20.5%形成强烈反差，两端相差133.9个百分点。五个席位中四枚代币录得正收益，仅APE处于负增"
-    },
     {
       "id": 394830300168099,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1797322121109,
       "text": "🔥 STRK +11.1% / PI -13.6%，两端差 24.7 个点\n\n1. BTC (-6.7%)\n2. SOL (-4.7%)\n3. ZEC (-12.7%)\n4. SUI (-7.6%)\n5. STRK (+11.1%)\n6. PI (-13.6%)\n\nSTarknet(STRK) 24h 上涨 11.1%，而 Pi Network(PI) 下跌 13.6%，两端涨跌幅相差 24.7"
+    },
+    {
+      "id": 399136013580023,
+      "kind": "news",
+      "at": 1797336515917,
+      "text": "GoPlus 提醒微软 IIS 及 .NET Framework 出了个 CVSS 9.8 的高危漏洞组合，已经有在野利用了。这个 CVE-2026-142748 是 .NET Framework 上的远程代码执行问题，默认配置就可能中招，光更新 .NET 还修不干净，得装 12 月 10 日 Windows 更新才行。现在活跃利用行为都出来了，跑着相关服务的节点最好去查查日志，别等黑客动手了再慌"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-15",
   "timelineIdx": 0,
-  "timelineSentCount": 3,
+  "timelineSentCount": 4,
   "timelineDay": "2026-12-15",
-  "lastRunAt": 1797322111025,
-  "lastFetchAt": 1797322111025,
+  "lastRunAt": 1797336507039,
+  "lastFetchAt": 1797336507039,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -542,7 +542,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1797322121109,
-    "news": 1797307738303,
+    "news": 1797336515917,
     "market": 1797062918101,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
