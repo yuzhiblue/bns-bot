@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trend_BTC_2026-11-17",
     "trend_ASTER_2026-11-17",
     "trending_2026-11-17_BLESS_BTC_LIT_BP_HYPE_NEAR",
     "movers_2026-11-17_HYPE_ZEC",
@@ -199,19 +198,14 @@
     "foresight_119999",
     "trending_2026-12-14_TAIKO_BTC_PI_SOL_KAS_ETH",
     "news_pcwu5k",
-    "trending_2026-12-15_BTC_ZEC_STRK_TAO_PENGU_SOL"
+    "trending_2026-12-15_BTC_ZEC_STRK_TAO_PENGU_SOL",
+    "foresight_120084"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797293323556,
-  "todayPosted": 1,
+  "lastPostAt": 1797307738303,
+  "todayPosted": 2,
   "todayKey": "Tue Dec 15 2026",
   "postHistory": [
-    {
-      "id": 394535380417783,
-      "kind": "trending",
-      "at": 1796213314479,
-      "text": "🔥 MEME +174.6% / MON +3.1%，两端差 171.5 个点\n\n1. MEME (+174.6%)\n2. MON (+3.1%)\n3. BLESS (+5.1%)\n4. EVAA (+48.1%)\n5. FIGHT (+97.3%)\n\nMEME 24小时涨幅达174.6%，而 MON 仅上涨3.1%，两者价差171.5个百分点。榜单前5名均实现正收益，无币种下跌。MEME、FI"
-    },
     {
       "id": 394712379880639,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1797293323556,
       "text": "🔥 STRK +10.0% / ZEC -12.4%，两端差 22.4 个点\n\n1. BTC (-3.9%)\n2. ZEC (-12.4%)\n3. STRK (+10.0%)\n4. TAO (-2.7%)\n5. PENGU (-7.1%)\n6. SOL (-2.8%)\n\nStarknet(STRK) 24h上涨10.0%，与下跌12.4%的Zcash(ZEC)形成22.4个百分点的价差对比。榜单"
+    },
+    {
+      "id": 399018140477154,
+      "kind": "news",
+      "at": 1797307738303,
+      "text": "Coinspect 创始人 Juliano Rizzo 披露的 NDSS 论文显示，研究团队从超过 100 亿个 ECDSA、Schnorr 和 EdDSA 签名中恢复了约 41 万个私钥，涉及约 660 万美元加密资产。数据显示 98% 的暴露价值集中在 678 个比特币 Taproot 密钥上，受影响链包括比特币、以太坊、Solana 和 Cardano，相关 nonce 偏差与 Ledger"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-15",
   "timelineIdx": 0,
-  "timelineSentCount": 1,
+  "timelineSentCount": 2,
   "timelineDay": "2026-12-15",
-  "lastRunAt": 1797293307397,
-  "lastFetchAt": 1797293307397,
+  "lastRunAt": 1797307725993,
+  "lastFetchAt": 1797307725993,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -542,7 +542,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1797293323556,
-    "news": 1797250117514,
+    "news": 1797307738303,
     "market": 1797062918101,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
