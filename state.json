@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trend_ASTER_2026-11-17",
     "trending_2026-11-17_BLESS_BTC_LIT_BP_HYPE_NEAR",
     "movers_2026-11-17_HYPE_ZEC",
     "trend_XRP_2026-11-17",
@@ -199,19 +198,14 @@
     "trending_2026-12-14_TAIKO_BTC_PI_SOL_KAS_ETH",
     "news_pcwu5k",
     "trending_2026-12-15_BTC_ZEC_STRK_TAO_PENGU_SOL",
-    "foresight_120084"
+    "foresight_120084",
+    "trending_2026-12-15_BTC_SOL_ZEC_SUI_STRK_PI"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797307738303,
-  "todayPosted": 2,
+  "lastPostAt": 1797322121109,
+  "todayPosted": 3,
   "todayKey": "Tue Dec 15 2026",
   "postHistory": [
-    {
-      "id": 394712379880639,
-      "kind": "news",
-      "at": 1796256527219,
-      "text": "纳斯达克上市公司GameSquare刚披露，他们卖掉了97%的以太坊持仓，套现约1930万美元。这笔钱是他们在2026年10月1日至11月16日期间，以平均约2050美元的价格卖出约9413枚ETH换来的。拿这笔钱还了1050万美元的以太坊抵押本票后，剩余本金只剩下约27万美元。CEO Justin Kenna直接说链上收益环境变了，近期回报没达到最初预期，接下来公司打算转去做波动更低的现金和稳定"
-    },
     {
       "id": 394771324353958,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1797307738303,
       "text": "Coinspect 创始人 Juliano Rizzo 披露的 NDSS 论文显示，研究团队从超过 100 亿个 ECDSA、Schnorr 和 EdDSA 签名中恢复了约 41 万个私钥，涉及约 660 万美元加密资产。数据显示 98% 的暴露价值集中在 678 个比特币 Taproot 密钥上，受影响链包括比特币、以太坊、Solana 和 Cardano，相关 nonce 偏差与 Ledger"
+    },
+    {
+      "id": 399077052526465,
+      "kind": "trending",
+      "at": 1797322121109,
+      "text": "🔥 STRK +11.1% / PI -13.6%，两端差 24.7 个点\n\n1. BTC (-6.7%)\n2. SOL (-4.7%)\n3. ZEC (-12.7%)\n4. SUI (-7.6%)\n5. STRK (+11.1%)\n6. PI (-13.6%)\n\nSTarknet(STRK) 24h 上涨 11.1%，而 Pi Network(PI) 下跌 13.6%，两端涨跌幅相差 24.7"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-15",
   "timelineIdx": 0,
-  "timelineSentCount": 2,
+  "timelineSentCount": 3,
   "timelineDay": "2026-12-15",
-  "lastRunAt": 1797307725993,
-  "lastFetchAt": 1797307725993,
+  "lastRunAt": 1797322111025,
+  "lastFetchAt": 1797322111025,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -541,7 +541,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1797293323556,
+    "trending": 1797322121109,
     "news": 1797307738303,
     "market": 1797062918101,
     "trend": 1794964121240,
