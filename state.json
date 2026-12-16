@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trend_NVDAB_2026-11-17",
     "trend_HYPE_2026-11-17",
     "trending_2026-11-17_BP_SOL_BTC_ZEC_EVAA_NEAR",
     "movers_2026-11-17_ZEC_XMR",
@@ -199,19 +198,14 @@
     "trending_2026-12-15_BTC_SOL_ZEC_SUI_STRK_PI",
     "foresight_120123",
     "trending_2026-12-16_PENGU_PEARL_PI_LIT_MON",
-    "news_6etg8e"
+    "news_6etg8e",
+    "trending_2026-12-16_BTC_LIT_ZEC_PONS_AAVE_AVAX"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797394129825,
-  "todayPosted": 2,
+  "lastPostAt": 1797408548781,
+  "todayPosted": 3,
   "todayKey": "Wed Dec 16 2026",
   "postHistory": [
-    {
-      "id": 395066302017514,
-      "kind": "news",
-      "at": 1796342933994,
-      "text": "Mantle 公布了后量子安全路线图，计划分四个阶段加固控制合约升级的多签机制。前两个阶段重点在于密钥管理与轮换，以及为升级设置延迟和紧急响应机制。后续动作包括引入需同时具备传统签名与后量子签名的混合签名者，并在钱包、硬件和经审计的验证器就绪后，改为仅使用后量子签名。官方表示，当前使用的密码学可抵御所有已知的实际攻击，优先加固自身可控的部分，其余部分将与以太坊同步推进。\n\n你觉得市场把这事儿反应到"
-    },
     {
       "id": 395125234027749,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1797394129825,
       "text": "DRW 的 Don Wilson 公开质疑了 Hyperliquid 的机制，他认为平台公开展示持仓及抵押品信息，导致大额仓位在流动性不足时容易被针对性交易并触发强制平仓。他还指出，Hyperliquid 允许交易者通过竞价提前获取订单数据，这一做法不符合美国监管要求。\n\n我看这条消息里 HYPE 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n对"
+    },
+    {
+      "id": 399431060199181,
+      "kind": "trending",
+      "at": 1797408548781,
+      "text": "🔥 LIT +12.3% / ZEC -1.0%，两端差 13.4 个点\n\n1. BTC (+0.9%)\n2. LIT (+12.3%)\n3. ZEC (-1.0%)\n4. PONS (+12.1%)\n5. AAVE (+1.2%)\n6. AVAX (+2.8%)\n\nLighter（LIT）24h上涨12.3%，而Zcash（ZEC）下跌1.0%，两者涨幅差距达13.4个百分点。榜单中6个币种里"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-16",
   "timelineIdx": 0,
-  "timelineSentCount": 2,
+  "timelineSentCount": 3,
   "timelineDay": "2026-12-16",
-  "lastRunAt": 1797394115435,
-  "lastFetchAt": 1797394115435,
+  "lastRunAt": 1797408539888,
+  "lastFetchAt": 1797408539888,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -543,7 +543,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1797379723488,
+    "trending": 1797408548781,
     "news": 1797394129825,
     "market": 1797062918101,
     "trend": 1794964121240,
