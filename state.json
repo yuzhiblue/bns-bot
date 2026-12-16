@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trend_HYPE_2026-11-17",
     "trending_2026-11-17_BP_SOL_BTC_ZEC_EVAA_NEAR",
     "movers_2026-11-17_ZEC_XMR",
     "trend_MUB_2026-11-17",
@@ -199,19 +198,14 @@
     "foresight_120123",
     "trending_2026-12-16_PENGU_PEARL_PI_LIT_MON",
     "news_6etg8e",
-    "trending_2026-12-16_BTC_LIT_ZEC_PONS_AAVE_AVAX"
+    "trending_2026-12-16_BTC_LIT_ZEC_PONS_AAVE_AVAX",
+    "news_1lch8vu"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797408548781,
-  "todayPosted": 3,
+  "lastPostAt": 1797422915060,
+  "todayPosted": 4,
   "todayKey": "Wed Dec 16 2026",
   "postHistory": [
-    {
-      "id": 395125234027749,
-      "kind": "trending",
-      "at": 1796357321691,
-      "text": "🔥 QRL +39.2% / EVAA -85.5%，两端差 124.6 个点\n\n1. QRL (+39.2%)\n2. BTC (-12.4%)\n3. ZEC (+17.3%)\n4. QTC (+25.3%)\n5. EVAA (-85.5%)\n6. STRK (+33.0%)\n\nQuantum Resistant Ledger 24小时上涨39.2%，与跌幅榜首的 EVAA Protocol 下"
-    },
     {
       "id": 395184194976145,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1797408548781,
       "text": "🔥 LIT +12.3% / ZEC -1.0%，两端差 13.4 个点\n\n1. BTC (+0.9%)\n2. LIT (+12.3%)\n3. ZEC (-1.0%)\n4. PONS (+12.1%)\n5. AAVE (+1.2%)\n6. AVAX (+2.8%)\n\nLighter（LIT）24h上涨12.3%，而Zcash（ZEC）下跌1.0%，两者涨幅差距达13.4个百分点。榜单中6个币种里"
+    },
+    {
+      "id": 399489904487910,
+      "kind": "news",
+      "at": 1797422915060,
+      "text": "1.5 万枚 wBETH（约合 2200 万美元）已从币安转出。资金经过两个地址中转，最终落入疑似“1011 内幕巨鲸”代理人 Garrett Jin 的多签钱包 (0x8Ba4…9B64)。消息显示，Garrett Jin 可能正用这笔钱买入 ETH。\n\n照我看来这条消息里 ETH 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n有人看到原文了吗"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-16",
   "timelineIdx": 0,
-  "timelineSentCount": 3,
+  "timelineSentCount": 4,
   "timelineDay": "2026-12-16",
-  "lastRunAt": 1797408539888,
-  "lastFetchAt": 1797408539888,
+  "lastRunAt": 1797422905668,
+  "lastFetchAt": 1797422905668,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -544,7 +544,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1797408548781,
-    "news": 1797394129825,
+    "news": 1797422915060,
     "market": 1797062918101,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
