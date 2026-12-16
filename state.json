@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "movers_2026-11-17_HYPE_ZEC",
     "trend_XRP_2026-11-17",
     "trend_NVDAB_2026-11-17",
     "trend_HYPE_2026-11-17",
@@ -199,19 +198,14 @@
     "trending_2026-12-15_BTC_ZEC_STRK_TAO_PENGU_SOL",
     "foresight_120084",
     "trending_2026-12-15_BTC_SOL_ZEC_SUI_STRK_PI",
-    "foresight_120123"
+    "foresight_120123",
+    "trending_2026-12-16_PENGU_PEARL_PI_LIT_MON"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797336515917,
-  "todayPosted": 4,
-  "todayKey": "Tue Dec 15 2026",
+  "lastPostAt": 1797379723488,
+  "todayPosted": 1,
+  "todayKey": "Wed Dec 16 2026",
   "postHistory": [
-    {
-      "id": 394830300168099,
-      "kind": "news",
-      "at": 1796285316362,
-      "text": "Solana 协议开发者将在 2027年3月31日前 把后量子资产安全技术引入主网。Solana 表示，开发者今年一直在全天候推进向新的面向未来的签名方案过渡，并依据 NSA 及科技行业的指引加快了时间表。包括 Anza 和 Firedancer 在内的核心协议团队自 10 月以来一直运行带后量子签名的测试集群，以确保 2027 年一季度末前完成由后量子密码学提供的保护。\n\n这类消息你会马上调整关"
-    },
     {
       "id": 394889321170960,
       "kind": "trending",
@@ -505,35 +499,43 @@
       "kind": "news",
       "at": 1797336515917,
       "text": "GoPlus 提醒微软 IIS 及 .NET Framework 出了个 CVSS 9.8 的高危漏洞组合，已经有在野利用了。这个 CVE-2026-142748 是 .NET Framework 上的远程代码执行问题，默认配置就可能中招，光更新 .NET 还修不干净，得装 12 月 10 日 Windows 更新才行。现在活跃利用行为都出来了，跑着相关服务的节点最好去查查日志，别等黑客动手了再慌"
+    },
+    {
+      "id": 399312991819085,
+      "kind": "trending",
+      "at": 1797379723488,
+      "text": "🔥 PEARL +8.8% / PI -6.1%，两端差 14.9 个点\n\n1. PENGU (+1.6%)\n2. PEARL (+8.8%)\n3. PI (-6.1%)\n4. LIT (+8.3%)\n5. MON (-0.2%)\n\nPEARL与LIT领涨分别达+8.8%与+8.3%，PI领跌达-6.1%，两端价差达14.9个百分点。榜单前五名中三只上涨、两只下跌，涨跌比3:2。上榜币种均为中小"
     }
   ],
   "timeline": [
-    1797292800000,
-    1797307200000,
-    1797321600000,
-    1797336000000
+    1797379200000,
+    1797393600000,
+    1797408000000,
+    1797422400000
   ],
-  "timelineKey": "2026-12-15",
+  "timelineKey": "2026-12-16",
   "timelineIdx": 0,
-  "timelineSentCount": 4,
-  "timelineDay": "2026-12-15",
-  "lastRunAt": 1797336507039,
-  "lastFetchAt": 1797336507039,
+  "timelineSentCount": 1,
+  "timelineDay": "2026-12-16",
+  "lastRunAt": 1797379707767,
+  "lastFetchAt": 1797379707767,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
     "SOLUSDT",
     "ZECUSDT",
     "XRPUSDT",
-    "NVDABUSDT",
-    "HYPEUSDT",
-    "EDENUSDT",
     "BNBUSDT",
     "NEARUSDT",
-    "UUSDT",
-    "INITUSDT"
+    "EDENUSDT",
+    "DOGEUSDT",
+    "NVDABUSDT",
+    "STRKUSDT",
+    "HYPEUSDT",
+    "TRXUSDT",
+    "ENAUSDT"
   ],
-  "symbolsUpdatedAt": "2026-12-15",
+  "symbolsUpdatedAt": "2026-12-16",
   "symbolsMeta": {
     "topN": 16,
     "minUsd": 30000000,
@@ -541,7 +543,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1797322121109,
+    "trending": 1797379723488,
     "news": 1797336515917,
     "market": 1797062918101,
     "trend": 1794964121240,
