@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trending_2026-11-17_BP_SOL_BTC_ZEC_EVAA_NEAR",
     "movers_2026-11-17_ZEC_XMR",
     "trend_MUB_2026-11-17",
     "trending_2026-11-17_GATO_BP_BTC_SOL_PEARL_INJ",
@@ -199,19 +198,14 @@
     "trending_2026-12-16_PENGU_PEARL_PI_LIT_MON",
     "news_6etg8e",
     "trending_2026-12-16_BTC_LIT_ZEC_PONS_AAVE_AVAX",
-    "news_1lch8vu"
+    "news_1lch8vu",
+    "trending_2026-12-17_ZEC_SOL_BTC_XRP_STRK_VVV"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797422915060,
-  "todayPosted": 4,
-  "todayKey": "Wed Dec 16 2026",
+  "lastPostAt": 1797466144165,
+  "todayPosted": 1,
+  "todayKey": "Thu Dec 17 2026",
   "postHistory": [
-    {
-      "id": 395184194976145,
-      "kind": "news",
-      "at": 1796371716501,
-      "text": "深圳创投机构国雄资本董事长姚尚坤透露，公司今年初已减持超 90% 的 BTC 及 ETH。他认为 AI 与量子计算加速融合可能在未来两年冲击私钥加密体系，近期加密市场承压也受到流动性收紧及高杠杆爆仓等因素影响。要知道国雄资本此前还在 2025 年 7 月表示将全面进军 Web3 与加密资产领域，并已获批总额 2 亿元的专项预算用于未来三年发展相关业务及进行加密资产投资。\n\n如果是你在盯这个方向，接"
-    },
     {
       "id": 395243201171246,
       "kind": "trending",
@@ -505,20 +499,26 @@
       "kind": "news",
       "at": 1797422915060,
       "text": "1.5 万枚 wBETH（约合 2200 万美元）已从币安转出。资金经过两个地址中转，最终落入疑似“1011 内幕巨鲸”代理人 Garrett Jin 的多签钱包 (0x8Ba4…9B64)。消息显示，Garrett Jin 可能正用这笔钱买入 ETH。\n\n照我看来这条消息里 ETH 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n有人看到原文了吗"
+    },
+    {
+      "id": 399666970946453,
+      "kind": "trending",
+      "at": 1797466144165,
+      "text": "🔥 VVV +7.5% / STRK -10.7%，两端差 18.2 个点\n\n1. ZEC (+5.7%)\n2. SOL (-1.3%)\n3. BTC (-0.6%)\n4. XRP (-1.1%)\n5. STRK (-10.7%)\n6. VVV (+7.5%)\n\nVVV +7.5% 与 STRK -10.7% 的两端价差 18.2 个百分点。6 个币种中 2 涨 4 跌，主流币 BTC 与 SO"
     }
   ],
   "timeline": [
-    1797379200000,
-    1797393600000,
-    1797408000000,
-    1797422400000
+    1797465600000,
+    1797480000000,
+    1797494400000,
+    1797508800000
   ],
-  "timelineKey": "2026-12-16",
+  "timelineKey": "2026-12-17",
   "timelineIdx": 0,
-  "timelineSentCount": 4,
-  "timelineDay": "2026-12-16",
-  "lastRunAt": 1797422905668,
-  "lastFetchAt": 1797422905668,
+  "timelineSentCount": 1,
+  "timelineDay": "2026-12-17",
+  "lastRunAt": 1797466130627,
+  "lastFetchAt": 1797466130627,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -527,15 +527,12 @@
     "XRPUSDT",
     "BNBUSDT",
     "NEARUSDT",
-    "EDENUSDT",
-    "DOGEUSDT",
     "NVDABUSDT",
-    "STRKUSDT",
-    "HYPEUSDT",
     "TRXUSDT",
+    "HYPEUSDT",
     "ENAUSDT"
   ],
-  "symbolsUpdatedAt": "2026-12-16",
+  "symbolsUpdatedAt": "2026-12-17",
   "symbolsMeta": {
     "topN": 16,
     "minUsd": 30000000,
@@ -543,7 +540,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1797408548781,
+    "trending": 1797466144165,
     "news": 1797422915060,
     "market": 1797062918101,
     "trend": 1794964121240,
