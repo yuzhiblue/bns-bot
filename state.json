@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "movers_2026-11-17_ZEC_XMR",
     "trend_MUB_2026-11-17",
     "trending_2026-11-17_GATO_BP_BTC_SOL_PEARL_INJ",
     "movers_2026-11-17_ZEC_HYPE",
@@ -199,19 +198,14 @@
     "news_6etg8e",
     "trending_2026-12-16_BTC_LIT_ZEC_PONS_AAVE_AVAX",
     "news_1lch8vu",
-    "trending_2026-12-17_ZEC_SOL_BTC_XRP_STRK_VVV"
+    "trending_2026-12-17_ZEC_SOL_BTC_XRP_STRK_VVV",
+    "foresight_120282"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797466144165,
-  "todayPosted": 1,
+  "lastPostAt": 1797480518527,
+  "todayPosted": 2,
   "todayKey": "Thu Dec 17 2026",
   "postHistory": [
-    {
-      "id": 395243201171246,
-      "kind": "trending",
-      "at": 1796386122272,
-      "text": "🔥 NEAR +3.0% / EVAA -59.5%，两端差 62.5 个点\n\n1. BTC (-3.1%)\n2. EVAA (-59.5%)\n3. STRK (+2.0%)\n4. NEAR (+3.0%)\n5. QTC (-31.2%)\n6. ETH (+2.7%)\n\nNEAR Protocol 上涨 3.0% 与 EVAA Protocol 下跌 59.5%，两者涨跌极差达 62.5 个百分"
-    },
     {
       "id": 395420256029421,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1797466144165,
       "text": "🔥 VVV +7.5% / STRK -10.7%，两端差 18.2 个点\n\n1. ZEC (+5.7%)\n2. SOL (-1.3%)\n3. BTC (-0.6%)\n4. XRP (-1.1%)\n5. STRK (-10.7%)\n6. VVV (+7.5%)\n\nVVV +7.5% 与 STRK -10.7% 的两端价差 18.2 个百分点。6 个币种中 2 涨 4 跌，主流币 BTC 与 SO"
+    },
+    {
+      "id": 399725848207702,
+      "kind": "news",
+      "at": 1797480518527,
+      "text": "最高人民法院发布依法惩处洗钱犯罪典型案例，案例六涉及利用虚拟货币洗钱。被告人郝某在 2017 年至 2023 年间利用职务便利收受比特币等虚拟货币，折合人民币 740 余万元。他通过他人账户变卖并套现 700 余万元，用于购房和还债，最终被北京市第二中级人民法院判处有期徒刑十一年，罚金 130 万元。官方案例把加密货币洗钱路径定得这么细，监管层面的风控逻辑算是彻底清晰了。\n\n我觉得这条消息里 BT"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-17",
   "timelineIdx": 0,
-  "timelineSentCount": 1,
+  "timelineSentCount": 2,
   "timelineDay": "2026-12-17",
-  "lastRunAt": 1797466130627,
-  "lastFetchAt": 1797466130627,
+  "lastRunAt": 1797480507571,
+  "lastFetchAt": 1797480507571,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -541,7 +541,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1797466144165,
-    "news": 1797422915060,
+    "news": 1797480518527,
     "market": 1797062918101,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
