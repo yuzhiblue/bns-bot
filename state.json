@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trending_2026-11-17_GATO_BP_BTC_SOL_PEARL_INJ",
     "movers_2026-11-17_ZEC_HYPE",
     "trend_UNI_2026-11-18",
     "trend_ASTER_2026-11-18",
@@ -199,19 +198,14 @@
     "news_1lch8vu",
     "trending_2026-12-17_ZEC_SOL_BTC_XRP_STRK_VVV",
     "foresight_120282",
-    "trending_2026-12-17_GEN_BTC_HYPE_NOT_TAO_SUI"
+    "trending_2026-12-17_GEN_BTC_HYPE_NOT_TAO_SUI",
+    "foresight_120324"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797494924550,
-  "todayPosted": 3,
+  "lastPostAt": 1797509323379,
+  "todayPosted": 4,
   "todayKey": "Thu Dec 17 2026",
   "postHistory": [
-    {
-      "id": 395479092688712,
-      "kind": "trending",
-      "at": 1796443712983,
-      "text": "🔥 QTC +21.4% / SOL -17.4%，两端差 38.8 个点\n\n1. BTC (-15.3%)\n2. SOL (-17.4%)\n3. ZEC (-6.8%)\n4. ALGO (+6.1%)\n5. QTC (+21.4%)\n6. TAO (-17.2%)\n\n榜单中涨幅居首的 QTC 上涨 21.4%，跌幅居首的 SOL 下跌 17.4%，两者价差达 38.8 个百分点。六只上榜币种里"
-    },
     {
       "id": 395538083682697,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1797494924550,
       "text": "🔥 NOT +62.2% / BTC +1.5%，两端差 60.7 个点\n\n1. GEN (+51.3%)\n2. BTC (+1.5%)\n3. HYPE (+2.5%)\n4. NOT (+62.2%)\n5. TAO (+4.1%)\n6. SUI (+2.8%)\n\n榜单内6个币种24小时均为上涨，其中Notcoin（NOT）涨幅最高达+62.2%，而排名榜首的GenLayer（GEN）涨幅为+51"
+    },
+    {
+      "id": 399843832876288,
+      "kind": "news",
+      "at": 1797509323379,
+      "text": "11月25日到现在，那个巨鲸地址向币安充了118.43枚WBTC，价值约532.7万美元。@ai_9684xtpa 监测到他疑似已抛售448.32枚WBTC和10,120.77枚ETH，总金额超3,645万美元。ETH那边四天没动了，资金还是集中在WBTC出货上。\n\n照我看来这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n你们觉"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-17",
   "timelineIdx": 0,
-  "timelineSentCount": 3,
+  "timelineSentCount": 4,
   "timelineDay": "2026-12-17",
-  "lastRunAt": 1797494908183,
-  "lastFetchAt": 1797494908183,
+  "lastRunAt": 1797509304893,
+  "lastFetchAt": 1797509304893,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -541,7 +541,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1797494924550,
-    "news": 1797480518527,
+    "news": 1797509323379,
     "market": 1797062918101,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
