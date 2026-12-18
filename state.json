@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trend_UNI_2026-11-18",
     "trend_ASTER_2026-11-18",
     "trending_2026-11-18_BP_BTC_PEARL_HYPE_SOL_BREV",
     "trend_BNB_2026-11-18",
@@ -199,19 +198,14 @@
     "foresight_120282",
     "trending_2026-12-17_GEN_BTC_HYPE_NOT_TAO_SUI",
     "foresight_120324",
-    "trending_2026-12-18_BTC_VELO_VVV_KNTQ_NATIX_STRK"
+    "trending_2026-12-18_BTC_VELO_VVV_KNTQ_NATIX_STRK",
+    "news_yu6xfe"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797552522898,
-  "todayPosted": 1,
+  "lastPostAt": 1797566918132,
+  "todayPosted": 2,
   "todayKey": "Fri Dec 18 2026",
   "postHistory": [
-    {
-      "id": 395597101350000,
-      "kind": "trending",
-      "at": 1796472523699,
-      "text": "🔥 QTC +29.7% / SOL -16.0%，两端差 45.7 个点\n\n1. BTC (-15.6%)\n2. STRK (+18.0%)\n3. SOL (-16.0%)\n4. HYPE (-9.3%)\n5. ZEC (-13.1%)\n6. QTC (+29.7%)\n\nQTC以+29.7%领涨，而SOL以-16.0%领跌，两端相差45.7个百分点。榜单6个项目中4跌2涨，且由BTC、SOL等"
-    },
     {
       "id": 395774031790086,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1797552522898,
       "text": "🔥 KNTQ +6.1% / VELO -30.0%，两端差 36.1 个点\n\n1. BTC (+1.7%)\n2. VELO (-30.0%)\n3. VVV (+5.4%)\n4. KNTQ (+6.1%)\n5. NATIX (-8.7%)\n6. STRK (+4.7%)\n\n榜首KNTQ 24h上涨6.1%，而跌幅居首的VELO下跌30.0%，两者涨跌幅差距达36.1个百分点。榜单六币中四涨两跌，"
+    },
+    {
+      "id": 400079740988143,
+      "kind": "news",
+      "at": 1797566918132,
+      "text": "越南财政部第165/2026/TT-BTC号通知规定，加密资产交易平台必须公开至少三档最优买卖报价，并每日向越南国家证券委员会报告前一交易日的交易情况。新规涵盖了服务提供商、发行机构及投资者等主体，且明确要求每日向越南国家证券委员会报告前一交易日的交易情况。这些披露要求将于12月18日起正式生效。\n\n我的看法是这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-18",
   "timelineIdx": 0,
-  "timelineSentCount": 1,
+  "timelineSentCount": 2,
   "timelineDay": "2026-12-18",
-  "lastRunAt": 1797552512522,
-  "lastFetchAt": 1797552512522,
+  "lastRunAt": 1797566908050,
+  "lastFetchAt": 1797566908050,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -544,7 +544,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1797552522898,
-    "news": 1797509323379,
+    "news": 1797566918132,
     "market": 1797062918101,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
