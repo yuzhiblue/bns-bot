@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trending_2026-11-18_BP_BTC_PEARL_HYPE_SOL_BREV",
     "trend_BNB_2026-11-18",
     "trend_BTC_2026-11-18",
     "trend_ETH_2026-11-18",
@@ -199,19 +198,14 @@
     "foresight_120324",
     "trending_2026-12-18_BTC_VELO_VVV_KNTQ_NATIX_STRK",
     "news_yu6xfe",
-    "trending_2026-12-18_SOL_MON_EGLD_VVV_HYPE_ZEC"
+    "trending_2026-12-18_SOL_MON_EGLD_VVV_HYPE_ZEC",
+    "foresight_120429"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797581326966,
-  "todayPosted": 3,
+  "lastPostAt": 1797595719321,
+  "todayPosted": 4,
   "todayKey": "Fri Dec 18 2026",
   "postHistory": [
-    {
-      "id": 395833011006590,
-      "kind": "trending",
-      "at": 1796530118803,
-      "text": "🔥 CKB +75.3% / BTC -0.1%，两端差 75.5 个点\n\n1. BTC (-0.1%)\n2. STRK (+65.5%)\n3. ALGO (+18.8%)\n4. SOL (+4.7%)\n5. CKB (+75.3%)\n6. HBAR (+13.1%)\n\n榜首Nervos Network(CKB)24h上涨75.3%，显著高于跌幅榜首Bitcoin(BTC)的-0.1%，两者区间"
-    },
     {
       "id": 395892058238438,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1797581326966,
       "text": "🔥 EGLD +37.5% / HYPE -3.7%，两端差 41.2 个点\n\n1. SOL (-0.9%)\n2. MON (+15.5%)\n3. EGLD (+37.5%)\n4. VVV (+2.9%)\n5. HYPE (-3.7%)\n6. ZEC (-2.2%)\n\n热搜榜前五名全部由中小市值代币占据，六只币种里四涨二跌，MultiversX(EGLD)领涨37.5%，Hyperliquid("
+    },
+    {
+      "id": 400197710658927,
+      "kind": "news",
+      "at": 1797595719321,
+      "text": "0x70B 开头的新地址刚收了 51.5715 枚 BTC 换成的 1599.13 枚 ETH，价值约 230.3 万美元。Ai 姨 监测显示，该地址疑似就是那个从 12 月 12 日起一直在把 BTC 仓换成 ETH 的巨鲸。如果真是同一伙人，目前累计建仓 8656 枚 ETH，总价值约 1238.3 万美元。\n\n照我看来这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-18",
   "timelineIdx": 0,
-  "timelineSentCount": 3,
+  "timelineSentCount": 4,
   "timelineDay": "2026-12-18",
-  "lastRunAt": 1797581312432,
-  "lastFetchAt": 1797581312432,
+  "lastRunAt": 1797595705800,
+  "lastFetchAt": 1797595705800,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -544,7 +544,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1797581326966,
-    "news": 1797566918132,
+    "news": 1797595719321,
     "market": 1797062918101,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
