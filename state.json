@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trend_ASTER_2026-11-18",
     "trending_2026-11-18_BP_BTC_PEARL_HYPE_SOL_BREV",
     "trend_BNB_2026-11-18",
     "trend_BTC_2026-11-18",
@@ -199,19 +198,14 @@
     "trending_2026-12-17_GEN_BTC_HYPE_NOT_TAO_SUI",
     "foresight_120324",
     "trending_2026-12-18_BTC_VELO_VVV_KNTQ_NATIX_STRK",
-    "news_yu6xfe"
+    "news_yu6xfe",
+    "trending_2026-12-18_SOL_MON_EGLD_VVV_HYPE_ZEC"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797566918132,
-  "todayPosted": 2,
+  "lastPostAt": 1797581326966,
+  "todayPosted": 3,
   "todayKey": "Fri Dec 18 2026",
   "postHistory": [
-    {
-      "id": 395774031790086,
-      "kind": "news",
-      "at": 1796515719603,
-      "text": "41,872.3 美元这个价格，pension-usdt.eth 又进场了。这次是以 3 倍杠杆做多 218.42 枚 BTC，对应约 934 万美元。之前它刚因 50,000 枚 ETH（1.06 亿美元）被清算，直接损失 2,390 万美元。据 Lookonchain 监测，该地址目前可能还会继续加仓。\n\n这条消息会改变你原来的判断吗？\n\n我怎么看：这条消息里 BTC 是最直接的关联标的；我会"
-    },
     {
       "id": 395833011006590,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1797566918132,
       "text": "越南财政部第165/2026/TT-BTC号通知规定，加密资产交易平台必须公开至少三档最优买卖报价，并每日向越南国家证券委员会报告前一交易日的交易情况。新规涵盖了服务提供商、发行机构及投资者等主体，且明确要求每日向越南国家证券委员会报告前一交易日的交易情况。这些披露要求将于12月18日起正式生效。\n\n我的看法是这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，"
+    },
+    {
+      "id": 400138759536984,
+      "kind": "trending",
+      "at": 1797581326966,
+      "text": "🔥 EGLD +37.5% / HYPE -3.7%，两端差 41.2 个点\n\n1. SOL (-0.9%)\n2. MON (+15.5%)\n3. EGLD (+37.5%)\n4. VVV (+2.9%)\n5. HYPE (-3.7%)\n6. ZEC (-2.2%)\n\n热搜榜前五名全部由中小市值代币占据，六只币种里四涨二跌，MultiversX(EGLD)领涨37.5%，Hyperliquid("
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-18",
   "timelineIdx": 0,
-  "timelineSentCount": 2,
+  "timelineSentCount": 3,
   "timelineDay": "2026-12-18",
-  "lastRunAt": 1797566908050,
-  "lastFetchAt": 1797566908050,
+  "lastRunAt": 1797581312432,
+  "lastFetchAt": 1797581312432,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -543,7 +543,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1797552522898,
+    "trending": 1797581326966,
     "news": 1797566918132,
     "market": 1797062918101,
     "trend": 1794964121240,
