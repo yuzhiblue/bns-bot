@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trend_ETH_2026-11-18",
     "trending_2026-11-18_BP_BTC_PEARL_SOL_VVV_LIT",
     "movers_2026-11-18_ZEC_SOL",
     "trend_SOL_2026-11-18",
@@ -199,19 +198,14 @@
     "trending_2026-12-18_SOL_MON_EGLD_VVV_HYPE_ZEC",
     "foresight_120429",
     "trending_2026-12-19_XTEN_GALA_VVV_BTC_SOL_MON",
-    "news_1q5x3b4"
+    "news_1q5x3b4",
+    "trending_2026-12-19_BTC_INIT_ETH_SOL_GALA_VVV"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797653354287,
-  "todayPosted": 2,
+  "lastPostAt": 1797667743909,
+  "todayPosted": 3,
   "todayKey": "Sat Dec 19 2026",
   "postHistory": [
-    {
-      "id": 396127974488469,
-      "kind": "market",
-      "at": 1796602131396,
-      "text": "📊 $STRK 30 分钟跌 2.1%\n盘面突然就绿了，现在 0.05721，成交量放大到 2 倍。\n\n跌 2.1% 幅度不大，可量能比平时高，有点不对劲。当然，短时间说明不了太多，继续看着就是。\n\n我会这样看：STRK 这波跌 2.1%，量比 2.0x；我先盯 0.05721 附近的量价能不能延续，没确认前不把单点波动当信号。\n\n跌得这么急，盘口明显慌了\n\n这波动静你们注意到了吗？\n\n$STR"
-    },
     {
       "id": 396186897543399,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1797653354287,
       "text": "曾在 papertrade.xyz 盈利超 200 万美元的交易员 altoshi 向 Hyperliquid 存入 245 万枚 USDC，开出 20 倍杠杆的多头仓位，做多 1.2354 万枚 ETH，总值 1923 万美元。开仓价 1566.69 美元，清算价定在 1396.87 美元。这么大体量的杠杆单，接下来看 ETH 能不能稳住 1400 关口。\n\n我认为这条消息里 ETH 是最直接的"
+    },
+    {
+      "id": 400492723345968,
+      "kind": "trending",
+      "at": 1797667743909,
+      "text": "🔥 INIT +29.0% / GALA -10.2%，两端差 39.2 个点\n\n1. BTC (+5.6%)\n2. INIT (+29.0%)\n3. ETH (+10.1%)\n4. SOL (+8.4%)\n5. GALA (-10.2%)\n6. VVV (+6.4%)\n\n榜单中涨幅居首的INIT 24h上涨29.0%，而跌幅最大的GALA 24h下跌10.2%，两端相差39.2个百分点。在六个"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-19",
   "timelineIdx": 0,
-  "timelineSentCount": 2,
+  "timelineSentCount": 3,
   "timelineDay": "2026-12-19",
-  "lastRunAt": 1797653345698,
-  "lastFetchAt": 1797653345698,
+  "lastRunAt": 1797667730778,
+  "lastFetchAt": 1797667730778,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -539,7 +539,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1797638925302,
+    "trending": 1797667743909,
     "news": 1797653354287,
     "market": 1797062918101,
     "trend": 1794964121240,
