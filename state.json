@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "bmovers_2026-11-18_BREV87_BTW36_MMT26_龙虾22_ARIA9_BLESS-43_HUMA-21_EVAA-10_RARE-7_ANTHROPIC-6",
     "trending_2026-11-18_BREV_BTC_NEAR_ETH_PENGU_JUP",
     "news_52k5gf",
     "news_1i4f90r",
@@ -199,19 +198,14 @@
     "foresight_120492",
     "trending_2026-12-20_SOL_STRK_NATIX_SPX_BTC_HYPE",
     "market_MMTUSDT_2026-12-20T03",
-    "news_qavh67"
+    "news_qavh67",
+    "trending_2026-12-20_NATIX_SOL_VET_AERO_BTC_HYPE"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797754142376,
-  "todayPosted": 3,
+  "lastPostAt": 1797768522037,
+  "todayPosted": 4,
   "todayKey": "Sun Dec 20 2026",
   "postHistory": [
-    {
-      "id": 396540801987767,
-      "kind": "news",
-      "at": 1796702919355,
-      "text": "分析：主流加密资产深陷历史MVRV机会区，近1年活跃交易者平均亏损超30%\n\nPANews 12月8日消息，链上数据分析平台Santiment发文称，加密市场最大资产正深陷历史MVRV（市值与已实现价值比率）机会区间。过去一年，主流资产的平均交易者回报严重为负。其中BTC为-31.2%，ETH为-34.6%，XRP为-39.7%，DOGE为-41.2%，LINK为-25.0%。这并非单纯的价格损失"
-    },
     {
       "id": 396599768865050,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1797754142376,
       "text": "UNI 64.85万枚，有人刚全清仓了。过去16小时内以4.49美元均价卖出全部648,485枚UNI，亏损约95万美元。这地址三个月前5.95美元均价买入，价值约386万美元，买入10天后曾浮盈约276万美元，但没卖。\n\n我的看法是这条消息里 UNI 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n这方向我盯了有阵子，这一下你们之前想到没？\n\n$"
+    },
+    {
+      "id": 400905510703290,
+      "kind": "trending",
+      "at": 1797768522037,
+      "text": "🔥 AERO +7.3% / NATIX -18.2%，两端差 25.5 个点\n\n1. NATIX (-18.2%)\n2. SOL (-0.7%)\n3. VET (+2.9%)\n4. AERO (+7.3%)\n5. BTC (-1.4%)\n6. HYPE (+0.4%)\n\nAERO 24小时上涨7.3%与NATIX下跌18.2%形成对比，两端相差25.5个百分点。榜单六个币种中仅三个上涨、三个下"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-20",
   "timelineIdx": 0,
-  "timelineSentCount": 3,
+  "timelineSentCount": 4,
   "timelineDay": "2026-12-20",
-  "lastRunAt": 1797754129204,
-  "lastFetchAt": 1797754129204,
+  "lastRunAt": 1797768513596,
+  "lastFetchAt": 1797768513596,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -541,7 +541,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1797725345952,
+    "trending": 1797768522037,
     "news": 1797754142376,
     "market": 1797739735444,
     "trend": 1794964121240,
