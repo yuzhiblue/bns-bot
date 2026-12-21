@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "bmovers_2026-11-18_MMT88_BREV82_BTW10_CROSS10_NEAR5_HUMA-22_龙虾-18_ANTHROPIC-6_ASTER-5_EVAA-5",
     "news_1kf0c0",
     "trending_2026-11-18_BTC_SOL_MMT_ETH_PEARL_PENGU",
     "foresight_118008",
@@ -199,19 +198,14 @@
     "trending_2026-12-20_NATIX_SOL_VET_AERO_BTC_HYPE",
     "news_1sysr3a",
     "trending_2026-12-21_BTC_STRK_ONDO_VVV_ETH_PONS",
-    "foresight_120574"
+    "foresight_120574",
+    "trending_2026-12-21_ONDO_BTC_TAO_HOME_VVV_STRK"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797840519224,
-  "todayPosted": 3,
+  "lastPostAt": 1797854923508,
+  "todayPosted": 4,
   "todayKey": "Mon Dec 21 2026",
   "postHistory": [
-    {
-      "id": 396894760666510,
-      "kind": "news",
-      "at": 1796789335035,
-      "text": "Bitcoin.com Research 指出巨鲸入场了。市场之前跌了不少，但资金还是跟着来了。老鲸鱼在低点捡筹码这事，说明他们没打算离场。\n\n我认为这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n是你们先刷到的还是我反应太慢？\n\n$BTC #加密资讯"
-    },
     {
       "id": 396953758898035,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1797840519224,
       "text": "SOL 生态开发者 0xNyk 提交了 SIMD-0782 草案，里面写着 qday_disable_ed25519 会全面禁用 Ed25519 签名。他设计了两阶段抗 DoS 恢复验证流程，评估说这套机制能覆盖原生 SOL、SPL Token、Token-2022、质押及升级权限账户。\n\n我看这条消息里 SOL 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把"
+    },
+    {
+      "id": 401259411078384,
+      "kind": "trending",
+      "at": 1797854923508,
+      "text": "🔥 HOME +90.5% / ONDO -19.4%，两端差 109.9 个点\n\n1. ONDO (-19.4%)\n2. BTC (-3.0%)\n3. TAO (-2.8%)\n4. HOME (+90.5%)\n5. VVV (+1.2%)\n6. STRK (+1.4%)\n\nHOME 24h 上涨 90.5%，ONDO 下跌 19.4%，两端相差 109.9 个百分点。榜单六个代币中三个上涨、三"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-21",
   "timelineIdx": 0,
-  "timelineSentCount": 3,
+  "timelineSentCount": 4,
   "timelineDay": "2026-12-21",
-  "lastRunAt": 1797840510143,
-  "lastFetchAt": 1797840510143,
+  "lastRunAt": 1797854910713,
+  "lastFetchAt": 1797854910713,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -537,7 +537,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1797826128119,
+    "trending": 1797854923508,
     "news": 1797840519224,
     "market": 1797739735444,
     "trend": 1794964121240,
