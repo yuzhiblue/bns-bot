@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_52k5gf",
     "news_1i4f90r",
     "bmovers_2026-11-18_MMT88_BREV82_BTW10_CROSS10_NEAR5_HUMA-22_龙虾-18_ANTHROPIC-6_ASTER-5_EVAA-5",
     "news_1kf0c0",
@@ -199,19 +198,14 @@
     "market_MMTUSDT_2026-12-20T03",
     "news_qavh67",
     "trending_2026-12-20_NATIX_SOL_VET_AERO_BTC_HYPE",
-    "news_1sysr3a"
+    "news_1sysr3a",
+    "trending_2026-12-21_BTC_STRK_ONDO_VVV_ETH_PONS"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797811722998,
-  "todayPosted": 1,
+  "lastPostAt": 1797826128119,
+  "todayPosted": 2,
   "todayKey": "Mon Dec 21 2026",
   "postHistory": [
-    {
-      "id": 396658763449732,
-      "kind": "news",
-      "at": 1796731718526,
-      "text": "5万美元和当周净流入，Wintermute 把这两个条件摆出来，说只要比特币收盘站上 5 万美元且美国现货比特币 ETF 资金流转为净流入，他们就会推翻目前的谨慎判断。报告里提到，12 月 7 日比特币反弹至 4.8 万美元，Wintermute 认为这主要由空头回补推动，买盘在周日晚间及亚洲市场开盘时出现后迅速减弱。如果收盘跌破周末低点 4.1 万美元，他们的判断方向也会随之改变。\n\n我看这条消"
-    },
     {
       "id": 396835708014831,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1797811722998,
       "text": "Sui生态Kai Finance借贷合约遭漏洞攻击，预计损失约44.8万美元。Kai Finance监测到攻击后，协议已于北京时间12月21日1:05暂停运行。涉及USDC、USDSUI、SUI、DEEP和wBTC五个金库，所有金库存取款、LP仓位操作、费用及奖励领取和清算均已暂停，但用户仍可追加抵押品和偿还债务，借款利息继续累积。Kai Finance正在修复漏洞。\n\n照我看来这条消息里 SUI"
+    },
+    {
+      "id": 401141465169189,
+      "kind": "trending",
+      "at": 1797826128119,
+      "text": "🔥 STRK +17.3% / ONDO -13.9%，两端差 31.2 个点\n\n1. BTC (-1.8%)\n2. STRK (+17.3%)\n3. ONDO (-13.9%)\n4. VVV (+3.4%)\n5. ETH (-2.7%)\n6. PONS (-0.8%)\n\nStarknet（STRK）24小时上涨17.3%，Ondo（ONDO）下跌13.9%，两者价差达31.2个百分点。榜单前六"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-21",
   "timelineIdx": 0,
-  "timelineSentCount": 1,
+  "timelineSentCount": 2,
   "timelineDay": "2026-12-21",
-  "lastRunAt": 1797811705858,
-  "lastFetchAt": 1797811705858,
+  "lastRunAt": 1797826117937,
+  "lastFetchAt": 1797826117937,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -537,7 +537,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1797768522037,
+    "trending": 1797826128119,
     "news": 1797811722998,
     "market": 1797739735444,
     "trend": 1794964121240,
