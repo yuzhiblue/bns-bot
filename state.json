@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trending_2026-11-18_BREV_BTC_NEAR_ETH_PENGU_JUP",
     "news_52k5gf",
     "news_1i4f90r",
     "bmovers_2026-11-18_MMT88_BREV82_BTW10_CROSS10_NEAR5_HUMA-22_龙虾-18_ANTHROPIC-6_ASTER-5_EVAA-5",
@@ -199,19 +198,14 @@
     "trending_2026-12-20_SOL_STRK_NATIX_SPX_BTC_HYPE",
     "market_MMTUSDT_2026-12-20T03",
     "news_qavh67",
-    "trending_2026-12-20_NATIX_SOL_VET_AERO_BTC_HYPE"
+    "trending_2026-12-20_NATIX_SOL_VET_AERO_BTC_HYPE",
+    "news_1sysr3a"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797768522037,
-  "todayPosted": 4,
-  "todayKey": "Sun Dec 20 2026",
+  "lastPostAt": 1797811722998,
+  "todayPosted": 1,
+  "todayKey": "Mon Dec 21 2026",
   "postHistory": [
-    {
-      "id": 396599768865050,
-      "kind": "trending",
-      "at": 1796717315569,
-      "text": "🔥 ZETA +133.1% / STRK -10.8%，两端差 143.9 个点\n\n1. BTC (-0.5%)\n2. ZETA (+133.1%)\n3. STRK (-10.8%)\n4. ALGO (-10.3%)\n5. ZEC (-4.4%)\n6. SOL (-3.5%)\n\nZetaChain（ZETA）24小时上涨133.1%，而Starknet（STRK）下跌10.8%，两者价差达14"
-    },
     {
       "id": 396658763449732,
       "kind": "news",
@@ -505,35 +499,37 @@
       "kind": "trending",
       "at": 1797768522037,
       "text": "🔥 AERO +7.3% / NATIX -18.2%，两端差 25.5 个点\n\n1. NATIX (-18.2%)\n2. SOL (-0.7%)\n3. VET (+2.9%)\n4. AERO (+7.3%)\n5. BTC (-1.4%)\n6. HYPE (+0.4%)\n\nAERO 24小时上涨7.3%与NATIX下跌18.2%形成对比，两端相差25.5个百分点。榜单六个币种中仅三个上涨、三个下"
+    },
+    {
+      "id": 401082461741575,
+      "kind": "news",
+      "at": 1797811722998,
+      "text": "Sui生态Kai Finance借贷合约遭漏洞攻击，预计损失约44.8万美元。Kai Finance监测到攻击后，协议已于北京时间12月21日1:05暂停运行。涉及USDC、USDSUI、SUI、DEEP和wBTC五个金库，所有金库存取款、LP仓位操作、费用及奖励领取和清算均已暂停，但用户仍可追加抵押品和偿还债务，借款利息继续累积。Kai Finance正在修复漏洞。\n\n照我看来这条消息里 SUI"
     }
   ],
   "timeline": [
-    1797724800000,
-    1797739200000,
-    1797753600000,
-    1797768000000
+    1797811200000,
+    1797825600000,
+    1797840000000,
+    1797854400000
   ],
-  "timelineKey": "2026-12-20",
+  "timelineKey": "2026-12-21",
   "timelineIdx": 0,
-  "timelineSentCount": 4,
-  "timelineDay": "2026-12-20",
-  "lastRunAt": 1797768513596,
-  "lastFetchAt": 1797768513596,
+  "timelineSentCount": 1,
+  "timelineDay": "2026-12-21",
+  "lastRunAt": 1797811705858,
+  "lastFetchAt": 1797811705858,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
     "SOLUSDT",
-    "XRPUSDT",
-    "MMTUSDT",
     "ZECUSDT",
+    "XRPUSDT",
     "ENAUSDT",
-    "BNBUSDT",
-    "HYPEUSDT",
-    "PEPEUSDT",
-    "UUSDT",
-    "INITUSDT"
+    "STRKUSDT",
+    "NEARUSDT"
   ],
-  "symbolsUpdatedAt": "2026-12-20",
+  "symbolsUpdatedAt": "2026-12-21",
   "symbolsMeta": {
     "topN": 16,
     "minUsd": 30000000,
@@ -542,7 +538,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1797768522037,
-    "news": 1797754142376,
+    "news": 1797811722998,
     "market": 1797739735444,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
