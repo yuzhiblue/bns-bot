@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_1i4f90r",
     "bmovers_2026-11-18_MMT88_BREV82_BTW10_CROSS10_NEAR5_HUMA-22_龙虾-18_ANTHROPIC-6_ASTER-5_EVAA-5",
     "news_1kf0c0",
     "trending_2026-11-18_BTC_SOL_MMT_ETH_PEARL_PENGU",
@@ -199,19 +198,14 @@
     "news_qavh67",
     "trending_2026-12-20_NATIX_SOL_VET_AERO_BTC_HYPE",
     "news_1sysr3a",
-    "trending_2026-12-21_BTC_STRK_ONDO_VVV_ETH_PONS"
+    "trending_2026-12-21_BTC_STRK_ONDO_VVV_ETH_PONS",
+    "foresight_120574"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797826128119,
-  "todayPosted": 2,
+  "lastPostAt": 1797840519224,
+  "todayPosted": 3,
   "todayKey": "Mon Dec 21 2026",
   "postHistory": [
-    {
-      "id": 396835708014831,
-      "kind": "trending",
-      "at": 1796774917880,
-      "text": "🔥 HYPE +2.6% / STRK -8.3%，两端差 10.9 个点\n\n1. TRUMP (-1.3%)\n2. BTC (-0.3%)\n3. PENGU (-0.6%)\n4. STRK (-8.3%)\n5. HYPE (+2.6%)\n6. SOL (+0.9%)\n\n热搜榜头部HYPE上涨2.6%，尾部STRK下跌8.3%，两端价差达10.9个百分点。榜单前列中，BTC、SOL等主流币与TR"
-    },
     {
       "id": 396894760666510,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1797826128119,
       "text": "🔥 STRK +17.3% / ONDO -13.9%，两端差 31.2 个点\n\n1. BTC (-1.8%)\n2. STRK (+17.3%)\n3. ONDO (-13.9%)\n4. VVV (+3.4%)\n5. ETH (-2.7%)\n6. PONS (-0.8%)\n\nStarknet（STRK）24小时上涨17.3%，Ondo（ONDO）下跌13.9%，两者价差达31.2个百分点。榜单前六"
+    },
+    {
+      "id": 401200411176517,
+      "kind": "news",
+      "at": 1797840519224,
+      "text": "SOL 生态开发者 0xNyk 提交了 SIMD-0782 草案，里面写着 qday_disable_ed25519 会全面禁用 Ed25519 签名。他设计了两阶段抗 DoS 恢复验证流程，评估说这套机制能覆盖原生 SOL、SPL Token、Token-2022、质押及升级权限账户。\n\n我看这条消息里 SOL 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-21",
   "timelineIdx": 0,
-  "timelineSentCount": 2,
+  "timelineSentCount": 3,
   "timelineDay": "2026-12-21",
-  "lastRunAt": 1797826117937,
-  "lastFetchAt": 1797826117937,
+  "lastRunAt": 1797840510143,
+  "lastFetchAt": 1797840510143,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -538,7 +538,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1797826128119,
-    "news": 1797811722998,
+    "news": 1797840519224,
     "market": 1797739735444,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
