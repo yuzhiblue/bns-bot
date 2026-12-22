@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_1kf0c0",
     "trending_2026-11-18_BTC_SOL_MMT_ETH_PEARL_PENGU",
     "foresight_118008",
     "movers_2026-11-18_XRP",
@@ -199,19 +198,14 @@
     "news_1sysr3a",
     "trending_2026-12-21_BTC_STRK_ONDO_VVV_ETH_PONS",
     "foresight_120574",
-    "trending_2026-12-21_ONDO_BTC_TAO_HOME_VVV_STRK"
+    "trending_2026-12-21_ONDO_BTC_TAO_HOME_VVV_STRK",
+    "market_HOMEUSDT_2026-12-21T23"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797854923508,
-  "todayPosted": 4,
-  "todayKey": "Mon Dec 21 2026",
+  "lastPostAt": 1797898126729,
+  "todayPosted": 1,
+  "todayKey": "Tue Dec 22 2026",
   "postHistory": [
-    {
-      "id": 396953758898035,
-      "kind": "trending",
-      "at": 1796803738903,
-      "text": "🔥 EDEN +50.2% / ZETA -33.0%，两端差 83.1 个点\n\n1. BTC (+1.3%)\n2. ENA (+15.1%)\n3. CASHCAT (-4.0%)\n4. ZETA (-33.0%)\n5. HYPE (+2.7%)\n6. EDEN (+50.2%)\n\n榜单内 OpenEden (EDEN) 24小时上涨50.2%，ZetaChain (ZETA) 24小时下跌33"
-    },
     {
       "id": 397012643634180,
       "kind": "news",
@@ -505,31 +499,39 @@
       "kind": "trending",
       "at": 1797854923508,
       "text": "🔥 HOME +90.5% / ONDO -19.4%，两端差 109.9 个点\n\n1. ONDO (-19.4%)\n2. BTC (-3.0%)\n3. TAO (-2.8%)\n4. HOME (+90.5%)\n5. VVV (+1.2%)\n6. STRK (+1.4%)\n\nHOME 24h 上涨 90.5%，ONDO 下跌 19.4%，两端相差 109.9 个百分点。榜单六个代币中三个上涨、三"
+    },
+    {
+      "id": 401436371522874,
+      "kind": "market",
+      "at": 1797898126729,
+      "text": "📊 $HOME 30 分钟跌 2.3%\n刚才还好好的，突然就跳水，现在 0.00636，成交量放大到 2.7 倍。\n\n跌幅有限，量却比平时大，这反差挺值得留意。当然，短时间说明不了太多，继续看着就是。\n\n我觉得这波 HOME 是带着量往下砸的，后面该盯的是这个价位有没有人接，这比跌幅本身值得看。\n\n这节奏挺极端的\n\n这种走法你们见过几次？\n\n$HOME #行情异动"
     }
   ],
   "timeline": [
-    1797811200000,
-    1797825600000,
-    1797840000000,
-    1797854400000
+    1797897600000,
+    1797912000000,
+    1797926400000,
+    1797940800000
   ],
-  "timelineKey": "2026-12-21",
+  "timelineKey": "2026-12-22",
   "timelineIdx": 0,
-  "timelineSentCount": 4,
-  "timelineDay": "2026-12-21",
-  "lastRunAt": 1797854910713,
-  "lastFetchAt": 1797854910713,
+  "timelineSentCount": 1,
+  "timelineDay": "2026-12-22",
+  "lastRunAt": 1797898113486,
+  "lastFetchAt": 1797898113486,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
     "SOLUSDT",
-    "ZECUSDT",
     "XRPUSDT",
-    "ENAUSDT",
-    "STRKUSDT",
-    "NEARUSDT"
+    "UUSDT",
+    "HOMEUSDT",
+    "ZECUSDT",
+    "BNBUSDT",
+    "NVDABUSDT",
+    "HYPEUSDT"
   ],
-  "symbolsUpdatedAt": "2026-12-21",
+  "symbolsUpdatedAt": "2026-12-22",
   "symbolsMeta": {
     "topN": 16,
     "minUsd": 30000000,
@@ -539,7 +541,7 @@
     "movers": 1796027926043,
     "trending": 1797854923508,
     "news": 1797840519224,
-    "market": 1797739735444,
+    "market": 1797898126729,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
     "breakout": 1795968522326
