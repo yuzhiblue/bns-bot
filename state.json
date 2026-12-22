@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "foresight_118008",
     "movers_2026-11-18_XRP",
     "news_1wcnc1b",
     "bmovers_2026-11-18_MMT104_PIPPIN71_BREV51_ICNT37_PIEVERSE26_HUMA-14_EVAA-9_AKE-8_ASTER-6_LIT-5",
@@ -199,19 +198,14 @@
     "foresight_120574",
     "trending_2026-12-21_ONDO_BTC_TAO_HOME_VVV_STRK",
     "market_HOMEUSDT_2026-12-21T23",
-    "foresight_120642"
+    "foresight_120642",
+    "trending_2026-12-22_ONDO_INIT_SOL_ZEC_BTC_VVV"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797912526053,
-  "todayPosted": 2,
+  "lastPostAt": 1797926927800,
+  "todayPosted": 3,
   "todayKey": "Tue Dec 22 2026",
   "postHistory": [
-    {
-      "id": 397189596510874,
-      "kind": "trending",
-      "at": 1796861316470,
-      "text": "🔥 SHRUB +39.3% / STRK -11.9%，两端差 51.2 个点\n\n1. SHRUB (+39.3%)\n2. BTC (+6.7%)\n3. PONS (+35.5%)\n4. PENGU (-0.9%)\n5. STRK (-11.9%)\n\n榜单头尾价差悬殊，SHRUB 24小时上涨39.3%，而 STRK 下跌11.9%，两端相差51.2个百分点。前五名中三涨两跌，结构上由 SHR"
-    },
     {
       "id": 397248656517950,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1797912526053,
       "text": "Cantor Fitzgerald把MARA Holdings评级砍到「中性」，目标价直接从10美元掉到5美元。分析师说MARA基本全靠挖矿，现在比特币价格卡在多年低位，挖一枚亏一枚，利润率一直在缩。另外它也没能在2026年底前搞定那两份租赁协议，转人工智能数据中心的计划还是黄了。\n\n我认为这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读"
+    },
+    {
+      "id": 401554340601344,
+      "kind": "trending",
+      "at": 1797926927801,
+      "text": "🔥 BTC -2.3% / INIT -26.3%，两端差 24.0 个点\n\n1. ONDO (-16.1%)\n2. INIT (-26.3%)\n3. SOL (-3.8%)\n4. ZEC (-8.6%)\n5. BTC (-2.3%)\n6. VVV (-5.2%)\n\nINIT 24小时下跌26.3%居跌幅榜首，与仅下跌2.3%的BTC形成24.0个百分点的极差。榜单中INIT、ONDO、VVV等"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-22",
   "timelineIdx": 0,
-  "timelineSentCount": 2,
+  "timelineSentCount": 3,
   "timelineDay": "2026-12-22",
-  "lastRunAt": 1797912511536,
-  "lastFetchAt": 1797912511536,
+  "lastRunAt": 1797926907545,
+  "lastFetchAt": 1797926907545,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -539,7 +539,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1797854923508,
+    "trending": 1797926927801,
     "news": 1797912526053,
     "market": 1797898126729,
     "trend": 1794964121240,
