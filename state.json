@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "movers_2026-11-18_XRP",
     "news_1wcnc1b",
     "bmovers_2026-11-18_MMT104_PIPPIN71_BREV51_ICNT37_PIEVERSE26_HUMA-14_EVAA-9_AKE-8_ASTER-6_LIT-5",
     "news_sf29su",
@@ -199,19 +198,14 @@
     "trending_2026-12-21_ONDO_BTC_TAO_HOME_VVV_STRK",
     "market_HOMEUSDT_2026-12-21T23",
     "foresight_120642",
-    "trending_2026-12-22_ONDO_INIT_SOL_ZEC_BTC_VVV"
+    "trending_2026-12-22_ONDO_INIT_SOL_ZEC_BTC_VVV",
+    "foresight_120691"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797926927800,
-  "todayPosted": 3,
+  "lastPostAt": 1797941362365,
+  "todayPosted": 4,
   "todayKey": "Tue Dec 22 2026",
   "postHistory": [
-    {
-      "id": 397248656517950,
-      "kind": "news",
-      "at": 1796875735406,
-      "text": "Matt Corallo 在推上明确反对比特币密码学迁移中的“自定义选择”方式。这位 Bitcoin Core 第 10 位已知贡献者认为，如果每个钱包都有无法向用户清晰传达的细微假设，用户既不安全，也无法真正信任比特币及自托管。开发者希望用户迁移至更安全的方案，但前提是得考虑用户实际会做出的决策。\n\n我看这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉"
-    },
     {
       "id": 397307569565910,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1797926927801,
       "text": "🔥 BTC -2.3% / INIT -26.3%，两端差 24.0 个点\n\n1. ONDO (-16.1%)\n2. INIT (-26.3%)\n3. SOL (-3.8%)\n4. ZEC (-8.6%)\n5. BTC (-2.3%)\n6. VVV (-5.2%)\n\nINIT 24小时下跌26.3%居跌幅榜首，与仅下跌2.3%的BTC形成24.0个百分点的极差。榜单中INIT、ONDO、VVV等"
+    },
+    {
+      "id": 401613464670815,
+      "kind": "news",
+      "at": 1797941362365,
+      "text": "140亿美元已经从美国现货比特币ETF里流出去了。自2025年10月玻璃节点（glassnode）的数据拉出来看，这笔钱差不多是这些基金峰值持有量的15%。现在这些ETF手里还攥着115万枚BTC，值520亿美元，按现价算平均亏损大概40%。\n\n照我看来这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n这算不算把之前的说法改了？我"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-22",
   "timelineIdx": 0,
-  "timelineSentCount": 3,
+  "timelineSentCount": 4,
   "timelineDay": "2026-12-22",
-  "lastRunAt": 1797926907545,
-  "lastFetchAt": 1797926907545,
+  "lastRunAt": 1797941345675,
+  "lastFetchAt": 1797941345675,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -540,7 +540,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1797926927801,
-    "news": 1797912526053,
+    "news": 1797941362365,
     "market": 1797898126729,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
