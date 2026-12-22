@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trending_2026-11-18_BTC_SOL_MMT_ETH_PEARL_PENGU",
     "foresight_118008",
     "movers_2026-11-18_XRP",
     "news_1wcnc1b",
@@ -199,19 +198,14 @@
     "trending_2026-12-21_BTC_STRK_ONDO_VVV_ETH_PONS",
     "foresight_120574",
     "trending_2026-12-21_ONDO_BTC_TAO_HOME_VVV_STRK",
-    "market_HOMEUSDT_2026-12-21T23"
+    "market_HOMEUSDT_2026-12-21T23",
+    "foresight_120642"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797898126729,
-  "todayPosted": 1,
+  "lastPostAt": 1797912526053,
+  "todayPosted": 2,
   "todayKey": "Tue Dec 22 2026",
   "postHistory": [
-    {
-      "id": 397012643634180,
-      "kind": "news",
-      "at": 1796818115071,
-      "text": "比特币核心开发者 Matt Corallo 发推警告，忽视 256 位椭圆曲线密码分析突破的风险巨大，生态得尽快对应对方案达成共识。他此前在 Delving Bitcoin 发布的密码学升级设计方案收到大量反馈并已更新，目前还缺社区意见。他认为钱包适配和资产迁移才是升级里的长期难点，建议开发者现在就开始做准备。\n\n照我看来这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等"
-    },
     {
       "id": 397189596510874,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "market",
       "at": 1797898126729,
       "text": "📊 $HOME 30 分钟跌 2.3%\n刚才还好好的，突然就跳水，现在 0.00636，成交量放大到 2.7 倍。\n\n跌幅有限，量却比平时大，这反差挺值得留意。当然，短时间说明不了太多，继续看着就是。\n\n我觉得这波 HOME 是带着量往下砸的，后面该盯的是这个价位有没有人接，这比跌幅本身值得看。\n\n这节奏挺极端的\n\n这种走法你们见过几次？\n\n$HOME #行情异动"
+    },
+    {
+      "id": 401495350989262,
+      "kind": "news",
+      "at": 1797912526053,
+      "text": "Cantor Fitzgerald把MARA Holdings评级砍到「中性」，目标价直接从10美元掉到5美元。分析师说MARA基本全靠挖矿，现在比特币价格卡在多年低位，挖一枚亏一枚，利润率一直在缩。另外它也没能在2026年底前搞定那两份租赁协议，转人工智能数据中心的计划还是黄了。\n\n我认为这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-22",
   "timelineIdx": 0,
-  "timelineSentCount": 1,
+  "timelineSentCount": 2,
   "timelineDay": "2026-12-22",
-  "lastRunAt": 1797898113486,
-  "lastFetchAt": 1797898113486,
+  "lastRunAt": 1797912511536,
+  "lastFetchAt": 1797912511536,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -540,7 +540,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1797854923508,
-    "news": 1797840519224,
+    "news": 1797912526053,
     "market": 1797898126729,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
