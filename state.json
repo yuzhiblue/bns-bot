@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trending_2026-11-18_TRUMP_BTC_HYPE_MMT_SOL_PENGU",
     "foresight_118043",
     "breakout_2026-11-19_MMThigh",
     "news_o3na43",
@@ -199,19 +198,14 @@
     "foresight_120691",
     "trending_2026-12-23_ZEC_ONDO_VVV_BTC_STRK_HYPE",
     "news_11y4wa3",
-    "trending_2026-12-23_DIA_ZEC_GEN_BTC_VVV_STRK"
+    "trending_2026-12-23_DIA_ZEC_GEN_BTC_VVV_STRK",
+    "foresight_120804"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1798013372927,
-  "todayPosted": 3,
+  "lastPostAt": 1798027719938,
+  "todayPosted": 4,
   "todayKey": "Wed Dec 23 2026",
   "postHistory": [
-    {
-      "id": 397602597625941,
-      "kind": "news",
-      "at": 1796962146781,
-      "text": "S&P Bitcoin Dominance Indicator 和标普 500 前十大精选指数里的比特币排名权重指标，12 月 18 日收盘后就不算了。标普道琼斯指数公司（S&P Dow Jones Indices）说是因为出现了 Index Impairment 计算障碍，连带停掉的多项还包括标普全球 BMI 与加密货币广泛数字资产指数的多个版本。比特币在这些主流指数里的数据追踪就这么断了，具体"
-    },
     {
       "id": 397661518873015,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1798013372927,
       "text": "🔥 DIA +188.1% / VVV +4.0%，两端差 184.1 个点\n\n1. DIA (+188.1%)\n2. ZEC (+19.1%)\n3. GEN (+5.0%)\n4. BTC (+5.7%)\n5. VVV (+4.0%)\n6. STRK (+15.9%)\n\nDIA 24小时上涨188.1%，VVV上涨4.0%，两者涨幅相差184.1个百分点。 榜单内所有币种均录得正收益，无下跌项目"
+    },
+    {
+      "id": 401967185202771,
+      "kind": "news",
+      "at": 1798027719938,
+      "text": "Adam Back 过去几周腾出其他流动性，逢低买入比特币，目前其个人财富基本全部直接或间接配置于比特币。他认为在价格低于四年均价且市场普遍恐慌时买入很少出错。他还指出近期市场恐慌全部源于 AI，而非量子计算机，后者距离威胁密码学还有好几年。\n\n我的看法是这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n有人看到原文了吗，我想再确"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-23",
   "timelineIdx": 0,
-  "timelineSentCount": 3,
+  "timelineSentCount": 4,
   "timelineDay": "2026-12-23",
-  "lastRunAt": 1798013356193,
-  "lastFetchAt": 1798013356193,
+  "lastRunAt": 1798027706550,
+  "lastFetchAt": 1798027706550,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -543,7 +543,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1798013372927,
-    "news": 1797998926452,
+    "news": 1798027719938,
     "market": 1797898126729,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
