@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_1wcnc1b",
     "bmovers_2026-11-18_MMT104_PIPPIN71_BREV51_ICNT37_PIEVERSE26_HUMA-14_EVAA-9_AKE-8_ASTER-6_LIT-5",
     "news_sf29su",
     "trending_2026-11-18_TRUMP_BTC_HYPE_MMT_SOL_PENGU",
@@ -199,19 +198,14 @@
     "market_HOMEUSDT_2026-12-21T23",
     "foresight_120642",
     "trending_2026-12-22_ONDO_INIT_SOL_ZEC_BTC_VVV",
-    "foresight_120691"
+    "foresight_120691",
+    "trending_2026-12-23_ZEC_ONDO_VVV_BTC_STRK_HYPE"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797941362365,
-  "todayPosted": 4,
-  "todayKey": "Tue Dec 22 2026",
+  "lastPostAt": 1797984553945,
+  "todayPosted": 1,
+  "todayKey": "Wed Dec 23 2026",
   "postHistory": [
-    {
-      "id": 397307569565910,
-      "kind": "trending",
-      "at": 1796890118481,
-      "text": "🔥 LIT +11.2% / NEAR -1.1%，两端差 12.4 个点\n\n1. PENGU (+3.3%)\n2. LIT (+11.2%)\n3. BTC (+0.5%)\n4. ETH (+3.1%)\n5. NEAR (-1.1%)\n6. VVV (+10.2%)\n\nLighter（LIT）24小时涨幅11.2%，NEAR Protocol（NEAR）跌幅1.1%，两者价差12.4个百分点。榜"
-    },
     {
       "id": 397366537690272,
       "kind": "news",
@@ -505,33 +499,42 @@
       "kind": "news",
       "at": 1797941362365,
       "text": "140亿美元已经从美国现货比特币ETF里流出去了。自2025年10月玻璃节点（glassnode）的数据拉出来看，这笔钱差不多是这些基金峰值持有量的15%。现在这些ETF手里还攥着115万枚BTC，值520亿美元，按现价算平均亏损大概40%。\n\n照我看来这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n这算不算把之前的说法改了？我"
+    },
+    {
+      "id": 401790377382061,
+      "kind": "trending",
+      "at": 1797984553945,
+      "text": "🔥 ZEC +27.8% / VVV +1.3%，两端差 26.5 个点\n\n1. ZEC (+27.8%)\n2. ONDO (+7.8%)\n3. VVV (+1.3%)\n4. BTC (+6.8%)\n5. STRK (+17.3%)\n6. HYPE (+5.1%)\n\nZEC 24小时上涨27.8%，VVV上涨1.3%，两端价差26.5个百分点。榜单前五全部录得正收益，无跌幅币种。上涨主力集中在中"
     }
   ],
   "timeline": [
-    1797897600000,
-    1797912000000,
-    1797926400000,
-    1797940800000
+    1797984000000,
+    1797998400000,
+    1798012800000,
+    1798027200000
   ],
-  "timelineKey": "2026-12-22",
+  "timelineKey": "2026-12-23",
   "timelineIdx": 0,
-  "timelineSentCount": 4,
-  "timelineDay": "2026-12-22",
-  "lastRunAt": 1797941345675,
-  "lastFetchAt": 1797941345675,
+  "timelineSentCount": 1,
+  "timelineDay": "2026-12-23",
+  "lastRunAt": 1797984533400,
+  "lastFetchAt": 1797984533400,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
-    "SOLUSDT",
-    "XRPUSDT",
-    "UUSDT",
-    "HOMEUSDT",
     "ZECUSDT",
+    "SOLUSDT",
+    "UUSDT",
+    "XRPUSDT",
     "BNBUSDT",
+    "NEARUSDT",
     "NVDABUSDT",
-    "HYPEUSDT"
+    "HYPEUSDT",
+    "HOMEUSDT",
+    "DOGEUSDT",
+    "STRKUSDT"
   ],
-  "symbolsUpdatedAt": "2026-12-22",
+  "symbolsUpdatedAt": "2026-12-23",
   "symbolsMeta": {
     "topN": 16,
     "minUsd": 30000000,
@@ -539,7 +542,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1797926927801,
+    "trending": 1797984553945,
     "news": 1797941362365,
     "market": 1797898126729,
     "trend": 1794964121240,
