@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_sf29su",
     "trending_2026-11-18_TRUMP_BTC_HYPE_MMT_SOL_PENGU",
     "foresight_118043",
     "breakout_2026-11-19_MMThigh",
@@ -199,19 +198,14 @@
     "trending_2026-12-22_ONDO_INIT_SOL_ZEC_BTC_VVV",
     "foresight_120691",
     "trending_2026-12-23_ZEC_ONDO_VVV_BTC_STRK_HYPE",
-    "news_11y4wa3"
+    "news_11y4wa3",
+    "trending_2026-12-23_DIA_ZEC_GEN_BTC_VVV_STRK"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1797998926452,
-  "todayPosted": 2,
+  "lastPostAt": 1798013372927,
+  "todayPosted": 3,
   "todayKey": "Wed Dec 23 2026",
   "postHistory": [
-    {
-      "id": 397543499636191,
-      "kind": "trending",
-      "at": 1796947718590,
-      "text": "🔥 ALGO +2.2% / PONS -27.1%，两端差 29.3 个点\n\n1. BTC (-7.0%)\n2. PENGU (-2.7%)\n3. MON (-8.3%)\n4. ALGO (+2.2%)\n5. XRP (-4.2%)\n6. PONS (-27.1%)\n\nALGO +2.2% 与 PONS -27.1% 两端相差 29.3 个百分点。六币中四跌两升，主流币 BTC、XRP 跌幅分"
-    },
     {
       "id": 397602597625941,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1797998926452,
       "text": "Look Into Bitcoin 研究总监马特·克罗斯比 (Matt Crosby) 直接放话，比特币在 2027 年可能看到六位数和新的历史高点。这是他最新分享的宏观展望，时间点卡在 2027 年。事实就摆在这，剩下的是市场怎么演绎。\n\n我认为这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n这消息是官方发的还是二手转的，有人"
+    },
+    {
+      "id": 401908419891573,
+      "kind": "trending",
+      "at": 1798013372927,
+      "text": "🔥 DIA +188.1% / VVV +4.0%，两端差 184.1 个点\n\n1. DIA (+188.1%)\n2. ZEC (+19.1%)\n3. GEN (+5.0%)\n4. BTC (+5.7%)\n5. VVV (+4.0%)\n6. STRK (+15.9%)\n\nDIA 24小时上涨188.1%，VVV上涨4.0%，两者涨幅相差184.1个百分点。 榜单内所有币种均录得正收益，无下跌项目"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-23",
   "timelineIdx": 0,
-  "timelineSentCount": 2,
+  "timelineSentCount": 3,
   "timelineDay": "2026-12-23",
-  "lastRunAt": 1797998905775,
-  "lastFetchAt": 1797998905775,
+  "lastRunAt": 1798013356193,
+  "lastFetchAt": 1798013356193,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -542,7 +542,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1797984553945,
+    "trending": 1798013372927,
     "news": 1797998926452,
     "market": 1797898126729,
     "trend": 1794964121240,
