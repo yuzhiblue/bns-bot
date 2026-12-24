@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "breakout_2026-11-19_MMThigh",
     "news_o3na43",
     "bmovers_2026-11-19_PIPPIN82_MMT71_PIEVERSE59_ICNT41_ZKC24_BREV-14_LIT-5_PUMP-5_ENA-3_INJ-2",
     "news_11msypl",
@@ -199,19 +198,14 @@
     "news_11y4wa3",
     "trending_2026-12-23_DIA_ZEC_GEN_BTC_VVV_STRK",
     "foresight_120804",
-    "trending_2026-12-24_TRUMP_VVV_SOL_ONDO_BTC_ZEC"
+    "trending_2026-12-24_TRUMP_VVV_SOL_ONDO_BTC_ZEC",
+    "news_17p8fsd"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1798070926002,
-  "todayPosted": 1,
+  "lastPostAt": 1798085333446,
+  "todayPosted": 2,
   "todayKey": "Thu Dec 24 2026",
   "postHistory": [
-    {
-      "id": 397720449343022,
-      "kind": "news",
-      "at": 1796990919183,
-      "text": "美国巴尔的摩市直接把两家加密货币自助机运营商 Bitstop（ATM Ops Inc.）和 Express BTM 给告了，指控它们涉嫌不公平、滥用及欺诈性商业行为，没能有效阻止诈骗。调查显示，Bitstop 品牌自助机里至少有 45% 的现金存入都跟诈骗有关，而市长 Brandon Scott 在诉状里明确指出了两家公司本可以通过延迟转账、人工确认或者拦截已知诈骗钱包来避免这种情况。事实已经摆在"
-    },
     {
       "id": 397897389317851,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1798070926003,
       "text": "🔥 VVV +9.9% / ZEC -7.9%，两端差 17.9 个点\n\n1. TRUMP (+0.5%)\n2. VVV (+9.9%)\n3. SOL (-2.0%)\n4. ONDO (+2.7%)\n5. BTC (-1.9%)\n6. ZEC (-7.9%)\n\nVenezia Token (VVV) 24小时上涨9.9%，而Zcash (ZEC) 同期下跌7.9%，两者涨跌幅度差异达17.9个百"
+    },
+    {
+      "id": 402203169795179,
+      "kind": "news",
+      "at": 1798085333446,
+      "text": "ANDURIL在Hyperliquid开了永续合约，Trade xyz一口气拿出590.99枚HYPE参与。当时挂出来的初始预言机价格是155美元，而它当时在Entropy（io）上的现货价是154.80美元，过去24小时涨了14.82%。\n\n我觉得这条消息里 HYPE 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n有人看到原文了吗，我想再确认下"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-24",
   "timelineIdx": 0,
-  "timelineSentCount": 1,
+  "timelineSentCount": 2,
   "timelineDay": "2026-12-24",
-  "lastRunAt": 1798070909667,
-  "lastFetchAt": 1798070909667,
+  "lastRunAt": 1798085310825,
+  "lastFetchAt": 1798085310825,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -540,7 +540,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1798070926003,
-    "news": 1798027719938,
+    "news": 1798085333446,
     "market": 1797898126729,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
