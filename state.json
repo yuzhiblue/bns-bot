@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "bmovers_2026-11-19_PIPPIN82_MMT71_PIEVERSE59_ICNT41_ZKC24_BREV-14_LIT-5_PUMP-5_ENA-3_INJ-2",
     "news_11msypl",
     "trending_2026-11-19_WASTED_WSTAR_LUCIA_TRUMP_PENGU_PEARL",
     "bmovers_2026-11-19_PIEVERSE73_MMT70_PIPPIN64_EVAA21_ZKC20_BREV-23_ASTER-8_PUMP-8_FIL-5_ENA-5",
@@ -199,19 +198,14 @@
     "foresight_120804",
     "trending_2026-12-24_TRUMP_VVV_SOL_ONDO_BTC_ZEC",
     "news_17p8fsd",
-    "trending_2026-12-24_VVV_HYPE_BTC_UNI_HBAR_ETH"
+    "trending_2026-12-24_VVV_HYPE_BTC_UNI_HBAR_ETH",
+    "foresight_120902"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1798099717990,
-  "todayPosted": 3,
+  "lastPostAt": 1798114119637,
+  "todayPosted": 4,
   "todayKey": "Thu Dec 24 2026",
   "postHistory": [
-    {
-      "id": 397956368393821,
-      "kind": "news",
-      "at": 1797048516603,
-      "text": "Bitdeer 本周挖出并卖掉了完全相同的 249.8 枚 BTC，导致净持仓为零。这家矿企目前的比特币持仓依然是 0 枚，维持着不持有比特币的状态。\n\n我认为这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n这消息是官方发的还是二手转的，有人核实过吗？\n\n$BTC #加密资讯"
-    },
     {
       "id": 398015356989638,
       "kind": "market",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1798099717990,
       "text": "🔥 VVV +11.1% / BTC +1.0%，两端差 10.1 个点\n\n1. VVV (+11.1%)\n2. HYPE (+3.6%)\n3. BTC (+1.0%)\n4. UNI (+5.8%)\n5. HBAR (+1.8%)\n6. ETH (+1.9%)\n\nVenice Token(VVV) 24小时涨幅11.1%领跑，比特币(BTC) 仅涨1.0%，两端相差10.1个百分点。榜单6个币种"
+    },
+    {
+      "id": 402321078337216,
+      "kind": "news",
+      "at": 1798114119637,
+      "text": "21shares 和 ProShares 准备关闭 8 只美国加密货币 ETF。21shares 那 6 只产品里包括 2 倍做多 HYPE、Sui、Dogecoin ETF，还有两只富时加密指数 ETF 以及 Canton Network ETF。这些基金预计 2027 年 1 月 4 日收盘后停止交易，1 月 8 日按净资产价值清算，剩余持有人会自动收到现金分配。\n\n我觉得这条消息里 HYPE"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-24",
   "timelineIdx": 0,
-  "timelineSentCount": 3,
+  "timelineSentCount": 4,
   "timelineDay": "2026-12-24",
-  "lastRunAt": 1798099707441,
-  "lastFetchAt": 1798099707441,
+  "lastRunAt": 1798114108391,
+  "lastFetchAt": 1798114108391,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -540,7 +540,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1798099717990,
-    "news": 1798085333446,
+    "news": 1798114119637,
     "market": 1797898126729,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
