@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trending_2026-11-19_WASTED_WSTAR_LUCIA_TRUMP_PENGU_PEARL",
     "bmovers_2026-11-19_PIEVERSE73_MMT70_PIPPIN64_EVAA21_ZKC20_BREV-23_ASTER-8_PUMP-8_FIL-5_ENA-5",
     "news_9hue41",
     "movers_2026-11-19_ZEC",
@@ -199,19 +198,14 @@
     "news_17p8fsd",
     "trending_2026-12-24_VVV_HYPE_BTC_UNI_HBAR_ETH",
     "foresight_120902",
-    "trending_2026-12-25_BTC_TRUMP_ZEC_XRP_STRK_VVV"
+    "trending_2026-12-25_BTC_TRUMP_ZEC_XRP_STRK_VVV",
+    "foresight_120936"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1798157317549,
-  "todayPosted": 1,
+  "lastPostAt": 1798171720410,
+  "todayPosted": 2,
   "todayKey": "Fri Dec 25 2026",
   "postHistory": [
-    {
-      "id": 398074317569512,
-      "kind": "news",
-      "at": 1797077312799,
-      "text": "据外媒报道，Scaramucci 认为比特币价格可能跌至 3 万美元低位区间，他还提到行业正在探索后量子、后人工智能升级。\n\n我认为这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n你们觉得还会有第二条公告吗？\n\n$BTC #加密资讯"
-    },
     {
       "id": 398251276756877,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1798157317549,
       "text": "🔥 STRK +20.6% / TRUMP +0.3%，两端差 20.2 个点\n\n1. BTC (+4.5%)\n2. TRUMP (+0.3%)\n3. ZEC (+13.6%)\n4. XRP (+4.6%)\n5. STRK (+20.6%)\n6. VVV (+3.1%)\n\nStrk领涨+20.6%，TRUMP仅微涨+0.3%，两端价差20.2个百分点。六币全数上涨，无下跌标的。中小市值币（如ZE"
+    },
+    {
+      "id": 402557011164391,
+      "kind": "news",
+      "at": 1798171720410,
+      "text": "Venice 刚把 Arlen 模型挂上 Base 链，专门给长期安全工作设计的。这个模型是 Abliteration 基于 Kimi K3.1 Pro 构建的，能顶住 100 万 token 上下文，输出量也能达到 12.8 万 token。它带视觉、工具使用和网页搜索功能，主打无限制使用且完全隐私，所有提示和响应都不存储。\n\n我的看法是这条消息应该先放进观察位，等后续数据或第二个来源确认再判断"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-25",
   "timelineIdx": 0,
-  "timelineSentCount": 1,
+  "timelineSentCount": 2,
   "timelineDay": "2026-12-25",
-  "lastRunAt": 1798157307783,
-  "lastFetchAt": 1798157307783,
+  "lastRunAt": 1798171710823,
+  "lastFetchAt": 1798171710823,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -541,7 +541,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1798157317549,
-    "news": 1798114119637,
+    "news": 1798171720410,
     "market": 1797898126729,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
