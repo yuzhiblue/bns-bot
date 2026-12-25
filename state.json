@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_9hue41",
     "movers_2026-11-19_ZEC",
     "trending_2026-11-19_PEARL_BTC_HYPE_ETH_BP_PENGU",
     "foresight_118070",
@@ -199,19 +198,14 @@
     "foresight_120902",
     "trending_2026-12-25_BTC_TRUMP_ZEC_XRP_STRK_VVV",
     "foresight_120936",
-    "trending_2026-12-25_SOL_ETH_LIT_HYPE_GALA_SUI"
+    "trending_2026-12-25_SOL_ETH_LIT_HYPE_GALA_SUI",
+    "news_8eh91m"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1798186122805,
-  "todayPosted": 3,
+  "lastPostAt": 1798200546991,
+  "todayPosted": 4,
   "todayKey": "Fri Dec 25 2026",
   "postHistory": [
-    {
-      "id": 398310272730207,
-      "kind": "news",
-      "at": 1797134919050,
-      "text": "Hyperliquid 上 AguilaTrades 把比特币多单堆到了 1567 枚，直接成为平台第一大多头头寸。这批仓位价值 7,506 万美元，开仓成本价 46756.5 美元，目前浮盈 178 万美元。期间他曾在开仓初期两次减仓，亏损 15.7 万美元，不过现在整体还是赚的。\n\n我觉得这条消息里 HYPE 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把"
-    },
     {
       "id": 398369277810925,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1798186122805,
       "text": "🔥 GALA +9.1% / ETH +1.5%，两端差 7.6 个点\n\n1. SOL (+3.3%)\n2. ETH (+1.5%)\n3. LIT (+5.9%)\n4. HYPE (+1.5%)\n5. GALA (+9.1%)\n6. SUI (+3.0%)\n\n榜单前六名全部收涨，其中涨幅第一的 GALA 上涨 9.1%，而 ETH 涨幅仅为 1.5%，两者相差 7.6 个百分点。结构上主流币仅占"
+    },
+    {
+      "id": 402675084897379,
+      "kind": "news",
+      "at": 1798200546991,
+      "text": "2.82亿美元，平安夜比特币现货ETF单日净流入创近期新高，直接抹掉了前两天的2.94亿美元净流出。投资者在周一、周二集中撤资后，周四突然转向，把假期缩短交易周的最终结果拉回正数7.6百万美元净流入。\n\n我的看法是这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n有人看到原文了吗，我想再确认下具体时间点\n\n$BTC #加密资讯"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-25",
   "timelineIdx": 0,
-  "timelineSentCount": 3,
+  "timelineSentCount": 4,
   "timelineDay": "2026-12-25",
-  "lastRunAt": 1798186108127,
-  "lastFetchAt": 1798186108127,
+  "lastRunAt": 1798200529812,
+  "lastFetchAt": 1798200529812,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -541,7 +541,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1798186122805,
-    "news": 1798171720410,
+    "news": 1798200546991,
     "market": 1797898126729,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
