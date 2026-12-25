@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_11msypl",
     "trending_2026-11-19_WASTED_WSTAR_LUCIA_TRUMP_PENGU_PEARL",
     "bmovers_2026-11-19_PIEVERSE73_MMT70_PIPPIN64_EVAA21_ZKC20_BREV-23_ASTER-8_PUMP-8_FIL-5_ENA-5",
     "news_9hue41",
@@ -199,19 +198,14 @@
     "trending_2026-12-24_TRUMP_VVV_SOL_ONDO_BTC_ZEC",
     "news_17p8fsd",
     "trending_2026-12-24_VVV_HYPE_BTC_UNI_HBAR_ETH",
-    "foresight_120902"
+    "foresight_120902",
+    "trending_2026-12-25_BTC_TRUMP_ZEC_XRP_STRK_VVV"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1798114119637,
-  "todayPosted": 4,
-  "todayKey": "Thu Dec 24 2026",
+  "lastPostAt": 1798157317549,
+  "todayPosted": 1,
+  "todayKey": "Fri Dec 25 2026",
   "postHistory": [
-    {
-      "id": 398015356989638,
-      "kind": "market",
-      "at": 1797062918101,
-      "text": "📊 $PREDICT 30 分钟跌 3.3%\n卖单一波接一波，现在 0.779，成交量放大到 2.1 倍。\n\n跌幅有限，量却比平时大，这反差挺值得留意。当然，短时间说明不了太多，继续看着就是。\n\n我认为这波 PREDICT 是带着量往下砸的，后面该盯的是这个价位有没有人接，这比跌幅本身值得看。\n\n量也跟着放出来了，抛压不是闹着玩的\n\n你们也在看这个币吗？\n\n$PREDICT #行情异动"
-    },
     {
       "id": 398074317569512,
       "kind": "news",
@@ -505,33 +499,40 @@
       "kind": "news",
       "at": 1798114119637,
       "text": "21shares 和 ProShares 准备关闭 8 只美国加密货币 ETF。21shares 那 6 只产品里包括 2 倍做多 HYPE、Sui、Dogecoin ETF，还有两只富时加密指数 ETF 以及 Canton Network ETF。这些基金预计 2027 年 1 月 4 日收盘后停止交易，1 月 8 日按净资产价值清算，剩余持有人会自动收到现金分配。\n\n我觉得这条消息里 HYPE"
+    },
+    {
+      "id": 402498017181656,
+      "kind": "trending",
+      "at": 1798157317549,
+      "text": "🔥 STRK +20.6% / TRUMP +0.3%，两端差 20.2 个点\n\n1. BTC (+4.5%)\n2. TRUMP (+0.3%)\n3. ZEC (+13.6%)\n4. XRP (+4.6%)\n5. STRK (+20.6%)\n6. VVV (+3.1%)\n\nStrk领涨+20.6%，TRUMP仅微涨+0.3%，两端价差20.2个百分点。六币全数上涨，无下跌标的。中小市值币（如ZE"
     }
   ],
   "timeline": [
-    1798070400000,
-    1798084800000,
-    1798099200000,
-    1798113600000
+    1798156800000,
+    1798171200000,
+    1798185600000,
+    1798200000000
   ],
-  "timelineKey": "2026-12-24",
+  "timelineKey": "2026-12-25",
   "timelineIdx": 0,
-  "timelineSentCount": 4,
-  "timelineDay": "2026-12-24",
-  "lastRunAt": 1798114108391,
-  "lastFetchAt": 1798114108391,
+  "timelineSentCount": 1,
+  "timelineDay": "2026-12-25",
+  "lastRunAt": 1798157307783,
+  "lastFetchAt": 1798157307783,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
-    "ZECUSDT",
     "SOLUSDT",
-    "UUSDT",
+    "ZECUSDT",
     "XRPUSDT",
-    "HYPEUSDT",
+    "UUSDT",
     "BNBUSDT",
-    "NVDABUSDT",
+    "STRKUSDT",
+    "DOGEUSDT",
+    "ENAUSDT",
     "NEARUSDT"
   ],
-  "symbolsUpdatedAt": "2026-12-24",
+  "symbolsUpdatedAt": "2026-12-25",
   "symbolsMeta": {
     "topN": 16,
     "minUsd": 30000000,
@@ -539,7 +540,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1798099717990,
+    "trending": 1798157317549,
     "news": 1798114119637,
     "market": 1797898126729,
     "trend": 1794964121240,
