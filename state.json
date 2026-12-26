@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "bmovers_2026-11-19_PIPPIN59_MMT52_IRYS48_PIEVERSE40_BTW26_BREV-25_INJ-4_ASTER-3_FIL-3_ZEC-2",
     "foresight_118080",
     "trending_2026-11-19_BTC_PEARL_IRYS_PENGU_LIT_HYPE",
     "foresight_118088",
@@ -199,19 +198,14 @@
     "news_8eh91m",
     "trending_2026-12-26_BTC_ONDO_SUI_SOL_NEAR_STRK",
     "news_bxszwu",
-    "trending_2026-12-26_MOVE_LIT_BTC_SKYAI_CC_HYPE"
+    "trending_2026-12-26_MOVE_LIT_BTC_SKYAI_CC_HYPE",
+    "news_1kjhhiy"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1798272527158,
-  "todayPosted": 3,
+  "lastPostAt": 1798286924831,
+  "todayPosted": 4,
   "todayKey": "Sat Dec 26 2026",
   "postHistory": [
-    {
-      "id": 398664331838128,
-      "kind": "news",
-      "at": 1797221359263,
-      "text": "Blockstream 在 Liquid Network 测试网开放了 Simplicity Lending 应用。这是一款基于 Simplicity 智能合约的点对点借贷工具，支持用户以 LBTC 作为抵押品借入 USDT。借款人能自行设定借款金额、费用及贷款期限，并将 LBTC 转入合约作为超额抵押，贷款人则直接从钱包挑选合适的借款要约出资。每笔贷款都是独立合约，互不影响。\n\n我看这条消息应该"
-    },
     {
       "id": 398723192966742,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1798272527158,
       "text": "🔥 MOVE +44.2% / HYPE -1.8%，两端差 46.0 个点\n\n1. MOVE (+44.2%)\n2. LIT (+4.2%)\n3. BTC (-1.8%)\n4. SKYAI (+29.7%)\n5. CC (+8.1%)\n6. HYPE (-1.8%)\n\n榜首 MOVE 大涨 44.2%，垫底的 HYPE 则下跌 1.8%，榜单两端相差 46.0 个百分点。六只币种里四只录得上涨"
+    },
+    {
+      "id": 403028888558757,
+      "kind": "news",
+      "at": 1798286924831,
+      "text": "Hyperliquid上那个30天亏了700万美元的老哥又动手了，刚平掉BTC空单亏掉6.66万美元，转头就用25倍杠杆开了450.66枚BTC的多单，总值2226万美元。这人历史累计亏了332万美元，胜率只有50.51%。\n\n照我看来这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n这种消息你们一般等不等后续确认？\n\n$BTC "
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-26",
   "timelineIdx": 0,
-  "timelineSentCount": 3,
+  "timelineSentCount": 4,
   "timelineDay": "2026-12-26",
-  "lastRunAt": 1798272509330,
-  "lastFetchAt": 1798272509330,
+  "lastRunAt": 1798286911698,
+  "lastFetchAt": 1798286911698,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -538,7 +538,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1798272527158,
-    "news": 1798258139207,
+    "news": 1798286924831,
     "market": 1797898126729,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
