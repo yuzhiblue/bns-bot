@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trending_2026-11-19_PEARL_BTC_HYPE_ETH_BP_PENGU",
     "foresight_118070",
     "bmovers_2026-11-19_PIPPIN59_MMT52_IRYS48_PIEVERSE40_BTW26_BREV-25_INJ-4_ASTER-3_FIL-3_ZEC-2",
     "foresight_118080",
@@ -199,19 +198,14 @@
     "foresight_120936",
     "trending_2026-12-25_SOL_ETH_LIT_HYPE_GALA_SUI",
     "news_8eh91m",
-    "trending_2026-12-26_BTC_ONDO_SUI_SOL_NEAR_STRK"
+    "trending_2026-12-26_BTC_ONDO_SUI_SOL_NEAR_STRK",
+    "news_bxszwu"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1798243720045,
-  "todayPosted": 1,
+  "lastPostAt": 1798258139206,
+  "todayPosted": 2,
   "todayKey": "Sat Dec 26 2026",
   "postHistory": [
-    {
-      "id": 398428215579574,
-      "kind": "news",
-      "at": 1797163713690,
-      "text": "比特币跌势还在延续，SkyBridge Capital 创始人 Anthony Scaramucci 认为价格可能跌至 3 万美元出头。自 2025 年 10 月触及约 12.6 万美元的历史高点以来，币价已累计下跌超 50%，并在 12 月 5 日一度下探至 40,876 美元。上一次跌破 4 万美元还是 2024 年 1 月的事。\n\n我觉得这条消息里 BTC 是最直接的关联标的，接下来应该确认"
-    },
     {
       "id": 398605165604294,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1798243720045,
       "text": "🔥 BTC +1.3% / STRK -5.8%，两端差 7.1 个点\n\n1. BTC (+1.3%)\n2. ONDO (-3.2%)\n3. SUI (+0.6%)\n4. SOL (+0.2%)\n5. NEAR (+0.5%)\n6. STRK (-5.8%)\n\nBTC 24h涨1.3%，STRK 24h跌5.8%，两端价差7.1个百分点。榜单六只币种中五涨一跌，且前四位均为主流币。\n\n我看冲得最"
+    },
+    {
+      "id": 402910982590568,
+      "kind": "news",
+      "at": 1798258139207,
+      "text": "蚂蚁集团开源Ling-3.3-flash模型，支持100万上下文\n\nPANews 12月26日消息，蚂蚁集团旗下Ant Ling在X平台发帖称，现已开源原生多模态MoE模型Ling-3.3-flash，总参数5600亿、每Token激活250亿，支持100万Token上下文，API即将上线。相比Ling-3.2-flash，该模型在科学推理、多步任务及复杂PDF解析上有所提升；搭配DSpark在8"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-26",
   "timelineIdx": 0,
-  "timelineSentCount": 1,
+  "timelineSentCount": 2,
   "timelineDay": "2026-12-26",
-  "lastRunAt": 1798243707416,
-  "lastFetchAt": 1798243707416,
+  "lastRunAt": 1798258126255,
+  "lastFetchAt": 1798258126255,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -538,7 +538,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1798243720045,
-    "news": 1798200546991,
+    "news": 1798258139207,
     "market": 1797898126729,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
