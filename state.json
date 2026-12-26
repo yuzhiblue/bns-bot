@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "foresight_118070",
     "bmovers_2026-11-19_PIPPIN59_MMT52_IRYS48_PIEVERSE40_BTW26_BREV-25_INJ-4_ASTER-3_FIL-3_ZEC-2",
     "foresight_118080",
     "trending_2026-11-19_BTC_PEARL_IRYS_PENGU_LIT_HYPE",
@@ -199,19 +198,14 @@
     "trending_2026-12-25_SOL_ETH_LIT_HYPE_GALA_SUI",
     "news_8eh91m",
     "trending_2026-12-26_BTC_ONDO_SUI_SOL_NEAR_STRK",
-    "news_bxszwu"
+    "news_bxszwu",
+    "trending_2026-12-26_MOVE_LIT_BTC_SKYAI_CC_HYPE"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1798258139206,
-  "todayPosted": 2,
+  "lastPostAt": 1798272527158,
+  "todayPosted": 3,
   "todayKey": "Sat Dec 26 2026",
   "postHistory": [
-    {
-      "id": 398605165604294,
-      "kind": "trending",
-      "at": 1797206914347,
-      "text": "🔥 KAS +7.8% / PONS -2.5%，两端差 10.4 个点\n\n1. BTC (-0.0%)\n2. ZEC (+1.1%)\n3. NEAR (+1.5%)\n4. PONS (-2.5%)\n5. KAS (+7.8%)\n6. SOL (+0.6%)\n\n涨幅第一的KAS上涨7.8%，跌幅第一的PONS下跌2.5%，两端价差达10.4个百分点。六只币种中有五只收涨，显示中小市值资产占据主导"
-    },
     {
       "id": 398664331838128,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1798258139207,
       "text": "蚂蚁集团开源Ling-3.3-flash模型，支持100万上下文\n\nPANews 12月26日消息，蚂蚁集团旗下Ant Ling在X平台发帖称，现已开源原生多模态MoE模型Ling-3.3-flash，总参数5600亿、每Token激活250亿，支持100万Token上下文，API即将上线。相比Ling-3.2-flash，该模型在科学推理、多步任务及复杂PDF解析上有所提升；搭配DSpark在8"
+    },
+    {
+      "id": 402969915607219,
+      "kind": "trending",
+      "at": 1798272527158,
+      "text": "🔥 MOVE +44.2% / HYPE -1.8%，两端差 46.0 个点\n\n1. MOVE (+44.2%)\n2. LIT (+4.2%)\n3. BTC (-1.8%)\n4. SKYAI (+29.7%)\n5. CC (+8.1%)\n6. HYPE (-1.8%)\n\n榜首 MOVE 大涨 44.2%，垫底的 HYPE 则下跌 1.8%，榜单两端相差 46.0 个百分点。六只币种里四只录得上涨"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-26",
   "timelineIdx": 0,
-  "timelineSentCount": 2,
+  "timelineSentCount": 3,
   "timelineDay": "2026-12-26",
-  "lastRunAt": 1798258126255,
-  "lastFetchAt": 1798258126255,
+  "lastRunAt": 1798272509330,
+  "lastFetchAt": 1798272509330,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -537,7 +537,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1798243720045,
+    "trending": 1798272527158,
     "news": 1798258139207,
     "market": 1797898126729,
     "trend": 1794964121240,
