@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "movers_2026-11-19_ZEC",
     "trending_2026-11-19_PEARL_BTC_HYPE_ETH_BP_PENGU",
     "foresight_118070",
     "bmovers_2026-11-19_PIPPIN59_MMT52_IRYS48_PIEVERSE40_BTW26_BREV-25_INJ-4_ASTER-3_FIL-3_ZEC-2",
@@ -199,19 +198,14 @@
     "trending_2026-12-25_BTC_TRUMP_ZEC_XRP_STRK_VVV",
     "foresight_120936",
     "trending_2026-12-25_SOL_ETH_LIT_HYPE_GALA_SUI",
-    "news_8eh91m"
+    "news_8eh91m",
+    "trending_2026-12-26_BTC_ONDO_SUI_SOL_NEAR_STRK"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1798200546991,
-  "todayPosted": 4,
-  "todayKey": "Fri Dec 25 2026",
+  "lastPostAt": 1798243720045,
+  "todayPosted": 1,
+  "todayKey": "Sat Dec 26 2026",
   "postHistory": [
-    {
-      "id": 398369277810925,
-      "kind": "trending",
-      "at": 1797149324579,
-      "text": "🔥 BTW +17.1% / PEPE +0.4%，两端差 16.7 个点\n\n1. PENGU (+2.0%)\n2. BTW (+17.1%)\n3. BTC (+2.4%)\n4. PONS (+13.0%)\n5. PEPE (+0.4%)\n6. PUMP (+6.3%)\n\nBitway（BTW）24小时上涨17.1%，远高于Pepe（PEPE）的0.4%，两者价差达16.7个百分点。榜单中Bit"
-    },
     {
       "id": 398428215579574,
       "kind": "news",
@@ -505,34 +499,37 @@
       "kind": "news",
       "at": 1798200546991,
       "text": "2.82亿美元，平安夜比特币现货ETF单日净流入创近期新高，直接抹掉了前两天的2.94亿美元净流出。投资者在周一、周二集中撤资后，周四突然转向，把假期缩短交易周的最终结果拉回正数7.6百万美元净流入。\n\n我的看法是这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n有人看到原文了吗，我想再确认下具体时间点\n\n$BTC #加密资讯"
+    },
+    {
+      "id": 402851921626643,
+      "kind": "trending",
+      "at": 1798243720045,
+      "text": "🔥 BTC +1.3% / STRK -5.8%，两端差 7.1 个点\n\n1. BTC (+1.3%)\n2. ONDO (-3.2%)\n3. SUI (+0.6%)\n4. SOL (+0.2%)\n5. NEAR (+0.5%)\n6. STRK (-5.8%)\n\nBTC 24h涨1.3%，STRK 24h跌5.8%，两端价差7.1个百分点。榜单六只币种中五涨一跌，且前四位均为主流币。\n\n我看冲得最"
     }
   ],
   "timeline": [
-    1798156800000,
-    1798171200000,
-    1798185600000,
-    1798200000000
+    1798243200000,
+    1798257600000,
+    1798272000000,
+    1798286400000
   ],
-  "timelineKey": "2026-12-25",
+  "timelineKey": "2026-12-26",
   "timelineIdx": 0,
-  "timelineSentCount": 4,
-  "timelineDay": "2026-12-25",
-  "lastRunAt": 1798200529812,
-  "lastFetchAt": 1798200529812,
+  "timelineSentCount": 1,
+  "timelineDay": "2026-12-26",
+  "lastRunAt": 1798243707416,
+  "lastFetchAt": 1798243707416,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
     "SOLUSDT",
     "ZECUSDT",
     "XRPUSDT",
-    "UUSDT",
     "BNBUSDT",
-    "STRKUSDT",
-    "DOGEUSDT",
-    "ENAUSDT",
-    "NEARUSDT"
+    "UUSDT",
+    "HYPEUSDT"
   ],
-  "symbolsUpdatedAt": "2026-12-25",
+  "symbolsUpdatedAt": "2026-12-26",
   "symbolsMeta": {
     "topN": 16,
     "minUsd": 30000000,
@@ -540,7 +537,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1798186122805,
+    "trending": 1798243720045,
     "news": 1798200546991,
     "market": 1797898126729,
     "trend": 1794964121240,
