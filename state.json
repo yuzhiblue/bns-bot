@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_1iro3yz",
     "trending_2026-11-19_WASTED_PEARL_LUCIA_IRYS_VVV_BTC",
     "news_1ngb8o9",
     "bmovers_2026-11-19_NAORIS43_VELVET37_EVAA33_IRYS31_HUMA22_BREV-9_ZKC-7_ASTER-5_AKE-5_PIPPIN-4",
@@ -199,19 +198,14 @@
     "news_1kjhhiy",
     "trending_2026-12-27_TRUMP_LIT_HYPE_BTC_TAO_PUMP",
     "foresight_121021",
-    "trending_2026-12-27_ONDO_BTC_MAGMA_PI_SUI_STRK"
+    "trending_2026-12-27_ONDO_BTC_MAGMA_PI_SUI_STRK",
+    "news_d95ttg"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1798358926356,
-  "todayPosted": 3,
+  "lastPostAt": 1798373334645,
+  "todayPosted": 4,
   "todayKey": "Sun Dec 27 2026",
   "postHistory": [
-    {
-      "id": 399018140477154,
-      "kind": "news",
-      "at": 1797307738303,
-      "text": "Coinspect 创始人 Juliano Rizzo 披露的 NDSS 论文显示，研究团队从超过 100 亿个 ECDSA、Schnorr 和 EdDSA 签名中恢复了约 41 万个私钥，涉及约 660 万美元加密资产。数据显示 98% 的暴露价值集中在 678 个比特币 Taproot 密钥上，受影响链包括比特币、以太坊、Solana 和 Cardano，相关 nonce 偏差与 Ledger"
-    },
     {
       "id": 399077052526465,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1798358926356,
       "text": "🔥 MAGMA +76.2% / ONDO -1.6%，两端差 77.8 个点\n\n1. ONDO (-1.6%)\n2. BTC (+0.8%)\n3. MAGMA (+76.2%)\n4. PI (+2.4%)\n5. SUI (-0.1%)\n6. STRK (+5.3%)\n\n榜单两端分化明显，MAGMA 24h 上涨 76.2% 与 ONDO 下跌 1.6% 之间相差 77.8 个百分点。六只币种中"
+    },
+    {
+      "id": 403382823088987,
+      "kind": "news",
+      "at": 1798373334645,
+      "text": "数据：HBAR、BTW、CARDS等代币下周将迎来大额解锁，其中HBAR解锁价值近1.79亿美元\n\nPANews 12月27日消息，Token Unlocks数据显示，HBAR、BTW、CARDS等代币下周将迎来大额解锁，其中： Hedera（HBAR）将于北京时间12月31日上午8点解锁约38.3亿枚代币，与流通量的比值约为8.90%，价值约1.79亿美元。 Bitway（BTW）将于北京时间1"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-27",
   "timelineIdx": 0,
-  "timelineSentCount": 3,
+  "timelineSentCount": 4,
   "timelineDay": "2026-12-27",
-  "lastRunAt": 1798358909077,
-  "lastFetchAt": 1798358909077,
+  "lastRunAt": 1798373317351,
+  "lastFetchAt": 1798373317351,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -535,7 +535,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1798358926356,
-    "news": 1798344523103,
+    "news": 1798373334645,
     "market": 1797898126729,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
