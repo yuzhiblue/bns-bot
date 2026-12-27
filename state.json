@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "foresight_118088",
     "news_1iro3yz",
     "trending_2026-11-19_WASTED_PEARL_LUCIA_IRYS_VVV_BTC",
     "news_1ngb8o9",
@@ -199,19 +198,14 @@
     "trending_2026-12-26_MOVE_LIT_BTC_SKYAI_CC_HYPE",
     "news_1kjhhiy",
     "trending_2026-12-27_TRUMP_LIT_HYPE_BTC_TAO_PUMP",
-    "foresight_121021"
+    "foresight_121021",
+    "trending_2026-12-27_ONDO_BTC_MAGMA_PI_SUI_STRK"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1798344523103,
-  "todayPosted": 2,
+  "lastPostAt": 1798358926356,
+  "todayPosted": 3,
   "todayKey": "Sun Dec 27 2026",
   "postHistory": [
-    {
-      "id": 398959097641265,
-      "kind": "trending",
-      "at": 1797293323556,
-      "text": "🔥 STRK +10.0% / ZEC -12.4%，两端差 22.4 个点\n\n1. BTC (-3.9%)\n2. ZEC (-12.4%)\n3. STRK (+10.0%)\n4. TAO (-2.7%)\n5. PENGU (-7.1%)\n6. SOL (-2.8%)\n\nStarknet(STRK) 24h上涨10.0%，与下跌12.4%的Zcash(ZEC)形成22.4个百分点的价差对比。榜单"
-    },
     {
       "id": 399018140477154,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1798344523103,
       "text": "BTC这边 Metaplanet 又进了一批货，Onchain Lens 监测到他们接收了 2,272 枚 BTC，价值约 1.12 亿美元。这笔钱主要来源挺集中，其中 1,972 枚 BTC（价值约 9,734 万美元）直接来自 QCP Capital。他们那个追踪钱包现在躺着 25,837 枚 BTC，价值约 12.7 亿美元。不过 12 月 4 日 Metaplanet 刚宣布过可能出售其约"
+    },
+    {
+      "id": 403323806740505,
+      "kind": "trending",
+      "at": 1798358926356,
+      "text": "🔥 MAGMA +76.2% / ONDO -1.6%，两端差 77.8 个点\n\n1. ONDO (-1.6%)\n2. BTC (+0.8%)\n3. MAGMA (+76.2%)\n4. PI (+2.4%)\n5. SUI (-0.1%)\n6. STRK (+5.3%)\n\n榜单两端分化明显，MAGMA 24h 上涨 76.2% 与 ONDO 下跌 1.6% 之间相差 77.8 个百分点。六只币种中"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-27",
   "timelineIdx": 0,
-  "timelineSentCount": 2,
+  "timelineSentCount": 3,
   "timelineDay": "2026-12-27",
-  "lastRunAt": 1798344508708,
-  "lastFetchAt": 1798344508708,
+  "lastRunAt": 1798358909077,
+  "lastFetchAt": 1798358909077,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -534,7 +534,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1798330118508,
+    "trending": 1798358926356,
     "news": 1798344523103,
     "market": 1797898126729,
     "trend": 1794964121240,
