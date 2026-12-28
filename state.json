@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_1ngb8o9",
     "bmovers_2026-11-19_NAORIS43_VELVET37_EVAA33_IRYS31_HUMA22_BREV-9_ZKC-7_ASTER-5_AKE-5_PIPPIN-4",
     "foresight_118146",
     "trending_2026-11-20_WASTED_LUCIA_TRUMP_PEARL_SKY_EVAA",
@@ -199,19 +198,14 @@
     "foresight_121021",
     "trending_2026-12-27_ONDO_BTC_MAGMA_PI_SUI_STRK",
     "news_d95ttg",
-    "trending_2026-12-28_TAO_BTC_SPX_PEARL_HYPE"
+    "trending_2026-12-28_TAO_BTC_SPX_PEARL_HYPE",
+    "foresight_121053"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1798416527630,
-  "todayPosted": 1,
+  "lastPostAt": 1798430923446,
+  "todayPosted": 2,
   "todayKey": "Mon Dec 28 2026",
   "postHistory": [
-    {
-      "id": 399136013580023,
-      "kind": "news",
-      "at": 1797336515917,
-      "text": "GoPlus 提醒微软 IIS 及 .NET Framework 出了个 CVSS 9.8 的高危漏洞组合，已经有在野利用了。这个 CVE-2026-142748 是 .NET Framework 上的远程代码执行问题，默认配置就可能中招，光更新 .NET 还修不干净，得装 12 月 10 日 Windows 更新才行。现在活跃利用行为都出来了，跑着相关服务的节点最好去查查日志，别等黑客动手了再慌"
-    },
     {
       "id": 399312991819085,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1798416527630,
       "text": "🔥 SPX +3.9% / PEARL -6.5%，两端差 10.4 个点\n\n1. TAO (-2.0%)\n2. BTC (-0.0%)\n3. SPX (+3.9%)\n4. PEARL (-6.5%)\n5. HYPE (-0.2%)\n\nSPX24小时上涨3.9%，PEARL下跌6.5%，两者涨跌幅差10.4个百分点。榜单前五中仅SPX上涨，其余四只代币跌势温和或持平。主流币BTC基本走平，中小市"
+    },
+    {
+      "id": 403618706777644,
+      "kind": "news",
+      "at": 1798430923446,
+      "text": "上周（美东时间12月21日至12月24日），以太坊现货ETF净流入1679.99万美元。其中灰度（Grayscale）以太坊迷你信托ETH表现最突出，单周净流入4258.09万美元，其历史总净流入已累积至18.50亿美元。排在第二位的是富达（Fidelity）ETF FETH，周度净流入583.03万美元。\n\n照我看来这条消息里 ETH 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-28",
   "timelineIdx": 0,
-  "timelineSentCount": 1,
+  "timelineSentCount": 2,
   "timelineDay": "2026-12-28",
-  "lastRunAt": 1798416515873,
-  "lastFetchAt": 1798416515873,
+  "lastRunAt": 1798430908957,
+  "lastFetchAt": 1798430908957,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -535,7 +535,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1798416527630,
-    "news": 1798373334645,
+    "news": 1798430923446,
     "market": 1797898126729,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
