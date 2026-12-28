@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trending_2026-11-19_WASTED_PEARL_LUCIA_IRYS_VVV_BTC",
     "news_1ngb8o9",
     "bmovers_2026-11-19_NAORIS43_VELVET37_EVAA33_IRYS31_HUMA22_BREV-9_ZKC-7_ASTER-5_AKE-5_PIPPIN-4",
     "foresight_118146",
@@ -199,19 +198,14 @@
     "trending_2026-12-27_TRUMP_LIT_HYPE_BTC_TAO_PUMP",
     "foresight_121021",
     "trending_2026-12-27_ONDO_BTC_MAGMA_PI_SUI_STRK",
-    "news_d95ttg"
+    "news_d95ttg",
+    "trending_2026-12-28_TAO_BTC_SPX_PEARL_HYPE"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1798373334645,
-  "todayPosted": 4,
-  "todayKey": "Sun Dec 27 2026",
+  "lastPostAt": 1798416527630,
+  "todayPosted": 1,
+  "todayKey": "Mon Dec 28 2026",
   "postHistory": [
-    {
-      "id": 399077052526465,
-      "kind": "trending",
-      "at": 1797322121109,
-      "text": "🔥 STRK +11.1% / PI -13.6%，两端差 24.7 个点\n\n1. BTC (-6.7%)\n2. SOL (-4.7%)\n3. ZEC (-12.7%)\n4. SUI (-7.6%)\n5. STRK (+11.1%)\n6. PI (-13.6%)\n\nSTarknet(STRK) 24h 上涨 11.1%，而 Pi Network(PI) 下跌 13.6%，两端涨跌幅相差 24.7"
-    },
     {
       "id": 399136013580023,
       "kind": "news",
@@ -505,20 +499,26 @@
       "kind": "news",
       "at": 1798373334645,
       "text": "数据：HBAR、BTW、CARDS等代币下周将迎来大额解锁，其中HBAR解锁价值近1.79亿美元\n\nPANews 12月27日消息，Token Unlocks数据显示，HBAR、BTW、CARDS等代币下周将迎来大额解锁，其中： Hedera（HBAR）将于北京时间12月31日上午8点解锁约38.3亿枚代币，与流通量的比值约为8.90%，价值约1.79亿美元。 Bitway（BTW）将于北京时间1"
+    },
+    {
+      "id": 403559741455591,
+      "kind": "trending",
+      "at": 1798416527630,
+      "text": "🔥 SPX +3.9% / PEARL -6.5%，两端差 10.4 个点\n\n1. TAO (-2.0%)\n2. BTC (-0.0%)\n3. SPX (+3.9%)\n4. PEARL (-6.5%)\n5. HYPE (-0.2%)\n\nSPX24小时上涨3.9%，PEARL下跌6.5%，两者涨跌幅差10.4个百分点。榜单前五中仅SPX上涨，其余四只代币跌势温和或持平。主流币BTC基本走平，中小市"
     }
   ],
   "timeline": [
-    1798329600000,
-    1798344000000,
-    1798358400000,
-    1798372800000
+    1798416000000,
+    1798430400000,
+    1798444800000,
+    1798459200000
   ],
-  "timelineKey": "2026-12-27",
+  "timelineKey": "2026-12-28",
   "timelineIdx": 0,
-  "timelineSentCount": 4,
-  "timelineDay": "2026-12-27",
-  "lastRunAt": 1798373317351,
-  "lastFetchAt": 1798373317351,
+  "timelineSentCount": 1,
+  "timelineDay": "2026-12-28",
+  "lastRunAt": 1798416515873,
+  "lastFetchAt": 1798416515873,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -526,7 +526,7 @@
     "ZECUSDT",
     "XRPUSDT"
   ],
-  "symbolsUpdatedAt": "2026-12-27",
+  "symbolsUpdatedAt": "2026-12-28",
   "symbolsMeta": {
     "topN": 16,
     "minUsd": 30000000,
@@ -534,7 +534,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1798358926356,
+    "trending": 1798416527630,
     "news": 1798373334645,
     "market": 1797898126729,
     "trend": 1794964121240,
