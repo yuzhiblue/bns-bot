@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "bmovers_2026-11-19_NAORIS43_VELVET37_EVAA33_IRYS31_HUMA22_BREV-9_ZKC-7_ASTER-5_AKE-5_PIPPIN-4",
     "foresight_118146",
     "trending_2026-11-20_WASTED_LUCIA_TRUMP_PEARL_SKY_EVAA",
     "news_1tw9qp0",
@@ -199,19 +198,14 @@
     "trending_2026-12-27_ONDO_BTC_MAGMA_PI_SUI_STRK",
     "news_d95ttg",
     "trending_2026-12-28_TAO_BTC_SPX_PEARL_HYPE",
-    "foresight_121053"
+    "foresight_121053",
+    "trending_2026-12-28_BTC_PI_VVV_XRP_SUI_AAVE"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1798430923446,
-  "todayPosted": 2,
+  "lastPostAt": 1798445424220,
+  "todayPosted": 3,
   "todayKey": "Mon Dec 28 2026",
   "postHistory": [
-    {
-      "id": 399312991819085,
-      "kind": "trending",
-      "at": 1797379723488,
-      "text": "🔥 PEARL +8.8% / PI -6.1%，两端差 14.9 个点\n\n1. PENGU (+1.6%)\n2. PEARL (+8.8%)\n3. PI (-6.1%)\n4. LIT (+8.3%)\n5. MON (-0.2%)\n\nPEARL与LIT领涨分别达+8.8%与+8.3%，PI领跌达-6.1%，两端价差达14.9个百分点。榜单前五名中三只上涨、两只下跌，涨跌比3:2。上榜币种均为中小"
-    },
     {
       "id": 399372000017804,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1798430923446,
       "text": "上周（美东时间12月21日至12月24日），以太坊现货ETF净流入1679.99万美元。其中灰度（Grayscale）以太坊迷你信托ETH表现最突出，单周净流入4258.09万美元，其历史总净流入已累积至18.50亿美元。排在第二位的是富达（Fidelity）ETF FETH，周度净流入583.03万美元。\n\n照我看来这条消息里 ETH 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二"
+    },
+    {
+      "id": 403678102004279,
+      "kind": "trending",
+      "at": 1798445424220,
+      "text": "🔥 VVV -2.7% / PI -5.9%，两端差 3.2 个点\n\n1. BTC (-3.2%)\n2. PI (-5.9%)\n3. VVV (-2.7%)\n4. XRP (-4.8%)\n5. SUI (-4.7%)\n6. AAVE (-4.4%)\n\nPI 24小时下跌5.9%，VVV下跌2.7%，两端相差3.2个百分点。榜内六只代币24小时全部收跌，跌幅区间在2.7%至5.9%之间。榜单由BT"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-28",
   "timelineIdx": 0,
-  "timelineSentCount": 2,
+  "timelineSentCount": 3,
   "timelineDay": "2026-12-28",
-  "lastRunAt": 1798430908957,
-  "lastFetchAt": 1798430908957,
+  "lastRunAt": 1798445415043,
+  "lastFetchAt": 1798445415043,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -534,7 +534,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1798416527630,
+    "trending": 1798445424220,
     "news": 1798430923446,
     "market": 1797898126729,
     "trend": 1794964121240,
