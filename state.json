@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "foresight_118146",
     "trending_2026-11-20_WASTED_LUCIA_TRUMP_PEARL_SKY_EVAA",
     "news_1tw9qp0",
     "breakout_2026-11-20_NVDABlow_MMThigh",
@@ -199,19 +198,14 @@
     "news_d95ttg",
     "trending_2026-12-28_TAO_BTC_SPX_PEARL_HYPE",
     "foresight_121053",
-    "trending_2026-12-28_BTC_PI_VVV_XRP_SUI_AAVE"
+    "trending_2026-12-28_BTC_PI_VVV_XRP_SUI_AAVE",
+    "foresight_121086"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1798445424220,
-  "todayPosted": 3,
+  "lastPostAt": 1798459722548,
+  "todayPosted": 4,
   "todayKey": "Mon Dec 28 2026",
   "postHistory": [
-    {
-      "id": 399372000017804,
-      "kind": "news",
-      "at": 1797394129825,
-      "text": "DRW 的 Don Wilson 公开质疑了 Hyperliquid 的机制，他认为平台公开展示持仓及抵押品信息，导致大额仓位在流动性不足时容易被针对性交易并触发强制平仓。他还指出，Hyperliquid 允许交易者通过竞价提前获取订单数据，这一做法不符合美国监管要求。\n\n我看这条消息里 HYPE 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n对"
-    },
     {
       "id": 399431060199181,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1798445424220,
       "text": "🔥 VVV -2.7% / PI -5.9%，两端差 3.2 个点\n\n1. BTC (-3.2%)\n2. PI (-5.9%)\n3. VVV (-2.7%)\n4. XRP (-4.8%)\n5. SUI (-4.7%)\n6. AAVE (-4.4%)\n\nPI 24小时下跌5.9%，VVV下跌2.7%，两端相差3.2个百分点。榜内六只代币24小时全部收跌，跌幅区间在2.7%至5.9%之间。榜单由BT"
+    },
+    {
+      "id": 403736667896176,
+      "kind": "news",
+      "at": 1798459722548,
+      "text": "2743.34 枚 ETH，价值 428 万美元，浮亏 5.5 万。Ai 姨监测到一个 0x217 开头的新地址，在下跌途中以 1559.13 美元的价格提币，这笔仓位现在正处在水下。\n\n我觉得这条消息里 ETH 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n对普通用户到底有没有影响，你们看出来了吗？\n\n$ETH #加密资讯"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-28",
   "timelineIdx": 0,
-  "timelineSentCount": 3,
+  "timelineSentCount": 4,
   "timelineDay": "2026-12-28",
-  "lastRunAt": 1798445415043,
-  "lastFetchAt": 1798445415043,
+  "lastRunAt": 1798459711827,
+  "lastFetchAt": 1798459711827,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -535,7 +535,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1798445424220,
-    "news": 1798430923446,
+    "news": 1798459722548,
     "market": 1797898126729,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
