@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_v8mydh",
     "bmovers_2026-11-20_NAORIS51_ICNT32_IRYS27_EVAA25_BTW21_PIEVERSE-14_ZKC-13_BREV-11_SKY-9_ASTER-6",
     "news_110vo7e",
     "trending_2026-11-20_WASTED_LUCIA_TRUMP_BTC_PENGU_MON",
@@ -199,19 +198,14 @@
     "foresight_121086",
     "trending_2026-12-29_VVV_ZEC_PEARL_ETH_BTC_BARD",
     "foresight_121131",
-    "trending_2026-12-29_VVV_BTC_PUMP_ONDO_MAGMA_ZEC"
+    "trending_2026-12-29_VVV_BTC_PUMP_ONDO_MAGMA_ZEC",
+    "news_147s7n6"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1798531719772,
-  "todayPosted": 3,
+  "lastPostAt": 1798546124432,
+  "todayPosted": 4,
   "todayKey": "Tue Dec 29 2026",
   "postHistory": [
-    {
-      "id": 399725848207702,
-      "kind": "news",
-      "at": 1797480518527,
-      "text": "最高人民法院发布依法惩处洗钱犯罪典型案例，案例六涉及利用虚拟货币洗钱。被告人郝某在 2017 年至 2023 年间利用职务便利收受比特币等虚拟货币，折合人民币 740 余万元。他通过他人账户变卖并套现 700 余万元，用于购房和还债，最终被北京市第二中级人民法院判处有期徒刑十一年，罚金 130 万元。官方案例把加密货币洗钱路径定得这么细，监管层面的风控逻辑算是彻底清晰了。\n\n我觉得这条消息里 BT"
-    },
     {
       "id": 399784855262368,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1798531719772,
       "text": "🔥 MAGMA +65.9% / BTC +1.1%，两端差 64.8 个点\n\n1. VVV (+17.2%)\n2. BTC (+1.1%)\n3. PUMP (+12.4%)\n4. ONDO (+1.9%)\n5. MAGMA (+65.9%)\n6. ZEC (+4.7%)\n\nMAGMA 24小时上涨65.9%，而榜单中涨幅最低的BTC仅上涨1.1%，两者相差64.8个百分点。榜单包含3个涨幅超过"
+    },
+    {
+      "id": 404090569971402,
+      "kind": "news",
+      "at": 1798546124432,
+      "text": "2026年的加密市场排行榜里，Hyperliquid、Pump.fun、Zcash和Monero靠着回购和隐私特性跑赢了大盘，比特币、XRP和特朗普相关的WLFI则表现低迷。\n\n我觉得这条消息里 XRP 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n你们觉得还会有第二条公告吗？\n\n$XRP $HYPE #加密资讯"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-29",
   "timelineIdx": 0,
-  "timelineSentCount": 3,
+  "timelineSentCount": 4,
   "timelineDay": "2026-12-29",
-  "lastRunAt": 1798531710365,
-  "lastFetchAt": 1798531710365,
+  "lastRunAt": 1798546109308,
+  "lastFetchAt": 1798546109308,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -536,7 +536,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1798531719772,
-    "news": 1798517320726,
+    "news": 1798546124432,
     "market": 1797898126729,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
