@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "breakout_2026-11-20_NVDABlow_MMThigh",
     "news_v8mydh",
     "bmovers_2026-11-20_NAORIS51_ICNT32_IRYS27_EVAA25_BTW21_PIEVERSE-14_ZKC-13_BREV-11_SKY-9_ASTER-6",
     "news_110vo7e",
@@ -199,19 +198,14 @@
     "trending_2026-12-28_BTC_PI_VVV_XRP_SUI_AAVE",
     "foresight_121086",
     "trending_2026-12-29_VVV_ZEC_PEARL_ETH_BTC_BARD",
-    "foresight_121131"
+    "foresight_121131",
+    "trending_2026-12-29_VVV_BTC_PUMP_ONDO_MAGMA_ZEC"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1798517320726,
-  "todayPosted": 2,
+  "lastPostAt": 1798531719772,
+  "todayPosted": 3,
   "todayKey": "Tue Dec 29 2026",
   "postHistory": [
-    {
-      "id": 399666970946453,
-      "kind": "trending",
-      "at": 1797466144165,
-      "text": "🔥 VVV +7.5% / STRK -10.7%，两端差 18.2 个点\n\n1. ZEC (+5.7%)\n2. SOL (-1.3%)\n3. BTC (-0.6%)\n4. XRP (-1.1%)\n5. STRK (-10.7%)\n6. VVV (+7.5%)\n\nVVV +7.5% 与 STRK -10.7% 的两端价差 18.2 个百分点。6 个币种中 2 涨 4 跌，主流币 BTC 与 SO"
-    },
     {
       "id": 399725848207702,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1798517320726,
       "text": "Clanker 在 11 月 3 日重启前已把旧版和新版手续费全切走了。Bankr 创始人 deployer 跟踪 O 代币资金流向发现，超过 95% 的手续费进了与 o1.exchange Launchpad 手续费钱包相同的三个私人提现钱包。与此同时，Clanker 停了 CLANKER 回购，开始反向卖，v5 合约里单钱包还能紧急提走分红池全部资金。\n\n照我看来这条消息应该先放进观察位，等后"
+    },
+    {
+      "id": 404031568466488,
+      "kind": "trending",
+      "at": 1798531719772,
+      "text": "🔥 MAGMA +65.9% / BTC +1.1%，两端差 64.8 个点\n\n1. VVV (+17.2%)\n2. BTC (+1.1%)\n3. PUMP (+12.4%)\n4. ONDO (+1.9%)\n5. MAGMA (+65.9%)\n6. ZEC (+4.7%)\n\nMAGMA 24小时上涨65.9%，而榜单中涨幅最低的BTC仅上涨1.1%，两者相差64.8个百分点。榜单包含3个涨幅超过"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-29",
   "timelineIdx": 0,
-  "timelineSentCount": 2,
+  "timelineSentCount": 3,
   "timelineDay": "2026-12-29",
-  "lastRunAt": 1798517307931,
-  "lastFetchAt": 1798517307931,
+  "lastRunAt": 1798531710365,
+  "lastFetchAt": 1798531710365,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -535,7 +535,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1798502923131,
+    "trending": 1798531719772,
     "news": 1798517320726,
     "market": 1797898126729,
     "trend": 1794964121240,
