@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_ym5kmv",
     "bmovers_2026-11-20_IRYS33_NAORIS30_EVAA30_ICNT29_BTW22_PIEVERSE-13_SKY-6_ENA-6_BREV-5_UNI-4",
     "news_1dwgkca",
     "breakout_2026-11-20_BTClow_NVDABlow_PEPElow",
@@ -199,19 +198,14 @@
     "news_147s7n6",
     "trending_2026-12-30_MAGMA_VVV_HYPE_STRK_BTC_NEAR",
     "foresight_121226",
-    "trending_2026-12-30_TAO_MAGMA_BANANA_VVV_HYPE_SKYAI"
+    "trending_2026-12-30_TAO_MAGMA_BANANA_VVV_HYPE_SKYAI",
+    "news_1cpqiwt"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1798618118071,
-  "todayPosted": 3,
+  "lastPostAt": 1798632541609,
+  "todayPosted": 4,
   "todayKey": "Wed Dec 30 2026",
   "postHistory": [
-    {
-      "id": 400079740988143,
-      "kind": "news",
-      "at": 1797566918132,
-      "text": "越南财政部第165/2026/TT-BTC号通知规定，加密资产交易平台必须公开至少三档最优买卖报价，并每日向越南国家证券委员会报告前一交易日的交易情况。新规涵盖了服务提供商、发行机构及投资者等主体，且明确要求每日向越南国家证券委员会报告前一交易日的交易情况。这些披露要求将于12月18日起正式生效。\n\n我的看法是这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，"
-    },
     {
       "id": 400138759536984,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1798618118072,
       "text": "🔥 MAGMA +376.6% / SKYAI -55.2%，两端差 431.9 个点\n\n1. TAO (-7.2%)\n2. MAGMA (+376.6%)\n3. BANANA (+104.5%)\n4. VVV (-4.3%)\n5. HYPE (-5.0%)\n6. SKYAI (-55.2%)\n\n榜单中涨幅榜首的MAGMA 24小时上涨376.6%，与跌幅榜首的SKYAI下跌55.2%形成鲜明对"
+    },
+    {
+      "id": 404444534744675,
+      "kind": "news",
+      "at": 1798632541609,
+      "text": "现货比特币 ETF 几乎肯定会出现第一年的净流出。 摩根士丹利、贝莱德和 Bitwise 今年都推出了新的加密货币基金，通道在拓宽，但钱正在加速离场。 2026年这一年的账算是算清楚了。\n\n我认为这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n这种消息你们一般等不等后续确认？\n\n$BTC #加密资讯"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-30",
   "timelineIdx": 0,
-  "timelineSentCount": 3,
+  "timelineSentCount": 4,
   "timelineDay": "2026-12-30",
-  "lastRunAt": 1798618108410,
-  "lastFetchAt": 1798618108410,
+  "lastRunAt": 1798632531550,
+  "lastFetchAt": 1798632531550,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -538,7 +538,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1798618118072,
-    "news": 1798603733653,
+    "news": 1798632541609,
     "market": 1797898126729,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
