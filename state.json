@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_110vo7e",
     "trending_2026-11-20_WASTED_LUCIA_TRUMP_BTC_PENGU_MON",
     "news_ym5kmv",
     "bmovers_2026-11-20_IRYS33_NAORIS30_EVAA30_ICNT29_BTW22_PIEVERSE-13_SKY-6_ENA-6_BREV-5_UNI-4",
@@ -199,19 +198,14 @@
     "foresight_121131",
     "trending_2026-12-29_VVV_BTC_PUMP_ONDO_MAGMA_ZEC",
     "news_147s7n6",
-    "trending_2026-12-30_MAGMA_VVV_HYPE_STRK_BTC_NEAR"
+    "trending_2026-12-30_MAGMA_VVV_HYPE_STRK_BTC_NEAR",
+    "foresight_121226"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1798589315913,
-  "todayPosted": 1,
+  "lastPostAt": 1798603733653,
+  "todayPosted": 2,
   "todayKey": "Wed Dec 30 2026",
   "postHistory": [
-    {
-      "id": 399843832876288,
-      "kind": "news",
-      "at": 1797509323379,
-      "text": "11月25日到现在，那个巨鲸地址向币安充了118.43枚WBTC，价值约532.7万美元。@ai_9684xtpa 监测到他疑似已抛售448.32枚WBTC和10,120.77枚ETH，总金额超3,645万美元。ETH那边四天没动了，资金还是集中在WBTC出货上。\n\n照我看来这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n你们觉"
-    },
     {
       "id": 400020778184453,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1798589315913,
       "text": "🔥 MAGMA +237.2% / HYPE -5.9%，两端差 243.1 个点\n\n1. MAGMA (+237.2%)\n2. VVV (-3.0%)\n3. HYPE (-5.9%)\n4. STRK (+8.8%)\n5. BTC (-1.9%)\n6. NEAR (+3.6%)\n\nMAGMA 24小时大涨 237.2%，HYPE 同期下跌 5.9%，两者价差达 243.1 个百分点。榜单前五名中"
+    },
+    {
+      "id": 404326537323728,
+      "kind": "news",
+      "at": 1798603733653,
+      "text": "39,498 枚 VVV，价值约 143 万美元，这是 Arthur Hayes 过去四天从 B2C2 Group、FalconX 和 Flowdesk 手里累计拿下的筹码。最新消息是，他刚从 B2C2 Group 收到 8,273 枚 VVV，这笔货价值约 30 万美元。目前 Arthur Hayes 手里总共握着 64,304 枚 VVV，对应价值约 233 万美元。\n\n我认为这条消息应该先放"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-30",
   "timelineIdx": 0,
-  "timelineSentCount": 1,
+  "timelineSentCount": 2,
   "timelineDay": "2026-12-30",
-  "lastRunAt": 1798589304770,
-  "lastFetchAt": 1798589304770,
+  "lastRunAt": 1798603722207,
+  "lastFetchAt": 1798603722207,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -538,7 +538,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1798589315913,
-    "news": 1798546124432,
+    "news": 1798603733653,
     "market": 1797898126729,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
