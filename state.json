@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "bmovers_2026-11-20_IRYS33_NAORIS30_EVAA30_ICNT29_BTW22_PIEVERSE-13_SKY-6_ENA-6_BREV-5_UNI-4",
     "news_1dwgkca",
     "breakout_2026-11-20_BTClow_NVDABlow_PEPElow",
     "news_41764q",
@@ -199,19 +198,14 @@
     "trending_2026-12-30_MAGMA_VVV_HYPE_STRK_BTC_NEAR",
     "foresight_121226",
     "trending_2026-12-30_TAO_MAGMA_BANANA_VVV_HYPE_SKYAI",
-    "news_1cpqiwt"
+    "news_1cpqiwt",
+    "trending_2026-12-31_MAGMA_TAO_ENJ_ZEC_VVV_STRK"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1798632541609,
-  "todayPosted": 4,
-  "todayKey": "Wed Dec 30 2026",
+  "lastPostAt": 1798675732462,
+  "todayPosted": 1,
+  "todayKey": "Thu Dec 31 2026",
   "postHistory": [
-    {
-      "id": 400138759536984,
-      "kind": "trending",
-      "at": 1797581326966,
-      "text": "🔥 EGLD +37.5% / HYPE -3.7%，两端差 41.2 个点\n\n1. SOL (-0.9%)\n2. MON (+15.5%)\n3. EGLD (+37.5%)\n4. VVV (+2.9%)\n5. HYPE (-3.7%)\n6. ZEC (-2.2%)\n\n热搜榜前五名全部由中小市值代币占据，六只币种里四涨二跌，MultiversX(EGLD)领涨37.5%，Hyperliquid("
-    },
     {
       "id": 400197710658927,
       "kind": "news",
@@ -505,31 +499,42 @@
       "kind": "news",
       "at": 1798632541609,
       "text": "现货比特币 ETF 几乎肯定会出现第一年的净流出。 摩根士丹利、贝莱德和 Bitwise 今年都推出了新的加密货币基金，通道在拓宽，但钱正在加速离场。 2026年这一年的账算是算清楚了。\n\n我认为这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n这种消息你们一般等不等后续确认？\n\n$BTC #加密资讯"
+    },
+    {
+      "id": 404621444540323,
+      "kind": "trending",
+      "at": 1798675732462,
+      "text": "🔥 ENJ +36.7% / TAO -11.6%，两端差 48.3 个点\n\n1. MAGMA (+1.1%)\n2. TAO (-11.6%)\n3. ENJ (+36.7%)\n4. ZEC (+12.2%)\n5. VVV (+2.1%)\n6. STRK (+23.9%)\n\n榜单中 ENJ 24 小时上涨 36.7%，TAO 同期下跌 11.6%，两者表现相差 48.3 个百分点。 六支币种里四涨"
     }
   ],
   "timeline": [
-    1798588800000,
-    1798603200000,
-    1798617600000,
-    1798632000000
+    1798675200000,
+    1798689600000,
+    1798704000000,
+    1798718400000
   ],
-  "timelineKey": "2026-12-30",
+  "timelineKey": "2026-12-31",
   "timelineIdx": 0,
-  "timelineSentCount": 4,
-  "timelineDay": "2026-12-30",
-  "lastRunAt": 1798632531550,
-  "lastFetchAt": 1798632531550,
+  "timelineSentCount": 1,
+  "timelineDay": "2026-12-31",
+  "lastRunAt": 1798675716755,
+  "lastFetchAt": 1798675716755,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
     "ZECUSDT",
     "SOLUSDT",
-    "XRPUSDT",
+    "NEARUSDT",
     "HYPEUSDT",
-    "HOMEUSDT",
-    "NEARUSDT"
+    "XRPUSDT",
+    "TAOUSDT",
+    "STRKUSDT",
+    "BANANAUSDT",
+    "BNBUSDT",
+    "ENAUSDT",
+    "HOMEUSDT"
   ],
-  "symbolsUpdatedAt": "2026-12-30",
+  "symbolsUpdatedAt": "2026-12-31",
   "symbolsMeta": {
     "topN": 16,
     "minUsd": 30000000,
@@ -537,7 +542,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1798618118072,
+    "trending": 1798675732462,
     "news": 1798632541609,
     "market": 1797898126729,
     "trend": 1794964121240,
