@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_41764q",
     "trending_2026-11-20_BTC_PEARL_NEAR_ANTHROPIC_XRP_HYPE",
     "news_z0fucz",
     "bmovers_2026-11-20_EVAA37_NAORIS30_ICNT30_PIPPIN20_BARD18_IRYS-13_NEAR-11_LIT-10_ZEC-9_1000LUNC-8",
@@ -199,19 +198,14 @@
     "news_1cpqiwt",
     "trending_2026-12-31_MAGMA_TAO_ENJ_ZEC_VVV_STRK",
     "news_158dloj",
-    "trending_2026-12-31_STRK_MAGMA_TAO_BTC_ZEC_NEAR"
+    "trending_2026-12-31_STRK_MAGMA_TAO_BTC_ZEC_NEAR",
+    "news_x0trie"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1798704521274,
-  "todayPosted": 3,
+  "lastPostAt": 1798718926285,
+  "todayPosted": 4,
   "todayKey": "Thu Dec 31 2026",
   "postHistory": [
-    {
-      "id": 400433783467765,
-      "kind": "news",
-      "at": 1797653354287,
-      "text": "曾在 papertrade.xyz 盈利超 200 万美元的交易员 altoshi 向 Hyperliquid 存入 245 万枚 USDC，开出 20 倍杠杆的多头仓位，做多 1.2354 万枚 ETH，总值 1923 万美元。开仓价 1566.69 美元，清算价定在 1396.87 美元。这么大体量的杠杆单，接下来看 ETH 能不能稳住 1400 关口。\n\n我认为这条消息里 ETH 是最直接的"
-    },
     {
       "id": 400492723345968,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1798704521274,
       "text": "🔥 STRK +26.6% / TAO -5.1%，两端差 31.6 个点\n\n1. STRK (+26.6%)\n2. MAGMA (+5.4%)\n3. TAO (-5.1%)\n4. BTC (+5.3%)\n5. ZEC (+11.6%)\n6. NEAR (+11.3%)\n\n榜单中 STRK 24h 上涨 26.6%，TAO 下跌 5.1%，两者极差达 31.6 个百分点。六只币中五涨一跌，且以 "
+    },
+    {
+      "id": 404798366365182,
+      "kind": "news",
+      "at": 1798718926285,
+      "text": "2026年倒数第二个交易日，比特币ETF录得5300万美元净流入。 不过美国现货比特币 ETF 有望迎来自 2024 年推出以来的第一年净流出，今年迄今投资者已撤资 73.4 亿美元。\n\n我的看法是这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n我第一反应是没看懂，你们呢？\n\n$BTC #加密资讯"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-31",
   "timelineIdx": 0,
-  "timelineSentCount": 3,
+  "timelineSentCount": 4,
   "timelineDay": "2026-12-31",
-  "lastRunAt": 1798704510876,
-  "lastFetchAt": 1798704510876,
+  "lastRunAt": 1798718916727,
+  "lastFetchAt": 1798718916727,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -543,7 +543,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1798704521274,
-    "news": 1798690124435,
+    "news": 1798718926285,
     "market": 1797898126729,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
