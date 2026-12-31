@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_1dwgkca",
     "breakout_2026-11-20_BTClow_NVDABlow_PEPElow",
     "news_41764q",
     "trending_2026-11-20_BTC_PEARL_NEAR_ANTHROPIC_XRP_HYPE",
@@ -199,19 +198,14 @@
     "foresight_121226",
     "trending_2026-12-30_TAO_MAGMA_BANANA_VVV_HYPE_SKYAI",
     "news_1cpqiwt",
-    "trending_2026-12-31_MAGMA_TAO_ENJ_ZEC_VVV_STRK"
+    "trending_2026-12-31_MAGMA_TAO_ENJ_ZEC_VVV_STRK",
+    "news_158dloj"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1798675732462,
-  "todayPosted": 1,
+  "lastPostAt": 1798690124435,
+  "todayPosted": 2,
   "todayKey": "Thu Dec 31 2026",
   "postHistory": [
-    {
-      "id": 400197710658927,
-      "kind": "news",
-      "at": 1797595719321,
-      "text": "0x70B 开头的新地址刚收了 51.5715 枚 BTC 换成的 1599.13 枚 ETH，价值约 230.3 万美元。Ai 姨 监测显示，该地址疑似就是那个从 12 月 12 日起一直在把 BTC 仓换成 ETH 的巨鲸。如果真是同一伙人，目前累计建仓 8656 枚 ETH，总价值约 1238.3 万美元。\n\n照我看来这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再"
-    },
     {
       "id": 400374682340583,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1798675732462,
       "text": "🔥 ENJ +36.7% / TAO -11.6%，两端差 48.3 个点\n\n1. MAGMA (+1.1%)\n2. TAO (-11.6%)\n3. ENJ (+36.7%)\n4. ZEC (+12.2%)\n5. VVV (+2.1%)\n6. STRK (+23.9%)\n\n榜单中 ENJ 24 小时上涨 36.7%，TAO 同期下跌 11.6%，两者表现相差 48.3 个百分点。 六支币种里四涨"
+    },
+    {
+      "id": 404680394000267,
+      "kind": "news",
+      "at": 1798690124435,
+      "text": "比特币周四早上一度冲破51000美元，直接触发3.5亿美元空头清算。这波上涨发生在量子安全进展落地和美联储纪要偏鹰派的大背景下，市场用资金投票把多头逼到了墙角。\n\n我觉得这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n对普通用户到底有没有影响，你们看出来了吗？\n\n$BTC #加密资讯"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2026-12-31",
   "timelineIdx": 0,
-  "timelineSentCount": 1,
+  "timelineSentCount": 2,
   "timelineDay": "2026-12-31",
-  "lastRunAt": 1798675716755,
-  "lastFetchAt": 1798675716755,
+  "lastRunAt": 1798690108313,
+  "lastFetchAt": 1798690108313,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -543,7 +543,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1798675732462,
-    "news": 1798632541609,
+    "news": 1798690124435,
     "market": 1797898126729,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
