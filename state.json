@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_1ntivkc",
     "trending_2026-11-20_BTC_PEARL_CARDS_XMR_QTC_MON",
     "foresight_118217",
     "movers_2026-11-20_ZEC_XMR_HYPE",
@@ -199,19 +198,14 @@
     "news_x0trie",
     "trending_2027-01-01_ZEC_TRUMP_VVV_MAGMA_BTC_SOL",
     "foresight_121389",
-    "trending_2027-01-01_MAGMA_NEAR_STRK_TAO_SKYAI_SUI"
+    "trending_2027-01-01_MAGMA_NEAR_STRK_TAO_SKYAI_SUI",
+    "foresight_121395"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1798790948612,
-  "todayPosted": 3,
+  "lastPostAt": 1798805328004,
+  "todayPosted": 4,
   "todayKey": "Fri Jan 01 2027",
   "postHistory": [
-    {
-      "id": 400787600819610,
-      "kind": "market",
-      "at": 1797739735444,
-      "text": "📊 $MMT 30 分钟跌 9.7%\n这会儿抛压明显重了，现在 0.1539，成交量放大到 3.7 倍。\n\n短时间砸了 9.7%，量也放出来了，抛压是实打实的。当然，短时间说明不了太多，继续看着就是。\n\n我觉得这波 MMT 是带着量往下砸的，后面该盯的是这个价位有没有人接，这比跌幅本身值得看。\n\n一下就掉下去了，挺突然\n\n上蹿下跳这种，你们先看量还是先看线？\n\n$MMT #行情异动"
-    },
     {
       "id": 400846611592404,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1798790948612,
       "text": "🔥 TAO -0.2% / MAGMA -42.3%，两端差 42.2 个点\n\n1. MAGMA (-42.3%)\n2. NEAR (-1.3%)\n3. STRK (-3.5%)\n4. TAO (-0.2%)\n5. SKYAI (-19.7%)\n6. SUI (-2.7%)\n\nMAGMA 24h 下跌 42.3%，TAO 仅微跌 0.2%，两者涨跌幅差达 42.2 个百分点。榜单前六名全部收跌，"
+    },
+    {
+      "id": 405152267856318,
+      "kind": "news",
+      "at": 1798805328004,
+      "text": "GMGN 联创 Haze 说，没导出过私钥的用户不需要额外操作。他正带队对所有交互过 Relay 的钱包做二次安全检查，确认授权已经全部撤销。Haze 强调之前那个 Relay 通道用的是有限额度授权，交易完就自动断开连接，不会搞无限授权。\n\n我觉得这条消息应该先放进观察位，等后续数据或第二个来源确认再判断，单一快讯当不了结论。\n\n我第一反应是没看懂，你们呢？\n\n#加密资讯"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2027-01-01",
   "timelineIdx": 0,
-  "timelineSentCount": 3,
+  "timelineSentCount": 4,
   "timelineDay": "2027-01-01",
-  "lastRunAt": 1798790939620,
-  "lastFetchAt": 1798790939620,
+  "lastRunAt": 1798805318414,
+  "lastFetchAt": 1798805318414,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -541,7 +541,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1798790948612,
-    "news": 1798776516756,
+    "news": 1798805328004,
     "market": 1797898126729,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
