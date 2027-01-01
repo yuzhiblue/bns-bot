@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_z0fucz",
     "bmovers_2026-11-20_EVAA37_NAORIS30_ICNT30_PIPPIN20_BARD18_IRYS-13_NEAR-11_LIT-10_ZEC-9_1000LUNC-8",
     "news_1ntivkc",
     "trending_2026-11-20_BTC_PEARL_CARDS_XMR_QTC_MON",
@@ -199,19 +198,14 @@
     "news_158dloj",
     "trending_2026-12-31_STRK_MAGMA_TAO_BTC_ZEC_NEAR",
     "news_x0trie",
-    "trending_2027-01-01_ZEC_TRUMP_VVV_MAGMA_BTC_SOL"
+    "trending_2027-01-01_ZEC_TRUMP_VVV_MAGMA_BTC_SOL",
+    "foresight_121389"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1798762126339,
-  "todayPosted": 1,
+  "lastPostAt": 1798776516755,
+  "todayPosted": 2,
   "todayKey": "Fri Jan 01 2027",
   "postHistory": [
-    {
-      "id": 400551696193279,
-      "kind": "news",
-      "at": 1797682141550,
-      "text": "Lavarage官方把账算清楚了：被盗资金先换成SOL，再通过THORChain跨到以太坊，最后进了Tornado Cash。他们确认这次是链下基础设施被入侵，攻击者钻了内部部署工具的空子去提交伪造价格，借贷、风险、清算逻辑本身没毛病，合约还按设计在跑。官方也说了，现有贷款、SOL池质押部分、交易者和借款人均未受影响。钱洗进Tornado Cash这一步，基本算是把追踪的口子给堵上了。\n\n我认为这"
-    },
     {
       "id": 400728661483567,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1798762126340,
       "text": "🔥 ZEC +4.0% / MAGMA -24.8%，两端差 28.8 个点\n\n1. ZEC (+4.0%)\n2. TRUMP (-4.1%)\n3. VVV (-4.5%)\n4. MAGMA (-24.8%)\n5. BTC (-1.2%)\n6. SOL (-1.1%)\n\n榜单顶端，Zcash 上涨 4.0% 与 Magma Finance 下跌 24.8% 形成明显反差，两者涨跌幅相差 28.8"
+    },
+    {
+      "id": 405034257150542,
+      "kind": "news",
+      "at": 1798776516756,
+      "text": "Polymarket US 的短周期加密市场推出六周，累计交易量就冲破了 10 亿美元，同时吸引了超过 30 万名交易者。截至 2026 年 11 月，这块业务占平台月交易总量的 10.3%，排第二，仅次于组合市场（Combos）和体育市场。\n\n我看这条消息应该先放进观察位，等后续数据或第二个来源确认再判断，单一快讯当不了结论。\n\n你们觉得还会有第二条公告吗？\n\n#加密资讯"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2027-01-01",
   "timelineIdx": 0,
-  "timelineSentCount": 1,
+  "timelineSentCount": 2,
   "timelineDay": "2027-01-01",
-  "lastRunAt": 1798762103353,
-  "lastFetchAt": 1798762103353,
+  "lastRunAt": 1798776504428,
+  "lastFetchAt": 1798776504428,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -541,7 +541,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1798762126340,
-    "news": 1798718926285,
+    "news": 1798776516756,
     "market": 1797898126729,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
