@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "trending_2026-11-20_BTC_PEARL_NEAR_ANTHROPIC_XRP_HYPE",
     "news_z0fucz",
     "bmovers_2026-11-20_EVAA37_NAORIS30_ICNT30_PIPPIN20_BARD18_IRYS-13_NEAR-11_LIT-10_ZEC-9_1000LUNC-8",
     "news_1ntivkc",
@@ -199,19 +198,14 @@
     "trending_2026-12-31_MAGMA_TAO_ENJ_ZEC_VVV_STRK",
     "news_158dloj",
     "trending_2026-12-31_STRK_MAGMA_TAO_BTC_ZEC_NEAR",
-    "news_x0trie"
+    "news_x0trie",
+    "trending_2027-01-01_ZEC_TRUMP_VVV_MAGMA_BTC_SOL"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1798718926285,
-  "todayPosted": 4,
-  "todayKey": "Thu Dec 31 2026",
+  "lastPostAt": 1798762126339,
+  "todayPosted": 1,
+  "todayKey": "Fri Jan 01 2027",
   "postHistory": [
-    {
-      "id": 400492723345968,
-      "kind": "trending",
-      "at": 1797667743909,
-      "text": "🔥 INIT +29.0% / GALA -10.2%，两端差 39.2 个点\n\n1. BTC (+5.6%)\n2. INIT (+29.0%)\n3. ETH (+10.1%)\n4. SOL (+8.4%)\n5. GALA (-10.2%)\n6. VVV (+6.4%)\n\n榜单中涨幅居首的INIT 24h上涨29.0%，而跌幅最大的GALA 24h下跌10.2%，两端相差39.2个百分点。在六个"
-    },
     {
       "id": 400551696193279,
       "kind": "news",
@@ -505,36 +499,40 @@
       "kind": "news",
       "at": 1798718926285,
       "text": "2026年倒数第二个交易日，比特币ETF录得5300万美元净流入。 不过美国现货比特币 ETF 有望迎来自 2024 年推出以来的第一年净流出，今年迄今投资者已撤资 73.4 亿美元。\n\n我的看法是这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n我第一反应是没看懂，你们呢？\n\n$BTC #加密资讯"
+    },
+    {
+      "id": 404975313784437,
+      "kind": "trending",
+      "at": 1798762126340,
+      "text": "🔥 ZEC +4.0% / MAGMA -24.8%，两端差 28.8 个点\n\n1. ZEC (+4.0%)\n2. TRUMP (-4.1%)\n3. VVV (-4.5%)\n4. MAGMA (-24.8%)\n5. BTC (-1.2%)\n6. SOL (-1.1%)\n\n榜单顶端，Zcash 上涨 4.0% 与 Magma Finance 下跌 24.8% 形成明显反差，两者涨跌幅相差 28.8"
     }
   ],
   "timeline": [
-    1798675200000,
-    1798689600000,
-    1798704000000,
-    1798718400000
+    1798761600000,
+    1798776000000,
+    1798790400000,
+    1798804800000
   ],
-  "timelineKey": "2026-12-31",
+  "timelineKey": "2027-01-01",
   "timelineIdx": 0,
-  "timelineSentCount": 4,
-  "timelineDay": "2026-12-31",
-  "lastRunAt": 1798718916727,
-  "lastFetchAt": 1798718916727,
+  "timelineSentCount": 1,
+  "timelineDay": "2027-01-01",
+  "lastRunAt": 1798762103353,
+  "lastFetchAt": 1798762103353,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
     "ZECUSDT",
     "SOLUSDT",
-    "NEARUSDT",
-    "HYPEUSDT",
     "XRPUSDT",
-    "TAOUSDT",
-    "STRKUSDT",
-    "BANANAUSDT",
+    "HYPEUSDT",
+    "NEARUSDT",
     "BNBUSDT",
-    "ENAUSDT",
-    "HOMEUSDT"
+    "STRKUSDT",
+    "UUSDT",
+    "ENAUSDT"
   ],
-  "symbolsUpdatedAt": "2026-12-31",
+  "symbolsUpdatedAt": "2027-01-01",
   "symbolsMeta": {
     "topN": 16,
     "minUsd": 30000000,
@@ -542,7 +540,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1798704521274,
+    "trending": 1798762126340,
     "news": 1798718926285,
     "market": 1797898126729,
     "trend": 1794964121240,
