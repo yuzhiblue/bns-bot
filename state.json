@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "news_xpnbbq",
     "market_MMTUSDT_2026-11-20T12",
     "trending_2026-11-20_WASTED_TRUMP_CHUNKEE_BTC_LUCIA_PEARL",
     "foresight_118233",
@@ -199,19 +198,14 @@
     "foresight_121395",
     "trending_2027-01-02_TRUMP_BTC_VVV_PI_SOL_HYPE",
     "news_mb1dtl",
-    "trending_2027-01-02_ZEC_SUI_AVNT_BTC_SOL_NIGHT"
+    "trending_2027-01-02_ZEC_SUI_AVNT_BTC_SOL_NIGHT",
+    "news_1c0cb89"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1798877314219,
-  "todayPosted": 3,
+  "lastPostAt": 1798891720827,
+  "todayPosted": 4,
   "todayKey": "Sat Jan 02 2027",
   "postHistory": [
-    {
-      "id": 401141465169189,
-      "kind": "trending",
-      "at": 1797826128119,
-      "text": "🔥 STRK +17.3% / ONDO -13.9%，两端差 31.2 个点\n\n1. BTC (-1.8%)\n2. STRK (+17.3%)\n3. ONDO (-13.9%)\n4. VVV (+3.4%)\n5. ETH (-2.7%)\n6. PONS (-0.8%)\n\nStarknet（STRK）24小时上涨17.3%，Ondo（ONDO）下跌13.9%，两者价差达31.2个百分点。榜单前六"
-    },
     {
       "id": 401200411176517,
       "kind": "news",
@@ -505,6 +499,12 @@
       "kind": "trending",
       "at": 1798877314219,
       "text": "🔥 AVNT +25.7% / ZEC -13.0%，两端差 38.7 个点\n\n1. ZEC (-13.0%)\n2. SUI (-6.9%)\n3. AVNT (+25.7%)\n4. BTC (-5.1%)\n5. SOL (-5.0%)\n6. NIGHT (-4.9%)\n\n榜单顶端 AVNT 上涨 25.7%，榜尾 ZEC 下跌 13.0%，两端价差达 38.7 个百分点。六只热门币中四只为负收益"
+    },
+    {
+      "id": 405506132903614,
+      "kind": "news",
+      "at": 1798891720827,
+      "text": "加密交易员Killa把比特币今年能到的最高区间看得挺有限，他觉得8.5万至9万美元就是年内天花板，想看到站上12.6万美元得熬到下一次比特币减半年。\n\n我觉得这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n所以这算公告还是算澄清，我有点分不清\n\n$BTC #加密资讯"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2027-01-02",
   "timelineIdx": 0,
-  "timelineSentCount": 3,
+  "timelineSentCount": 4,
   "timelineDay": "2027-01-02",
-  "lastRunAt": 1798877304490,
-  "lastFetchAt": 1798877304490,
+  "lastRunAt": 1798891707083,
+  "lastFetchAt": 1798891707083,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -538,7 +538,7 @@
   "lastPostAtByKind": {
     "movers": 1796027926043,
     "trending": 1798877314219,
-    "news": 1798862916099,
+    "news": 1798891720827,
     "market": 1797898126729,
     "trend": 1794964121240,
     "binanceMovers": 1796042327884,
