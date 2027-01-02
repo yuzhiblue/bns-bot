@@ -1,6 +1,5 @@
 {
   "postedMaterialIds": [
-    "movers_2026-11-20_ZEC_XMR_HYPE",
     "news_xpnbbq",
     "market_MMTUSDT_2026-11-20T12",
     "trending_2026-11-20_WASTED_TRUMP_CHUNKEE_BTC_LUCIA_PEARL",
@@ -199,19 +198,14 @@
     "trending_2027-01-01_MAGMA_NEAR_STRK_TAO_SKYAI_SUI",
     "foresight_121395",
     "trending_2027-01-02_TRUMP_BTC_VVV_PI_SOL_HYPE",
-    "news_mb1dtl"
+    "news_mb1dtl",
+    "trending_2027-01-02_ZEC_SUI_AVNT_BTC_SOL_NIGHT"
   ],
   "lastMarketSnap": {},
-  "lastPostAt": 1798862916099,
-  "todayPosted": 2,
+  "lastPostAt": 1798877314219,
+  "todayPosted": 3,
   "todayKey": "Sat Jan 02 2027",
   "postHistory": [
-    {
-      "id": 401082461741575,
-      "kind": "news",
-      "at": 1797811722998,
-      "text": "Sui生态Kai Finance借贷合约遭漏洞攻击，预计损失约44.8万美元。Kai Finance监测到攻击后，协议已于北京时间12月21日1:05暂停运行。涉及USDC、USDSUI、SUI、DEEP和wBTC五个金库，所有金库存取款、LP仓位操作、费用及奖励领取和清算均已暂停，但用户仍可追加抵押品和偿还债务，借款利息继续累积。Kai Finance正在修复漏洞。\n\n照我看来这条消息里 SUI"
-    },
     {
       "id": 401141465169189,
       "kind": "trending",
@@ -505,6 +499,12 @@
       "kind": "news",
       "at": 1798862916099,
       "text": "美国与以色列对伊朗发动打击后比特币价格跌至47000美元\n\n在美国和以色列对伊朗发动新的打击以及德黑兰向以色列发射导弹后，元旦当天比特币价格跌破 47,000 美元。\n\n我看这条消息里 BTC 是最直接的关联标的，接下来应该确认它有没有同步放量，再等第二个来源，交叉验证之前别把解读扩大。\n\n我比较好奇之前参与的那批人后面怎么过渡\n\n$BTC #加密资讯"
+    },
+    {
+      "id": 405447123468873,
+      "kind": "trending",
+      "at": 1798877314219,
+      "text": "🔥 AVNT +25.7% / ZEC -13.0%，两端差 38.7 个点\n\n1. ZEC (-13.0%)\n2. SUI (-6.9%)\n3. AVNT (+25.7%)\n4. BTC (-5.1%)\n5. SOL (-5.0%)\n6. NIGHT (-4.9%)\n\n榜单顶端 AVNT 上涨 25.7%，榜尾 ZEC 下跌 13.0%，两端价差达 38.7 个百分点。六只热门币中四只为负收益"
     }
   ],
   "timeline": [
@@ -515,10 +515,10 @@
   ],
   "timelineKey": "2027-01-02",
   "timelineIdx": 0,
-  "timelineSentCount": 2,
+  "timelineSentCount": 3,
   "timelineDay": "2027-01-02",
-  "lastRunAt": 1798862901098,
-  "lastFetchAt": 1798862901098,
+  "lastRunAt": 1798877304490,
+  "lastFetchAt": 1798877304490,
   "symbols": [
     "BTCUSDT",
     "ETHUSDT",
@@ -537,7 +537,7 @@
   },
   "lastPostAtByKind": {
     "movers": 1796027926043,
-    "trending": 1798848525780,
+    "trending": 1798877314219,
     "news": 1798862916099,
     "market": 1797898126729,
     "trend": 1794964121240,
